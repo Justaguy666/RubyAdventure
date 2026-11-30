@@ -1,0 +1,886 @@
+fileFormatVersion: 2
+guid: 3761570d21520794a9cf35f0aa9823c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5177281248207901478
+    second: Props_AncientRuins_Atlas_0
+  - first:
+      213: -1887860529599193197
+    second: Props_AncientRuins_Atlas_1
+  - first:
+      213: -5382131986808896053
+    second: Props_AncientRuins_Atlas_2
+  - first:
+      213: -1238667038473683231
+    second: Props_AncientRuins_Atlas_3
+  - first:
+      213: -2855598961270019634
+    second: Props_AncientRuins_Atlas_4
+  - first:
+      213: -8731460927958924556
+    second: Props_AncientRuins_Atlas_5
+  - first:
+      213: -75505820715207407
+    second: Props_AncientRuins_Atlas_6
+  - first:
+      213: -3206259946166968606
+    second: Props_AncientRuins_Atlas_7
+  - first:
+      213: -6372681886264343347
+    second: Props_AncientRuins_Atlas_8
+  - first:
+      213: -775010100489663601
+    second: Props_AncientRuins_Atlas_9
+  - first:
+      213: -2563517487290564381
+    second: Props_AncientRuins_Atlas_10
+  - first:
+      213: 1251825141341123365
+    second: Props_AncientRuins_Atlas_11
+  - first:
+      213: -7663863925972443768
+    second: Props_AncientRuins_Atlas_12
+  - first:
+      213: -7344282727202718610
+    second: Props_AncientRuins_Atlas_13
+  - first:
+      213: -4898120167707354019
+    second: Props_AncientRuins_Atlas_14
+  - first:
+      213: 6299895806976479365
+    second: Props_AncientRuins_Atlas_15
+  - first:
+      213: -4309847780733316770
+    second: Props_AncientRuins_Atlas_16
+  - first:
+      213: -7150840107816692285
+    second: Props_AncientRuins_Atlas_17
+  - first:
+      213: 8455079727588168890
+    second: Props_AncientRuins_Atlas_18
+  - first:
+      213: 5911337090436590122
+    second: Props_AncientRuins_Atlas_19
+  - first:
+      213: 5381307164010780838
+    second: Props_AncientRuins_Atlas_20
+  - first:
+      213: -2403763425892746384
+    second: Props_AncientRuins_Atlas_21
+  - first:
+      213: -8885241769955077421
+    second: Props_AncientRuins_Atlas_22
+  - first:
+      213: 6017173612043507265
+    second: Props_AncientRuins_Atlas_23
+  - first:
+      213: -1253230937115909103
+    second: Props_AncientRuins_Atlas_24
+  - first:
+      213: 4412773231981478472
+    second: Props_AncientRuins_Atlas_25
+  - first:
+      213: 5798259638663584092
+    second: Props_AncientRuins_Atlas_26
+  - first:
+      213: -5577952231040094421
+    second: Props_AncientRuins_Atlas_27
+  - first:
+      213: 2592435588689228094
+    second: Props_AncientRuins_Atlas_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 231
+        width: 103
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adce64a922a9628b0800000000000000
+      internalID: -5177281248207901478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_1
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 231
+        width: 103
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f52c3c9d8fcc5e0800000000000000
+      internalID: -1887860529599193197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_2
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 351
+        width: 34
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc50df74973de45b0800000000000000
+      internalID: -5382131986808896053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_3
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 355
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee7ac824ee5fcee0800000000000000
+      internalID: -1238667038473683231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_4
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 352
+        width: 30
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9a684dfdfde58d0800000000000000
+      internalID: -2855598961270019634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_5
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 320
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f24eca1c8e93d680800000000000000
+      internalID: -8731460927958924556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_6
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 323
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115bbc92bdfb3fef0800000000000000
+      internalID: -75505820715207407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_7
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 319
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee972301931183d0800000000000000
+      internalID: -3206259946166968606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_8
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 225
+        width: 55
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4c5ae969faf87a0800000000000000
+      internalID: -6372681886264343347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_9
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 226
+        width: 53
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b49f67b6c9e35f0800000000000000
+      internalID: -775010100489663601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_10
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 225
+        width: 55
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e04b8a6d6e8c6cd0800000000000000
+      internalID: -2563517487290564381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_11
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 206
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5237a8665506f5110800000000000000
+      internalID: 1251825141341123365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_12
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 207
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d5b7d3d5c74a590800000000000000
+      internalID: -7663863925972443768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_13
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 209
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c7b0375cdd31a90800000000000000
+      internalID: -7344282727202718610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_14
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 194
+        width: 43
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c50a8a8a1660cb0800000000000000
+      internalID: -4898120167707354019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_15
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 32
+        width: 146
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5805ec0bbd9bd6750800000000000000
+      internalID: 6299895806976479365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_16
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 173
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51926927485034c0800000000000000
+      internalID: -4309847780733316770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_17
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 171
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c558f70fcc13cc90800000000000000
+      internalID: -7150840107816692285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_18
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 173
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4df7e173a765570800000000000000
+      internalID: 8455079727588168890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_19
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 161
+        width: 49
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a601f93c9490250800000000000000
+      internalID: 5911337090436590122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_20
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 135
+        width: 38
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a89022ba5e3eaa40800000000000000
+      internalID: 5381307164010780838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_21
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 132
+        width: 92
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b369b56ed14aed0800000000000000
+      internalID: -2403763425892746384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_22
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 142
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d25d5eafa741b480800000000000000
+      internalID: -8885241769955077421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_23
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 143
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14615b1158b418350800000000000000
+      internalID: 6017173612043507265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_24
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 145
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1142da34a11ab9ee0800000000000000
+      internalID: -1253230937115909103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_25
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 131
+        width: 40
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842cb96efd15d3d30800000000000000
+      internalID: 4412773231981478472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_26
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 69
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59170ebb6e877050800000000000000
+      internalID: 5798259638663584092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_27
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 104
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fe1c6cff12792b0800000000000000
+      internalID: -5577952231040094421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Props_AncientRuins_Atlas_28
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 2
+        width: 125
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31f6eebe6e2af320800000000000000
+      internalID: 2592435588689228094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Props_AncientRuins_Atlas_0: -5177281248207901478
+      Props_AncientRuins_Atlas_1: -1887860529599193197
+      Props_AncientRuins_Atlas_10: -2563517487290564381
+      Props_AncientRuins_Atlas_11: 1251825141341123365
+      Props_AncientRuins_Atlas_12: -7663863925972443768
+      Props_AncientRuins_Atlas_13: -7344282727202718610
+      Props_AncientRuins_Atlas_14: -4898120167707354019
+      Props_AncientRuins_Atlas_15: 6299895806976479365
+      Props_AncientRuins_Atlas_16: -4309847780733316770
+      Props_AncientRuins_Atlas_17: -7150840107816692285
+      Props_AncientRuins_Atlas_18: 8455079727588168890
+      Props_AncientRuins_Atlas_19: 5911337090436590122
+      Props_AncientRuins_Atlas_2: -5382131986808896053
+      Props_AncientRuins_Atlas_20: 5381307164010780838
+      Props_AncientRuins_Atlas_21: -2403763425892746384
+      Props_AncientRuins_Atlas_22: -8885241769955077421
+      Props_AncientRuins_Atlas_23: 6017173612043507265
+      Props_AncientRuins_Atlas_24: -1253230937115909103
+      Props_AncientRuins_Atlas_25: 4412773231981478472
+      Props_AncientRuins_Atlas_26: 5798259638663584092
+      Props_AncientRuins_Atlas_27: -5577952231040094421
+      Props_AncientRuins_Atlas_28: 2592435588689228094
+      Props_AncientRuins_Atlas_3: -1238667038473683231
+      Props_AncientRuins_Atlas_4: -2855598961270019634
+      Props_AncientRuins_Atlas_5: -8731460927958924556
+      Props_AncientRuins_Atlas_6: -75505820715207407
+      Props_AncientRuins_Atlas_7: -3206259946166968606
+      Props_AncientRuins_Atlas_8: -6372681886264343347
+      Props_AncientRuins_Atlas_9: -775010100489663601
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

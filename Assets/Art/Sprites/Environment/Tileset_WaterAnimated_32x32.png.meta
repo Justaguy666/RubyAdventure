@@ -1,0 +1,3798 @@
+fileFormatVersion: 2
+guid: b7e62b0b98a28e44f853cea67b594713
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 374227944136181689
+    second: Tileset_WaterAnimated_32x32_0
+  - first:
+      213: -2197408504077478518
+    second: Tileset_WaterAnimated_32x32_1
+  - first:
+      213: -3660248953149470207
+    second: Tileset_WaterAnimated_32x32_2
+  - first:
+      213: 5980549854619398875
+    second: Tileset_WaterAnimated_32x32_3
+  - first:
+      213: 8381276083763374217
+    second: Tileset_WaterAnimated_32x32_4
+  - first:
+      213: 6968854905961621463
+    second: Tileset_WaterAnimated_32x32_5
+  - first:
+      213: -5693182100731793002
+    second: Tileset_WaterAnimated_32x32_6
+  - first:
+      213: 1461277374856463033
+    second: Tileset_WaterAnimated_32x32_7
+  - first:
+      213: -3953447272804055425
+    second: Tileset_WaterAnimated_32x32_8
+  - first:
+      213: 4659928121749666807
+    second: Tileset_WaterAnimated_32x32_9
+  - first:
+      213: 4968374962446494626
+    second: Tileset_WaterAnimated_32x32_10
+  - first:
+      213: -6266629203557495351
+    second: Tileset_WaterAnimated_32x32_11
+  - first:
+      213: -5288052123261781855
+    second: Tileset_WaterAnimated_32x32_12
+  - first:
+      213: -1426999705970739265
+    second: Tileset_WaterAnimated_32x32_13
+  - first:
+      213: 8259860527344289470
+    second: Tileset_WaterAnimated_32x32_14
+  - first:
+      213: -7029529286772339064
+    second: Tileset_WaterAnimated_32x32_15
+  - first:
+      213: 1796671951067587497
+    second: Tileset_WaterAnimated_32x32_16
+  - first:
+      213: 5390599448144217521
+    second: Tileset_WaterAnimated_32x32_17
+  - first:
+      213: -7670977743121859167
+    second: Tileset_WaterAnimated_32x32_18
+  - first:
+      213: 6164734672970539525
+    second: Tileset_WaterAnimated_32x32_19
+  - first:
+      213: -3287203114496200524
+    second: Tileset_WaterAnimated_32x32_20
+  - first:
+      213: -1123230887665938203
+    second: Tileset_WaterAnimated_32x32_21
+  - first:
+      213: -6252283198743984047
+    second: Tileset_WaterAnimated_32x32_22
+  - first:
+      213: 8551029941056019904
+    second: Tileset_WaterAnimated_32x32_23
+  - first:
+      213: -5455601441900937032
+    second: Tileset_WaterAnimated_32x32_24
+  - first:
+      213: 6413931269934558728
+    second: Tileset_WaterAnimated_32x32_25
+  - first:
+      213: 5013509103425992816
+    second: Tileset_WaterAnimated_32x32_26
+  - first:
+      213: -7251465721741806842
+    second: Tileset_WaterAnimated_32x32_27
+  - first:
+      213: -6269817264093726982
+    second: Tileset_WaterAnimated_32x32_28
+  - first:
+      213: -8930868376698795872
+    second: Tileset_WaterAnimated_32x32_29
+  - first:
+      213: -3188740816642698561
+    second: Tileset_WaterAnimated_32x32_30
+  - first:
+      213: -2775163369755998972
+    second: Tileset_WaterAnimated_32x32_31
+  - first:
+      213: -6238482675917231206
+    second: Tileset_WaterAnimated_32x32_32
+  - first:
+      213: 7883924331380058396
+    second: Tileset_WaterAnimated_32x32_33
+  - first:
+      213: 3424931828841101936
+    second: Tileset_WaterAnimated_32x32_34
+  - first:
+      213: -5969170579143180452
+    second: Tileset_WaterAnimated_32x32_35
+  - first:
+      213: 2933491655742332451
+    second: Tileset_WaterAnimated_32x32_36
+  - first:
+      213: -6564964923973102757
+    second: Tileset_WaterAnimated_32x32_37
+  - first:
+      213: 4935178508389880126
+    second: Tileset_WaterAnimated_32x32_38
+  - first:
+      213: -1082987483681219166
+    second: Tileset_WaterAnimated_32x32_39
+  - first:
+      213: -8267068635427384675
+    second: Tileset_WaterAnimated_32x32_40
+  - first:
+      213: 5940108915794177905
+    second: Tileset_WaterAnimated_32x32_41
+  - first:
+      213: 4010856998971474227
+    second: Tileset_WaterAnimated_32x32_42
+  - first:
+      213: -4318045187087244106
+    second: Tileset_WaterAnimated_32x32_43
+  - first:
+      213: -2727344273505872426
+    second: Tileset_WaterAnimated_32x32_44
+  - first:
+      213: -5993375699766567349
+    second: Tileset_WaterAnimated_32x32_45
+  - first:
+      213: -2233546369517488163
+    second: Tileset_WaterAnimated_32x32_46
+  - first:
+      213: 2877288834562478406
+    second: Tileset_WaterAnimated_32x32_47
+  - first:
+      213: 2462069478521718846
+    second: Tileset_WaterAnimated_32x32_48
+  - first:
+      213: 3476191464554626315
+    second: Tileset_WaterAnimated_32x32_49
+  - first:
+      213: -5152474308648191463
+    second: Tileset_WaterAnimated_32x32_50
+  - first:
+      213: -3510618477249165769
+    second: Tileset_WaterAnimated_32x32_51
+  - first:
+      213: -2333689740015710158
+    second: Tileset_WaterAnimated_32x32_52
+  - first:
+      213: -5939951686019899503
+    second: Tileset_WaterAnimated_32x32_53
+  - first:
+      213: 5734136260602881620
+    second: Tileset_WaterAnimated_32x32_54
+  - first:
+      213: -121291902655744484
+    second: Tileset_WaterAnimated_32x32_55
+  - first:
+      213: 5050946024107809249
+    second: Tileset_WaterAnimated_32x32_56
+  - first:
+      213: -1899457293805631274
+    second: Tileset_WaterAnimated_32x32_57
+  - first:
+      213: -7576608685005463743
+    second: Tileset_WaterAnimated_32x32_58
+  - first:
+      213: 1139845379246743359
+    second: Tileset_WaterAnimated_32x32_59
+  - first:
+      213: -7073240412741126518
+    second: Tileset_WaterAnimated_32x32_60
+  - first:
+      213: -6916299414973250450
+    second: Tileset_WaterAnimated_32x32_61
+  - first:
+      213: -4036076203731028854
+    second: Tileset_WaterAnimated_32x32_62
+  - first:
+      213: -8028017698624146626
+    second: Tileset_WaterAnimated_32x32_63
+  - first:
+      213: 6320484500822165603
+    second: Tileset_WaterAnimated_32x32_64
+  - first:
+      213: -260193917727156209
+    second: Tileset_WaterAnimated_32x32_65
+  - first:
+      213: -7433483665410135484
+    second: Tileset_WaterAnimated_32x32_66
+  - first:
+      213: 9206052039690425662
+    second: Tileset_WaterAnimated_32x32_67
+  - first:
+      213: 4107910011472292186
+    second: Tileset_WaterAnimated_32x32_68
+  - first:
+      213: -1086825207523746672
+    second: Tileset_WaterAnimated_32x32_69
+  - first:
+      213: 8124887304170184935
+    second: Tileset_WaterAnimated_32x32_70
+  - first:
+      213: -7378705354523729372
+    second: Tileset_WaterAnimated_32x32_71
+  - first:
+      213: -9051253904192662533
+    second: Tileset_WaterAnimated_32x32_72
+  - first:
+      213: -2830267762117375713
+    second: Tileset_WaterAnimated_32x32_73
+  - first:
+      213: -5414078271553962266
+    second: Tileset_WaterAnimated_32x32_74
+  - first:
+      213: -133062600019762244
+    second: Tileset_WaterAnimated_32x32_75
+  - first:
+      213: -4636789996330123737
+    second: Tileset_WaterAnimated_32x32_76
+  - first:
+      213: -5790169044821480848
+    second: Tileset_WaterAnimated_32x32_77
+  - first:
+      213: 8617633307768109482
+    second: Tileset_WaterAnimated_32x32_78
+  - first:
+      213: 6725500891579502209
+    second: Tileset_WaterAnimated_32x32_79
+  - first:
+      213: -3629778755632701176
+    second: Tileset_WaterAnimated_32x32_80
+  - first:
+      213: 338014128053956158
+    second: Tileset_WaterAnimated_32x32_81
+  - first:
+      213: -3610547721791543371
+    second: Tileset_WaterAnimated_32x32_82
+  - first:
+      213: -2364493704963169671
+    second: Tileset_WaterAnimated_32x32_83
+  - first:
+      213: -1390608087881846060
+    second: Tileset_WaterAnimated_32x32_84
+  - first:
+      213: 2726505191684158521
+    second: Tileset_WaterAnimated_32x32_85
+  - first:
+      213: 8844486768349830257
+    second: Tileset_WaterAnimated_32x32_86
+  - first:
+      213: 2189107696980513669
+    second: Tileset_WaterAnimated_32x32_87
+  - first:
+      213: -6455382553459065990
+    second: Tileset_WaterAnimated_32x32_88
+  - first:
+      213: 1537604205888523221
+    second: Tileset_WaterAnimated_32x32_89
+  - first:
+      213: 8269581570236757638
+    second: Tileset_WaterAnimated_32x32_90
+  - first:
+      213: 7435850764008686554
+    second: Tileset_WaterAnimated_32x32_91
+  - first:
+      213: 2634423691475985321
+    second: Tileset_WaterAnimated_32x32_92
+  - first:
+      213: -1626737739056030336
+    second: Tileset_WaterAnimated_32x32_93
+  - first:
+      213: -3189318923394653613
+    second: Tileset_WaterAnimated_32x32_94
+  - first:
+      213: -268267764446928206
+    second: Tileset_WaterAnimated_32x32_95
+  - first:
+      213: -9154203894925031910
+    second: Tileset_WaterAnimated_32x32_96
+  - first:
+      213: -7158852784903397838
+    second: Tileset_WaterAnimated_32x32_97
+  - first:
+      213: 6845163254245692673
+    second: Tileset_WaterAnimated_32x32_98
+  - first:
+      213: 6488732853327033032
+    second: Tileset_WaterAnimated_32x32_99
+  - first:
+      213: 3776525626222660475
+    second: Tileset_WaterAnimated_32x32_100
+  - first:
+      213: -7556998632431027251
+    second: Tileset_WaterAnimated_32x32_101
+  - first:
+      213: -7625143365833614675
+    second: Tileset_WaterAnimated_32x32_102
+  - first:
+      213: -6248067744395289637
+    second: Tileset_WaterAnimated_32x32_103
+  - first:
+      213: -3011441028760751839
+    second: Tileset_WaterAnimated_32x32_104
+  - first:
+      213: 933826287847015278
+    second: Tileset_WaterAnimated_32x32_105
+  - first:
+      213: -7946875995414883589
+    second: Tileset_WaterAnimated_32x32_106
+  - first:
+      213: -2011685987922403724
+    second: Tileset_WaterAnimated_32x32_107
+  - first:
+      213: 7323273998458801732
+    second: Tileset_WaterAnimated_32x32_108
+  - first:
+      213: 1757751198445089355
+    second: Tileset_WaterAnimated_32x32_109
+  - first:
+      213: -3478415391904991240
+    second: Tileset_WaterAnimated_32x32_110
+  - first:
+      213: 3523304393558887044
+    second: Tileset_WaterAnimated_32x32_111
+  - first:
+      213: -2218769509903140610
+    second: Tileset_WaterAnimated_32x32_112
+  - first:
+      213: 1215209702727234074
+    second: Tileset_WaterAnimated_32x32_113
+  - first:
+      213: -8991261453391074252
+    second: Tileset_WaterAnimated_32x32_114
+  - first:
+      213: 1851882413524184704
+    second: Tileset_WaterAnimated_32x32_115
+  - first:
+      213: 6996156367519478781
+    second: Tileset_WaterAnimated_32x32_116
+  - first:
+      213: 4780644817782319995
+    second: Tileset_WaterAnimated_32x32_117
+  - first:
+      213: -6422703166134899315
+    second: Tileset_WaterAnimated_32x32_118
+  - first:
+      213: 8679269868868966631
+    second: Tileset_WaterAnimated_32x32_119
+  - first:
+      213: -1248156784565709336
+    second: Tileset_WaterAnimated_32x32_120
+  - first:
+      213: 6208915121774008466
+    second: Tileset_WaterAnimated_32x32_121
+  - first:
+      213: 5901839712054801936
+    second: Tileset_WaterAnimated_32x32_122
+  - first:
+      213: 5914001379945125971
+    second: Tileset_WaterAnimated_32x32_123
+  - first:
+      213: 5843180975009086854
+    second: Tileset_WaterAnimated_32x32_124
+  - first:
+      213: 6182839600247553859
+    second: Tileset_WaterAnimated_32x32_125
+  - first:
+      213: -811680271694200913
+    second: Tileset_WaterAnimated_32x32_126
+  - first:
+      213: -8390381559914016240
+    second: Tileset_WaterAnimated_32x32_127
+  - first:
+      213: 112264081652097284
+    second: Tileset_WaterAnimated_32x32_128
+  - first:
+      213: 211678340946554338
+    second: Tileset_WaterAnimated_32x32_129
+  - first:
+      213: 1140843472546440930
+    second: Tileset_WaterAnimated_32x32_130
+  - first:
+      213: -5501373731385264979
+    second: Tileset_WaterAnimated_32x32_131
+  - first:
+      213: -3868979528460606696
+    second: Tileset_WaterAnimated_32x32_132
+  - first:
+      213: -2576385319436680199
+    second: Tileset_WaterAnimated_32x32_133
+  - first:
+      213: 2037390175285616128
+    second: Tileset_WaterAnimated_32x32_134
+  - first:
+      213: 2816870725745588134
+    second: Tileset_WaterAnimated_32x32_135
+  - first:
+      213: 6548157566856343225
+    second: Tileset_WaterAnimated_32x32_136
+  - first:
+      213: -8641181062820311330
+    second: Tileset_WaterAnimated_32x32_137
+  - first:
+      213: -6379994158084225602
+    second: Tileset_WaterAnimated_32x32_138
+  - first:
+      213: -1205172543715944045
+    second: Tileset_WaterAnimated_32x32_139
+  - first:
+      213: 6648897719319237631
+    second: Tileset_WaterAnimated_32x32_140
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b907431b5586310506ff8fb29e3c2d51
+      internalID: 374227944136181689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a150aa09b3c81e1521fc2913fc0db3c
+      internalID: -2197408504077478518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ca074ef82e34cdc2ce748b23db6804
+      internalID: -3660248953149470207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db721a0e682eff5277d7f6e7280e81e2
+      internalID: 5980549854619398875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8968313931465074e520f9085b0c92c8
+      internalID: 8381276083763374217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a714499d58b660d2105e0c9b33888f
+      internalID: 6968854905961621463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f1440c0bc1fdb04713f13a6188c394
+      internalID: -5693182100731793002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b982a2be07804714bbbfbf7e4a6014c8
+      internalID: 1461277374856463033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_8
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0647d2a68822c987e7f046137e26af
+      internalID: -3953447272804055425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_9
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7fbbdf7ef63ab40cf425b10a3dce650
+      internalID: 4659928121749666807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_10
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26b916bb436f3447294fcf7485a271c
+      internalID: 4968374962446494626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9cdddfef07508a9246853de0197dec1
+      internalID: -6266629203557495351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_12
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1383b779c109db654819b29289a039c
+      internalID: -5288052123261781855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_13
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff706f7534732ec48a19355052f2ea9
+      internalID: -1426999705970739265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_14
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be86a01263eba072a963d0d61d0f0a43
+      internalID: 8259860527344289470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_15
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ceba935b18729e1df4470aa5ba0988
+      internalID: -7029529286772339064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_16
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a34acd9e0fef185d3d023600269620
+      internalID: 1796671951067587497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_17
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1850d31a341cf4ae11afa90e5bb7a95
+      internalID: 5390599448144217521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_18
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13d4b9d62368b9540b9f8d2cc497e23
+      internalID: -7670977743121859167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_19
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0562f1dc85898d5548ee6a8af1d25ac1
+      internalID: 6164734672970539525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_20
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b470e5072f8261d2ccad644d841fd75a
+      internalID: -3287203114496200524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_21
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d0ec73757b69f04343a103434d89fa
+      internalID: -1123230887665938203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_22
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c8b8878e6d3ba98317032c8e7448f8
+      internalID: -6252283198743984047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_23
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09d5f146d5cab764789b929c6d38c3a
+      internalID: 8551029941056019904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_24
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c062c364cf49b47b803e37ee2f71ce
+      internalID: -5455601441900937032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_25
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082e38ee81dc0259cbd72aad9ab4e535
+      internalID: 6413931269934558728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_26
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b8e483f78f9345c54de4ab3a6429ce
+      internalID: 5013509103425992816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_27
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0673a892589e5d9b4b1e13cc74a77f32
+      internalID: -7251465721741806842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_28
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf614cf6a22fda894deec99ffff7cdc
+      internalID: -6269817264093726982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0481977872e0f8456dd31373177da7a
+      internalID: -8930868376698795872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_30
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1239371f51bfd34344416daadf59e7
+      internalID: -3188740816642698561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_31
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048504609ea37cd9c196a12aeb3c2f1f
+      internalID: -2775163369755998972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_32
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6b86240f756ca9295ac8503e35a95b
+      internalID: -6238482675917231206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_33
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca9f7976853696dd5f76189d7d68ce3
+      internalID: 7883924331380058396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_34
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ba002e5acd872f4b144c69bf64bc58
+      internalID: 3424931828841101936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_35
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3f75fafb3e29ad47792d4f199e71e8
+      internalID: -5969170579143180452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_36
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231e185c1edbb52808c4380e8d09c688
+      internalID: 2933491655742332451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_37
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b13af2f2f8fe4a4e9f6b6a3261dc407
+      internalID: -6564964923973102757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_38
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e91b8a7b4467d442d1b5b52592b5433
+      internalID: 4935178508389880126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_39
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29dfc1a9f74f8f0dfda8f406243fe2d
+      internalID: -1082987483681219166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_40
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd2937be078458da51247f4ea6245b6
+      internalID: -8267068635427384675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_41
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ef0a3d96816f52a82de65c1f6736b8
+      internalID: 5940108915794177905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_42
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338195ac306da937e9d820c50e08333e
+      internalID: 4010856998971474227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_43
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66494c3c73813c41d8f0e7789a3e0a2
+      internalID: -4318045187087244106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_44
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6957c55d58626dae4fd39c820eb088f
+      internalID: -2727344273505872426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_45
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9ef4298e40d3aceb151d4ca0d1f9fa
+      internalID: -5993375699766567349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_46
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf78b2769d900e158fd8c4859228201
+      internalID: -2233546369517488163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_47
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46514b54f32eee27f9ffa549a5d06d96
+      internalID: 2877288834562478406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_48
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e489e6725072b22e8641f27bf4b5e8a
+      internalID: 2462069478521718846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_49
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfd0528b8e93d30e6517e4b7476b745
+      internalID: 3476191464554626315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_50
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bab24eeabb7eb8fa1ea20b2d2748e1
+      internalID: -5152474308648191463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_51
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3706a45118c747cf7885e02d32bf3536
+      internalID: -3510618477249165769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_52
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d063be8b119ddf471a5c2d223e49f3
+      internalID: -2333689740015710158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911fcdab690d91ada5ae97f74942366a
+      internalID: -5939951686019899503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_54
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e6eb5a8cbe934fda43abe6b588dc35
+      internalID: 5734136260602881620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_55
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb6123ca81551febf8842ad75232cbd
+      internalID: -121291902655744484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_56
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1199edaa59018463a63620e026072bd
+      internalID: 5050946024107809249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_57
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c8b0b0a7c5a3e55a85c967f080ab0a
+      internalID: -1899457293805631274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_58
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411f1c288b7ada96b7150b46ad2809ae
+      internalID: -7576608685005463743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_59
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5fdf50558bd10f5283fb8e8c9b054d
+      internalID: 1139845379246743359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_60
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab6a0fb51cdd69dedb9a6e3cfc354e4
+      internalID: -7073240412741126518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_61
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e044782535e04a02e6fade992d86fd8
+      internalID: -6916299414973250450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_62
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7434a613fafcc71dd3e3cbd0da18eb
+      internalID: -4036076203731028854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_63
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e73f5f66fc096908c9ae7d9aa4dfa28
+      internalID: -8028017698624146626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_64
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6308de872adfb6572cdf35ace4e99d64
+      internalID: 6320484500822165603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_65
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd827a9029b63fc27cf8a3674d2c828
+      internalID: -260193917727156209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_66
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446a8f97fdf5d69814b68e2ff8132dc0
+      internalID: -7433483665410135484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_67
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1582e98d77c27f332f6939f0e06e03
+      internalID: 9206052039690425662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_68
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa9130b643a023912a1f36e4608d1dc
+      internalID: 4107910011472292186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_69
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905c9b643bd2eaf0a3111c214d69b1df
+      internalID: -1086825207523746672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_70
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72025a5f465c170e140677a9dccde29
+      internalID: 8124887304170184935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_71
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242257f992929999a63e2b6667e26ddf
+      internalID: -7378705354523729372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_72
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb93ba9c877c6382986d61009939136c
+      internalID: -9051253904192662533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_73
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f09c13b77deb8d84184dbe14d70e5a7
+      internalID: -2830267762117375713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_74
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e67edd3d7f54ddb4768cf4ebd9988691
+      internalID: -5414078271553962266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_75
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca3ee30454427fe77ace4c6f75eddfb
+      internalID: -133062600019762244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_76
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277ea8aa10d0a6bf5c3482d5be231409
+      internalID: -4636789996330123737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_77
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70eaf36dee2fa5af21a57540d2f3db00
+      internalID: -5790169044821480848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_78
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab917d2d5fb97775a41ebd01ed97f9e
+      internalID: 8617633307768109482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_79
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814e2b7b6dc7555d3c26688c21947450
+      internalID: 6725500891579502209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_80
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e14001746fa0cd87d48e8f95d84f1c
+      internalID: -3629778755632701176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_81
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2eb8ff0edeb0044e75425acb9e1792
+      internalID: 338014128053956158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_82
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e704fef9c1e4cde7c1661084914fdd
+      internalID: -3610547721791543371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_83
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e205c280a12fdfdd288fccbdca3f1b
+      internalID: -2364493704963169671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_84
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47204d44f91b3ec5f056707d2203f92
+      internalID: -1390608087881846060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_85
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b497b4067ed6258af501c4964e2b8d
+      internalID: 2726505191684158521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_86
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715c2210dbedbd7acef362834ae6aa42
+      internalID: 8844486768349830257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_87
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d3981dda45611ef2075861ca914b51
+      internalID: 2189107696980513669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_88
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7bd10bc5df69a67eeaeb118b724c69
+      internalID: -6455382553459065990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_89
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5cb21f1e0aa56150deccd1db90deb5e
+      internalID: 1537604205888523221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_90
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863614bf9f74c37256d59a1a69bd31b7
+      internalID: 8269581570236757638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_91
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da038e7fdf72316796f6e6d999240841
+      internalID: 7435850764008686554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_92
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a34cbe635a8f2467e3918c83d858d5
+      internalID: 2634423691475985321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_93
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ddd728a5aa6ce9e3bc739dd0228b61
+      internalID: -1626737739056030336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_94
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5362a13f5643bdd3a66507dea1832902
+      internalID: -3189318923394653613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_95
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e273bbe3eb46fcf3a9d474d7b22da6
+      internalID: -268267764446928206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_96
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a067f010fbcf5800a7c9e568eb73b80
+      internalID: -9154203894925031910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_97
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325e844452a5a69c6c1bcc0ddf703bc2
+      internalID: -7158852784903397838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_98
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0115df66b6e7fe5e6e119e8a3c076482
+      internalID: 6845163254245692673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_99
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f2f6bc269c0c5ad1a87597a04d7d3d
+      internalID: 6488732853327033032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_100
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b4b29540cea6834b9c0d1ebcf47c2f3
+      internalID: 3776525626222660475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_101
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdfbd551c8252097d03379d1a5279ba0
+      internalID: -7556998632431027251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_102
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9a0f2e820c2e96366a5e6a29a799de
+      internalID: -7625143365833614675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_103
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1bbe7a7d674aa9ccdb81c1623fdbe9
+      internalID: -6248067744395289637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_104
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b1adf2563635d6a5bb858d6b1c5f65
+      internalID: -3011441028760751839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_105
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e030ba90f9ef50cec55323dcb85c95a
+      internalID: 933826287847015278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_106
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9237f36206b791a49ce28a1d2d755c
+      internalID: -7946875995414883589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_107
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741e419a400e15e4c54ce7a455523722
+      internalID: -2011685987922403724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_108
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44cefdb6e67ea1655c66013a4228e677
+      internalID: 7323273998458801732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_109
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b32d6ea66c96418a1ac346901a27f68
+      internalID: 1757751198445089355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_110
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8774068a12fbacf5a0e51d3ebd98a4b
+      internalID: -3478415391904991240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_111
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848aa6bdad4ae530a4f50a923786fbfb
+      internalID: 3523304393558887044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_112
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe78c1e3e25835e19005169de466b476
+      internalID: -2218769509903140610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_113
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a32aa42c94add103e1cbe6327c8642d
+      internalID: 1215209702727234074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_114
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346cf68b589f3883511859aa6d24c29e
+      internalID: -8991261453391074252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_115
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80eee64f3e35b3193de0cccbeba7c307
+      internalID: 1851882413524184704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_116
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf3152726571761cdc04c29302ebfc4
+      internalID: 6996156367519478781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_117
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2b3a0122435842648869a565f6a4af
+      internalID: 4780644817782319995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_118
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dadc0d47ff9dda6d4c783664fbea3bc
+      internalID: -6422703166134899315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_119
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e798af03f6f57278d1cad6c9a1bd78e6
+      internalID: 8679269868868966631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_120
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e895f77704a8adee3bc1c7f3ac16bf33
+      internalID: -1248156784565709336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_121
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9218e431687f2a562e1b553531c2e8d3
+      internalID: 6208915121774008466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_122
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f651e6f28be751b209ef4d0499f6cb
+      internalID: 5901839712054801936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_123
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5398ccdcebc01252f609c18b9f6a42c3
+      internalID: 5914001379945125971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_124
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86bdbc6523261751c2e52916c677099c
+      internalID: 5843180975009086854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_125
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433ff9bbdbdbcd553c19a178dd98b0ed
+      internalID: 6182839600247553859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_126
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7f79e61755bcf4bf8cb4d6ff74604c
+      internalID: -811680271694200913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_127
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105256e76c608f8be7f9d5b657998f91
+      internalID: -8390381559914016240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_128
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a1e86396d78e017ab411efdc65a9db
+      internalID: 112264081652097284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_129
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26dc35e5408f002524def73a4d91042
+      internalID: 211678340946554338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_130
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22674051817d50ffc0eee9c14bcb76f
+      internalID: 1140843472546440930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_131
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb41d24bd31a7b3aa55126e61de0810
+      internalID: -5501373731385264979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_132
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e3d81a9e9f4eca2c6b82da2edabe70
+      internalID: -3868979528460606696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_133
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90372c633d73edc87282ecc9df3b8f6
+      internalID: -2576385319436680199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_134
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001ec5e29143461c76c1d0a411292a3c
+      internalID: 2037390175285616128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_135
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a637432a00891727dffa0b21896b6087
+      internalID: 2816870725745588134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_136
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92ec2099dbadf5a4cbbe797109727b8
+      internalID: 6548157566856343225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_137
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4ec3369b5b14885c41680cf91c2095
+      internalID: -8641181062820311330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_138
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8552aa1db575a764ff869c9f94917c
+      internalID: -6379994158084225602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_139
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d9c1eef45d46efc263b6a997e4b99c
+      internalID: -1205172543715944045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_WaterAnimated_32x32_140
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff93ed933fa1455c1c9755d40d2e6810
+      internalID: 6648897719319237631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tileset_WaterAnimated_32x32_0: 374227944136181689
+      Tileset_WaterAnimated_32x32_1: -2197408504077478518
+      Tileset_WaterAnimated_32x32_2: -3660248953149470207
+      Tileset_WaterAnimated_32x32_3: 5980549854619398875
+      Tileset_WaterAnimated_32x32_4: 8381276083763374217
+      Tileset_WaterAnimated_32x32_5: 6968854905961621463
+      Tileset_WaterAnimated_32x32_6: -5693182100731793002
+      Tileset_WaterAnimated_32x32_7: 1461277374856463033
+      Tileset_WaterAnimated_32x32_8: -3953447272804055425
+      Tileset_WaterAnimated_32x32_9: 4659928121749666807
+      Tileset_WaterAnimated_32x32_10: 4968374962446494626
+      Tileset_WaterAnimated_32x32_11: -6266629203557495351
+      Tileset_WaterAnimated_32x32_12: -5288052123261781855
+      Tileset_WaterAnimated_32x32_13: -1426999705970739265
+      Tileset_WaterAnimated_32x32_14: 8259860527344289470
+      Tileset_WaterAnimated_32x32_15: -7029529286772339064
+      Tileset_WaterAnimated_32x32_16: 1796671951067587497
+      Tileset_WaterAnimated_32x32_17: 5390599448144217521
+      Tileset_WaterAnimated_32x32_18: -7670977743121859167
+      Tileset_WaterAnimated_32x32_19: 6164734672970539525
+      Tileset_WaterAnimated_32x32_20: -3287203114496200524
+      Tileset_WaterAnimated_32x32_21: -1123230887665938203
+      Tileset_WaterAnimated_32x32_22: -6252283198743984047
+      Tileset_WaterAnimated_32x32_23: 8551029941056019904
+      Tileset_WaterAnimated_32x32_24: -5455601441900937032
+      Tileset_WaterAnimated_32x32_25: 6413931269934558728
+      Tileset_WaterAnimated_32x32_26: 5013509103425992816
+      Tileset_WaterAnimated_32x32_27: -7251465721741806842
+      Tileset_WaterAnimated_32x32_28: -6269817264093726982
+      Tileset_WaterAnimated_32x32_29: -8930868376698795872
+      Tileset_WaterAnimated_32x32_30: -3188740816642698561
+      Tileset_WaterAnimated_32x32_31: -2775163369755998972
+      Tileset_WaterAnimated_32x32_32: -6238482675917231206
+      Tileset_WaterAnimated_32x32_33: 7883924331380058396
+      Tileset_WaterAnimated_32x32_34: 3424931828841101936
+      Tileset_WaterAnimated_32x32_35: -5969170579143180452
+      Tileset_WaterAnimated_32x32_36: 2933491655742332451
+      Tileset_WaterAnimated_32x32_37: -6564964923973102757
+      Tileset_WaterAnimated_32x32_38: 4935178508389880126
+      Tileset_WaterAnimated_32x32_39: -1082987483681219166
+      Tileset_WaterAnimated_32x32_40: -8267068635427384675
+      Tileset_WaterAnimated_32x32_41: 5940108915794177905
+      Tileset_WaterAnimated_32x32_42: 4010856998971474227
+      Tileset_WaterAnimated_32x32_43: -4318045187087244106
+      Tileset_WaterAnimated_32x32_44: -2727344273505872426
+      Tileset_WaterAnimated_32x32_45: -5993375699766567349
+      Tileset_WaterAnimated_32x32_46: -2233546369517488163
+      Tileset_WaterAnimated_32x32_47: 2877288834562478406
+      Tileset_WaterAnimated_32x32_48: 2462069478521718846
+      Tileset_WaterAnimated_32x32_49: 3476191464554626315
+      Tileset_WaterAnimated_32x32_50: -5152474308648191463
+      Tileset_WaterAnimated_32x32_51: -3510618477249165769
+      Tileset_WaterAnimated_32x32_52: -2333689740015710158
+      Tileset_WaterAnimated_32x32_53: -5939951686019899503
+      Tileset_WaterAnimated_32x32_54: 5734136260602881620
+      Tileset_WaterAnimated_32x32_55: -121291902655744484
+      Tileset_WaterAnimated_32x32_56: 5050946024107809249
+      Tileset_WaterAnimated_32x32_57: -1899457293805631274
+      Tileset_WaterAnimated_32x32_58: -7576608685005463743
+      Tileset_WaterAnimated_32x32_59: 1139845379246743359
+      Tileset_WaterAnimated_32x32_60: -7073240412741126518
+      Tileset_WaterAnimated_32x32_61: -6916299414973250450
+      Tileset_WaterAnimated_32x32_62: -4036076203731028854
+      Tileset_WaterAnimated_32x32_63: -8028017698624146626
+      Tileset_WaterAnimated_32x32_64: 6320484500822165603
+      Tileset_WaterAnimated_32x32_65: -260193917727156209
+      Tileset_WaterAnimated_32x32_66: -7433483665410135484
+      Tileset_WaterAnimated_32x32_67: 9206052039690425662
+      Tileset_WaterAnimated_32x32_68: 4107910011472292186
+      Tileset_WaterAnimated_32x32_69: -1086825207523746672
+      Tileset_WaterAnimated_32x32_70: 8124887304170184935
+      Tileset_WaterAnimated_32x32_71: -7378705354523729372
+      Tileset_WaterAnimated_32x32_72: -9051253904192662533
+      Tileset_WaterAnimated_32x32_73: -2830267762117375713
+      Tileset_WaterAnimated_32x32_74: -5414078271553962266
+      Tileset_WaterAnimated_32x32_75: -133062600019762244
+      Tileset_WaterAnimated_32x32_76: -4636789996330123737
+      Tileset_WaterAnimated_32x32_77: -5790169044821480848
+      Tileset_WaterAnimated_32x32_78: 8617633307768109482
+      Tileset_WaterAnimated_32x32_79: 6725500891579502209
+      Tileset_WaterAnimated_32x32_80: -3629778755632701176
+      Tileset_WaterAnimated_32x32_81: 338014128053956158
+      Tileset_WaterAnimated_32x32_82: -3610547721791543371
+      Tileset_WaterAnimated_32x32_83: -2364493704963169671
+      Tileset_WaterAnimated_32x32_84: -1390608087881846060
+      Tileset_WaterAnimated_32x32_85: 2726505191684158521
+      Tileset_WaterAnimated_32x32_86: 8844486768349830257
+      Tileset_WaterAnimated_32x32_87: 2189107696980513669
+      Tileset_WaterAnimated_32x32_88: -6455382553459065990
+      Tileset_WaterAnimated_32x32_89: 1537604205888523221
+      Tileset_WaterAnimated_32x32_90: 8269581570236757638
+      Tileset_WaterAnimated_32x32_91: 7435850764008686554
+      Tileset_WaterAnimated_32x32_92: 2634423691475985321
+      Tileset_WaterAnimated_32x32_93: -1626737739056030336
+      Tileset_WaterAnimated_32x32_94: -3189318923394653613
+      Tileset_WaterAnimated_32x32_95: -268267764446928206
+      Tileset_WaterAnimated_32x32_96: -9154203894925031910
+      Tileset_WaterAnimated_32x32_97: -7158852784903397838
+      Tileset_WaterAnimated_32x32_98: 6845163254245692673
+      Tileset_WaterAnimated_32x32_99: 6488732853327033032
+      Tileset_WaterAnimated_32x32_100: 3776525626222660475
+      Tileset_WaterAnimated_32x32_101: -7556998632431027251
+      Tileset_WaterAnimated_32x32_102: -7625143365833614675
+      Tileset_WaterAnimated_32x32_103: -6248067744395289637
+      Tileset_WaterAnimated_32x32_104: -3011441028760751839
+      Tileset_WaterAnimated_32x32_105: 933826287847015278
+      Tileset_WaterAnimated_32x32_106: -7946875995414883589
+      Tileset_WaterAnimated_32x32_107: -2011685987922403724
+      Tileset_WaterAnimated_32x32_108: 7323273998458801732
+      Tileset_WaterAnimated_32x32_109: 1757751198445089355
+      Tileset_WaterAnimated_32x32_110: -3478415391904991240
+      Tileset_WaterAnimated_32x32_111: 3523304393558887044
+      Tileset_WaterAnimated_32x32_112: -2218769509903140610
+      Tileset_WaterAnimated_32x32_113: 1215209702727234074
+      Tileset_WaterAnimated_32x32_114: -8991261453391074252
+      Tileset_WaterAnimated_32x32_115: 1851882413524184704
+      Tileset_WaterAnimated_32x32_116: 6996156367519478781
+      Tileset_WaterAnimated_32x32_117: 4780644817782319995
+      Tileset_WaterAnimated_32x32_118: -6422703166134899315
+      Tileset_WaterAnimated_32x32_119: 8679269868868966631
+      Tileset_WaterAnimated_32x32_120: -1248156784565709336
+      Tileset_WaterAnimated_32x32_121: 6208915121774008466
+      Tileset_WaterAnimated_32x32_122: 5901839712054801936
+      Tileset_WaterAnimated_32x32_123: 5914001379945125971
+      Tileset_WaterAnimated_32x32_124: 5843180975009086854
+      Tileset_WaterAnimated_32x32_125: 6182839600247553859
+      Tileset_WaterAnimated_32x32_126: -811680271694200913
+      Tileset_WaterAnimated_32x32_127: -8390381559914016240
+      Tileset_WaterAnimated_32x32_128: 112264081652097284
+      Tileset_WaterAnimated_32x32_129: 211678340946554338
+      Tileset_WaterAnimated_32x32_130: 1140843472546440930
+      Tileset_WaterAnimated_32x32_131: -5501373731385264979
+      Tileset_WaterAnimated_32x32_132: -3868979528460606696
+      Tileset_WaterAnimated_32x32_133: -2576385319436680199
+      Tileset_WaterAnimated_32x32_134: 2037390175285616128
+      Tileset_WaterAnimated_32x32_135: 2816870725745588134
+      Tileset_WaterAnimated_32x32_136: 6548157566856343225
+      Tileset_WaterAnimated_32x32_137: -8641181062820311330
+      Tileset_WaterAnimated_32x32_138: -6379994158084225602
+      Tileset_WaterAnimated_32x32_139: -1205172543715944045
+      Tileset_WaterAnimated_32x32_140: 6648897719319237631
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

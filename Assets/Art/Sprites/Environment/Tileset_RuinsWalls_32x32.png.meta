@@ -1,0 +1,1380 @@
+fileFormatVersion: 2
+guid: e642bfe56df21624eb3a0468df6ecd1f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -743350166882269342
+    second: Tileset_RuinsWalls_32x32_0
+  - first:
+      213: 6582156265112236140
+    second: Tileset_RuinsWalls_32x32_1
+  - first:
+      213: -6633476092207277895
+    second: Tileset_RuinsWalls_32x32_2
+  - first:
+      213: -5988455803406953403
+    second: Tileset_RuinsWalls_32x32_3
+  - first:
+      213: -5615625001260307043
+    second: Tileset_RuinsWalls_32x32_4
+  - first:
+      213: -2517133330710178493
+    second: Tileset_RuinsWalls_32x32_5
+  - first:
+      213: -1058953184554721102
+    second: Tileset_RuinsWalls_32x32_6
+  - first:
+      213: -2413324704090591242
+    second: Tileset_RuinsWalls_32x32_7
+  - first:
+      213: 1084954431822488968
+    second: Tileset_RuinsWalls_32x32_8
+  - first:
+      213: 8580906318379544110
+    second: Tileset_RuinsWalls_32x32_9
+  - first:
+      213: -3303983607814950101
+    second: Tileset_RuinsWalls_32x32_10
+  - first:
+      213: 322269864422498576
+    second: Tileset_RuinsWalls_32x32_11
+  - first:
+      213: -6961271273310030689
+    second: Tileset_RuinsWalls_32x32_12
+  - first:
+      213: -1248988882439673405
+    second: Tileset_RuinsWalls_32x32_13
+  - first:
+      213: -4362960523958095492
+    second: Tileset_RuinsWalls_32x32_14
+  - first:
+      213: 2321760254107938687
+    second: Tileset_RuinsWalls_32x32_15
+  - first:
+      213: -4745608126945380828
+    second: Tileset_RuinsWalls_32x32_16
+  - first:
+      213: 1943789846944885682
+    second: Tileset_RuinsWalls_32x32_17
+  - first:
+      213: -4055396329564458331
+    second: Tileset_RuinsWalls_32x32_18
+  - first:
+      213: 9053418861852684640
+    second: Tileset_RuinsWalls_32x32_19
+  - first:
+      213: -1689187040061885277
+    second: Tileset_RuinsWalls_32x32_20
+  - first:
+      213: -4057623597881288473
+    second: Tileset_RuinsWalls_32x32_21
+  - first:
+      213: -5675837150566897950
+    second: Tileset_RuinsWalls_32x32_22
+  - first:
+      213: 2779584086881083813
+    second: Tileset_RuinsWalls_32x32_23
+  - first:
+      213: 2926661476073746533
+    second: Tileset_RuinsWalls_32x32_24
+  - first:
+      213: -6088669512927087116
+    second: Tileset_RuinsWalls_32x32_25
+  - first:
+      213: -8912512313566423493
+    second: Tileset_RuinsWalls_32x32_26
+  - first:
+      213: 567106945233537172
+    second: Tileset_RuinsWalls_32x32_27
+  - first:
+      213: 7933521023473784633
+    second: Tileset_RuinsWalls_32x32_28
+  - first:
+      213: -3241611375483329226
+    second: Tileset_RuinsWalls_32x32_29
+  - first:
+      213: 2493322913326977041
+    second: Tileset_RuinsWalls_32x32_30
+  - first:
+      213: 20630015585046171
+    second: Tileset_RuinsWalls_32x32_31
+  - first:
+      213: -3676620545592484624
+    second: Tileset_RuinsWalls_32x32_32
+  - first:
+      213: 1248474176880060144
+    second: Tileset_RuinsWalls_32x32_33
+  - first:
+      213: -6782952818011654317
+    second: Tileset_RuinsWalls_32x32_34
+  - first:
+      213: -5050531049313581492
+    second: Tileset_RuinsWalls_32x32_35
+  - first:
+      213: 8110781992258272667
+    second: Tileset_RuinsWalls_32x32_36
+  - first:
+      213: -8699080757305535523
+    second: Tileset_RuinsWalls_32x32_37
+  - first:
+      213: 9014038120686060794
+    second: Tileset_RuinsWalls_32x32_38
+  - first:
+      213: -7185393576373585597
+    second: Tileset_RuinsWalls_32x32_39
+  - first:
+      213: 7004314760096869213
+    second: Tileset_RuinsWalls_32x32_40
+  - first:
+      213: 8278854471757942491
+    second: Tileset_RuinsWalls_32x32_41
+  - first:
+      213: -1994899035271933670
+    second: Tileset_RuinsWalls_32x32_42
+  - first:
+      213: 1696914453003435570
+    second: Tileset_RuinsWalls_32x32_43
+  - first:
+      213: -8705841175665276186
+    second: Tileset_RuinsWalls_32x32_44
+  - first:
+      213: -4826358390961190956
+    second: Tileset_RuinsWalls_32x32_45
+  - first:
+      213: 6509328199535092661
+    second: Tileset_RuinsWalls_32x32_46
+  - first:
+      213: 9169323055276481831
+    second: Tileset_RuinsWalls_32x32_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6247412ff616aff52bad259dfbf35bb7
+      internalID: -743350166882269342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7020d63f84585b99a3f6da62bea4a9
+      internalID: 6582156265112236140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b958f0c9a328f1a33cbdfc12a033a9e5
+      internalID: -6633476092207277895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_3
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4554cdcc2cbbe4ac029a41e53c57674b
+      internalID: -5988455803406953403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_4
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dad1370d04a11b266a37283aed2a62a
+      internalID: -5615625001260307043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_5
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4355b972925811dd688c9b410dcca483
+      internalID: -2517133330710178493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_6
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e0d870b0d74df19547a63361551508
+      internalID: -1058953184554721102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66f01cdf72582de317d3281be460bd9
+      internalID: -2413324704090591242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_8
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e543b24e880e0f8e751ecffcb5ba29
+      internalID: 1084954431822488968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eeeea3dd58015770f01cd28a75570cb
+      internalID: 8580906318379544110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf379f869e425d26cc2a6b33777b5bb
+      internalID: -3303983607814950101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1061b7f6bbee7804b5b5a2e6f7c1a88c
+      internalID: 322269864422498576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_12
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7439c9a898649f3a169319c5dff793
+      internalID: -6961271273310030689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_13
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c369c5953ab3aaeede57a0778449312e
+      internalID: -1248988882439673405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf16cf884a673c3e0bdbd04ef98f7ba
+      internalID: -4362960523958095492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6fb95fa68c3820a7130ad54b548e2d
+      internalID: 2321760254107938687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b636468d3624bedd9eac1243581873
+      internalID: -4745608126945380828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22b293191baf91a24907f6d2754f157
+      internalID: 1943789846944885682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_18
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a532e3508656b8c7a60ca950241c2ca7
+      internalID: -4055396329564458331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_19
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f18cdf7c34a47d8e27c5993e3bcce1
+      internalID: 9053418861852684640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f4ea3556cd8ee877d70197d8d9a350
+      internalID: -1689187040061885277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_21
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7180b00d66cb0c7f10d2d401b8da43a
+      internalID: -4057623597881288473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_22
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a67ef52e603bb1a28f41ac2c934c98
+      internalID: -5675837150566897950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_23
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a521e00900119326593fa2da95e7d45e
+      internalID: 2779584086881083813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_24
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6530323b1b979d28addc6f83cc7ad23c
+      internalID: 2926661476073746533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_25
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f53a4f56b380ab510fb791acc7aaa4
+      internalID: -6088669512927087116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_26
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b169475456550840203251c5f7d4ffe
+      internalID: -8912512313566423493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_27
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94484d14c3c4de0763f9a1f8f4c3f903
+      internalID: 567106945233537172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39973f565687196e6a422cb9cd0f182f
+      internalID: 7933521023473784633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366573f8a07b03d3a51835d1b2edc39c
+      internalID: -3241611375483329226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_30
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115032bffa0f9a221b985f8802475933
+      internalID: 2493322913326977041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_31
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4ea8cee34a4900bef3da7f3f3e99da
+      internalID: 20630015585046171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_32
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09c0ee61705faccb9e48f5f9ec002a4
+      internalID: -3676620545592484624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_33
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0262f30a6785311fc9bd0017554abca
+      internalID: 1248474176880060144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_34
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53372e82591cdea17eec1c7fc17cc90b
+      internalID: -6782952818011654317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_35
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4695fec4e8e8b9826dbf5bba572e35
+      internalID: -5050531049313581492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_36
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7d30cb3f498f70adb4a4487d26ff98
+      internalID: 8110781992258272667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_37
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd135e1424a84687ae92744898f162fa
+      internalID: -8699080757305535523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_38
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa84528fe94b187dfea3f8ad3487dcb6
+      internalID: 9014038120686060794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_39
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f9e0b49c5a489c8c99aa29d34405b1
+      internalID: -7185393576373585597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_40
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6b99f22953346188893c2fb347f443
+      internalID: 7004314760096869213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_41
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4e49604766e472bed458b91a4bcb72
+      internalID: 8278854471757942491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_42
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad1d897e5b150e45e6e8e0bb0ff35f5
+      internalID: -1994899035271933670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_43
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fe7e51b4a68c170d66dc1cdf507502
+      internalID: 1696914453003435570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_44
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68a808593a32e87eaa184cfcb43a925
+      internalID: -8705841175665276186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_45
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44708549d5405bdf598edf2878004a1
+      internalID: -4826358390961190956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_46
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e3b87382c7555a733d5959e13000e7
+      internalID: 6509328199535092661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_RuinsWalls_32x32_47
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27dd8dd4bcfa3f7f1761e130581ee355
+      internalID: 9169323055276481831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tileset_RuinsWalls_32x32_0: -743350166882269342
+      Tileset_RuinsWalls_32x32_1: 6582156265112236140
+      Tileset_RuinsWalls_32x32_2: -6633476092207277895
+      Tileset_RuinsWalls_32x32_3: -5988455803406953403
+      Tileset_RuinsWalls_32x32_4: -5615625001260307043
+      Tileset_RuinsWalls_32x32_5: -2517133330710178493
+      Tileset_RuinsWalls_32x32_6: -1058953184554721102
+      Tileset_RuinsWalls_32x32_7: -2413324704090591242
+      Tileset_RuinsWalls_32x32_8: 1084954431822488968
+      Tileset_RuinsWalls_32x32_9: 8580906318379544110
+      Tileset_RuinsWalls_32x32_10: -3303983607814950101
+      Tileset_RuinsWalls_32x32_11: 322269864422498576
+      Tileset_RuinsWalls_32x32_12: -6961271273310030689
+      Tileset_RuinsWalls_32x32_13: -1248988882439673405
+      Tileset_RuinsWalls_32x32_14: -4362960523958095492
+      Tileset_RuinsWalls_32x32_15: 2321760254107938687
+      Tileset_RuinsWalls_32x32_16: -4745608126945380828
+      Tileset_RuinsWalls_32x32_17: 1943789846944885682
+      Tileset_RuinsWalls_32x32_18: -4055396329564458331
+      Tileset_RuinsWalls_32x32_19: 9053418861852684640
+      Tileset_RuinsWalls_32x32_20: -1689187040061885277
+      Tileset_RuinsWalls_32x32_21: -4057623597881288473
+      Tileset_RuinsWalls_32x32_22: -5675837150566897950
+      Tileset_RuinsWalls_32x32_23: 2779584086881083813
+      Tileset_RuinsWalls_32x32_24: 2926661476073746533
+      Tileset_RuinsWalls_32x32_25: -6088669512927087116
+      Tileset_RuinsWalls_32x32_26: -8912512313566423493
+      Tileset_RuinsWalls_32x32_27: 567106945233537172
+      Tileset_RuinsWalls_32x32_28: 7933521023473784633
+      Tileset_RuinsWalls_32x32_29: -3241611375483329226
+      Tileset_RuinsWalls_32x32_30: 2493322913326977041
+      Tileset_RuinsWalls_32x32_31: 20630015585046171
+      Tileset_RuinsWalls_32x32_32: -3676620545592484624
+      Tileset_RuinsWalls_32x32_33: 1248474176880060144
+      Tileset_RuinsWalls_32x32_34: -6782952818011654317
+      Tileset_RuinsWalls_32x32_35: -5050531049313581492
+      Tileset_RuinsWalls_32x32_36: 8110781992258272667
+      Tileset_RuinsWalls_32x32_37: -8699080757305535523
+      Tileset_RuinsWalls_32x32_38: 9014038120686060794
+      Tileset_RuinsWalls_32x32_39: -7185393576373585597
+      Tileset_RuinsWalls_32x32_40: 7004314760096869213
+      Tileset_RuinsWalls_32x32_41: 8278854471757942491
+      Tileset_RuinsWalls_32x32_42: -1994899035271933670
+      Tileset_RuinsWalls_32x32_43: 1696914453003435570
+      Tileset_RuinsWalls_32x32_44: -8705841175665276186
+      Tileset_RuinsWalls_32x32_45: -4826358390961190956
+      Tileset_RuinsWalls_32x32_46: 6509328199535092661
+      Tileset_RuinsWalls_32x32_47: 9169323055276481831
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,6632 @@
+fileFormatVersion: 2
+guid: c2d08a5d264dc5e4f857c33866073e13
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2096042761840728339
+    second: Tileset_AncientRuins_32x32_0
+  - first:
+      213: -2560524968503300889
+    second: Tileset_AncientRuins_32x32_1
+  - first:
+      213: -1093768763882493818
+    second: Tileset_AncientRuins_32x32_2
+  - first:
+      213: -8054228716309737971
+    second: Tileset_AncientRuins_32x32_3
+  - first:
+      213: -6896523167183760779
+    second: Tileset_AncientRuins_32x32_4
+  - first:
+      213: 8279807031276507845
+    second: Tileset_AncientRuins_32x32_5
+  - first:
+      213: -4464820912412315353
+    second: Tileset_AncientRuins_32x32_6
+  - first:
+      213: 3782636320913822967
+    second: Tileset_AncientRuins_32x32_7
+  - first:
+      213: -5976101874777772394
+    second: Tileset_AncientRuins_32x32_8
+  - first:
+      213: -8530623951313479937
+    second: Tileset_AncientRuins_32x32_9
+  - first:
+      213: 6957712181046433317
+    second: Tileset_AncientRuins_32x32_10
+  - first:
+      213: 6443128166374278837
+    second: Tileset_AncientRuins_32x32_11
+  - first:
+      213: 2336037559175066567
+    second: Tileset_AncientRuins_32x32_12
+  - first:
+      213: 1436979585869662834
+    second: Tileset_AncientRuins_32x32_13
+  - first:
+      213: 5823036048785143927
+    second: Tileset_AncientRuins_32x32_14
+  - first:
+      213: -4987282400946687260
+    second: Tileset_AncientRuins_32x32_15
+  - first:
+      213: -1909116377709654696
+    second: Tileset_AncientRuins_32x32_16
+  - first:
+      213: 3529503191010906988
+    second: Tileset_AncientRuins_32x32_17
+  - first:
+      213: 8240597468087474758
+    second: Tileset_AncientRuins_32x32_18
+  - first:
+      213: -2533341319707853005
+    second: Tileset_AncientRuins_32x32_19
+  - first:
+      213: -4820619179211322872
+    second: Tileset_AncientRuins_32x32_20
+  - first:
+      213: 670318251150503625
+    second: Tileset_AncientRuins_32x32_21
+  - first:
+      213: 8871766015920826757
+    second: Tileset_AncientRuins_32x32_22
+  - first:
+      213: -5832148302931186219
+    second: Tileset_AncientRuins_32x32_23
+  - first:
+      213: -4923718697241220836
+    second: Tileset_AncientRuins_32x32_24
+  - first:
+      213: -7997088018104871981
+    second: Tileset_AncientRuins_32x32_25
+  - first:
+      213: -1190425164344398700
+    second: Tileset_AncientRuins_32x32_26
+  - first:
+      213: 2186014733864123291
+    second: Tileset_AncientRuins_32x32_27
+  - first:
+      213: -3197166291498219105
+    second: Tileset_AncientRuins_32x32_28
+  - first:
+      213: -6946015283368754102
+    second: Tileset_AncientRuins_32x32_29
+  - first:
+      213: 2936298135243962345
+    second: Tileset_AncientRuins_32x32_30
+  - first:
+      213: 3967780207448424266
+    second: Tileset_AncientRuins_32x32_31
+  - first:
+      213: 9141454552908434037
+    second: Tileset_AncientRuins_32x32_32
+  - first:
+      213: -7597131543092079997
+    second: Tileset_AncientRuins_32x32_33
+  - first:
+      213: -1496027296041749027
+    second: Tileset_AncientRuins_32x32_34
+  - first:
+      213: 3617666293842763088
+    second: Tileset_AncientRuins_32x32_35
+  - first:
+      213: -6791200823325054490
+    second: Tileset_AncientRuins_32x32_36
+  - first:
+      213: -5457185509306401353
+    second: Tileset_AncientRuins_32x32_37
+  - first:
+      213: -2702056861448095458
+    second: Tileset_AncientRuins_32x32_38
+  - first:
+      213: -122973123353167947
+    second: Tileset_AncientRuins_32x32_39
+  - first:
+      213: 688171359095837370
+    second: Tileset_AncientRuins_32x32_40
+  - first:
+      213: -9097592234977237679
+    second: Tileset_AncientRuins_32x32_41
+  - first:
+      213: -266717710408218824
+    second: Tileset_AncientRuins_32x32_42
+  - first:
+      213: -8599908319398971050
+    second: Tileset_AncientRuins_32x32_43
+  - first:
+      213: -7996157791673688455
+    second: Tileset_AncientRuins_32x32_44
+  - first:
+      213: -3140868440294752643
+    second: Tileset_AncientRuins_32x32_45
+  - first:
+      213: -7667904358081258424
+    second: Tileset_AncientRuins_32x32_46
+  - first:
+      213: 5611520591159774369
+    second: Tileset_AncientRuins_32x32_47
+  - first:
+      213: -578134012923084455
+    second: Tileset_AncientRuins_32x32_48
+  - first:
+      213: -4019330645835472381
+    second: Tileset_AncientRuins_32x32_49
+  - first:
+      213: -1767908219701577522
+    second: Tileset_AncientRuins_32x32_50
+  - first:
+      213: -3953469039215811272
+    second: Tileset_AncientRuins_32x32_51
+  - first:
+      213: -9089493112862473967
+    second: Tileset_AncientRuins_32x32_52
+  - first:
+      213: 1271865876774452931
+    second: Tileset_AncientRuins_32x32_53
+  - first:
+      213: -8892798537433582211
+    second: Tileset_AncientRuins_32x32_54
+  - first:
+      213: 5353946006291674136
+    second: Tileset_AncientRuins_32x32_55
+  - first:
+      213: 8197601380457467428
+    second: Tileset_AncientRuins_32x32_56
+  - first:
+      213: 3084981323694659235
+    second: Tileset_AncientRuins_32x32_57
+  - first:
+      213: 7532480696513757225
+    second: Tileset_AncientRuins_32x32_58
+  - first:
+      213: 79405932006971395
+    second: Tileset_AncientRuins_32x32_59
+  - first:
+      213: -618475041110732273
+    second: Tileset_AncientRuins_32x32_60
+  - first:
+      213: 8619725280731497644
+    second: Tileset_AncientRuins_32x32_61
+  - first:
+      213: 370401491020899992
+    second: Tileset_AncientRuins_32x32_62
+  - first:
+      213: 8125694027680370066
+    second: Tileset_AncientRuins_32x32_63
+  - first:
+      213: 3936295435984537803
+    second: Tileset_AncientRuins_32x32_64
+  - first:
+      213: 7433298674952519499
+    second: Tileset_AncientRuins_32x32_65
+  - first:
+      213: -2030719587096497285
+    second: Tileset_AncientRuins_32x32_66
+  - first:
+      213: -7798938917304286798
+    second: Tileset_AncientRuins_32x32_67
+  - first:
+      213: 1157708998893776725
+    second: Tileset_AncientRuins_32x32_68
+  - first:
+      213: 4481086433654043292
+    second: Tileset_AncientRuins_32x32_69
+  - first:
+      213: -6165196017874573737
+    second: Tileset_AncientRuins_32x32_70
+  - first:
+      213: 201575809199669936
+    second: Tileset_AncientRuins_32x32_71
+  - first:
+      213: -1825868673214941548
+    second: Tileset_AncientRuins_32x32_72
+  - first:
+      213: 3675341901987354072
+    second: Tileset_AncientRuins_32x32_73
+  - first:
+      213: 372218410346381571
+    second: Tileset_AncientRuins_32x32_74
+  - first:
+      213: 3977952858418966156
+    second: Tileset_AncientRuins_32x32_75
+  - first:
+      213: -2893430799332557169
+    second: Tileset_AncientRuins_32x32_76
+  - first:
+      213: 8642885388726855796
+    second: Tileset_AncientRuins_32x32_77
+  - first:
+      213: 868009662133631786
+    second: Tileset_AncientRuins_32x32_78
+  - first:
+      213: 6770245726774001799
+    second: Tileset_AncientRuins_32x32_79
+  - first:
+      213: 6801706418568452643
+    second: Tileset_AncientRuins_32x32_80
+  - first:
+      213: -5616973147823828011
+    second: Tileset_AncientRuins_32x32_81
+  - first:
+      213: 2645500871744376175
+    second: Tileset_AncientRuins_32x32_82
+  - first:
+      213: -219092876460948273
+    second: Tileset_AncientRuins_32x32_83
+  - first:
+      213: -6457755338191297162
+    second: Tileset_AncientRuins_32x32_84
+  - first:
+      213: -2339391426813485468
+    second: Tileset_AncientRuins_32x32_85
+  - first:
+      213: -3152400392469384467
+    second: Tileset_AncientRuins_32x32_86
+  - first:
+      213: 5796468645833737787
+    second: Tileset_AncientRuins_32x32_87
+  - first:
+      213: 8654698436864017989
+    second: Tileset_AncientRuins_32x32_88
+  - first:
+      213: -6581423181444325733
+    second: Tileset_AncientRuins_32x32_89
+  - first:
+      213: 6168521860340582167
+    second: Tileset_AncientRuins_32x32_90
+  - first:
+      213: -711070376128833719
+    second: Tileset_AncientRuins_32x32_91
+  - first:
+      213: 1457341606135874304
+    second: Tileset_AncientRuins_32x32_92
+  - first:
+      213: -6168383536821605532
+    second: Tileset_AncientRuins_32x32_93
+  - first:
+      213: 2538434943269808788
+    second: Tileset_AncientRuins_32x32_94
+  - first:
+      213: -5934303703149921525
+    second: Tileset_AncientRuins_32x32_95
+  - first:
+      213: -1354704838135898347
+    second: Tileset_AncientRuins_32x32_96
+  - first:
+      213: 6316951628299633499
+    second: Tileset_AncientRuins_32x32_97
+  - first:
+      213: 4128275691163336895
+    second: Tileset_AncientRuins_32x32_98
+  - first:
+      213: -182528548362240573
+    second: Tileset_AncientRuins_32x32_99
+  - first:
+      213: 1574152662046082601
+    second: Tileset_AncientRuins_32x32_100
+  - first:
+      213: 7682430004435913178
+    second: Tileset_AncientRuins_32x32_101
+  - first:
+      213: -2686719613799455666
+    second: Tileset_AncientRuins_32x32_102
+  - first:
+      213: -2639327905371030393
+    second: Tileset_AncientRuins_32x32_103
+  - first:
+      213: 8140072669900960276
+    second: Tileset_AncientRuins_32x32_104
+  - first:
+      213: -8248784176768358568
+    second: Tileset_AncientRuins_32x32_105
+  - first:
+      213: 8278252877265731581
+    second: Tileset_AncientRuins_32x32_106
+  - first:
+      213: 7237661374650246321
+    second: Tileset_AncientRuins_32x32_107
+  - first:
+      213: 1205326097997363048
+    second: Tileset_AncientRuins_32x32_108
+  - first:
+      213: -3657483420796407586
+    second: Tileset_AncientRuins_32x32_109
+  - first:
+      213: 5994455406206939112
+    second: Tileset_AncientRuins_32x32_110
+  - first:
+      213: 3364991363569682930
+    second: Tileset_AncientRuins_32x32_111
+  - first:
+      213: 5168994934045531268
+    second: Tileset_AncientRuins_32x32_112
+  - first:
+      213: -936945575864387291
+    second: Tileset_AncientRuins_32x32_113
+  - first:
+      213: 553769322776534136
+    second: Tileset_AncientRuins_32x32_114
+  - first:
+      213: -7488913284215956889
+    second: Tileset_AncientRuins_32x32_115
+  - first:
+      213: -7777179049999137517
+    second: Tileset_AncientRuins_32x32_116
+  - first:
+      213: 557186684522105866
+    second: Tileset_AncientRuins_32x32_117
+  - first:
+      213: 1960833569043256451
+    second: Tileset_AncientRuins_32x32_118
+  - first:
+      213: 5632413311395913004
+    second: Tileset_AncientRuins_32x32_119
+  - first:
+      213: 3494761529219576931
+    second: Tileset_AncientRuins_32x32_120
+  - first:
+      213: -9097738118028140008
+    second: Tileset_AncientRuins_32x32_121
+  - first:
+      213: -2813872831053299387
+    second: Tileset_AncientRuins_32x32_122
+  - first:
+      213: -7206651668332986357
+    second: Tileset_AncientRuins_32x32_123
+  - first:
+      213: -2390502386395854170
+    second: Tileset_AncientRuins_32x32_124
+  - first:
+      213: 1996891131001692657
+    second: Tileset_AncientRuins_32x32_125
+  - first:
+      213: 5566206860400553812
+    second: Tileset_AncientRuins_32x32_126
+  - first:
+      213: -4033486325328028433
+    second: Tileset_AncientRuins_32x32_127
+  - first:
+      213: 3381023795112959343
+    second: Tileset_AncientRuins_32x32_128
+  - first:
+      213: -3877950217739534001
+    second: Tileset_AncientRuins_32x32_129
+  - first:
+      213: -5065279919313581020
+    second: Tileset_AncientRuins_32x32_130
+  - first:
+      213: 241452908602481886
+    second: Tileset_AncientRuins_32x32_131
+  - first:
+      213: -5031144781806051961
+    second: Tileset_AncientRuins_32x32_132
+  - first:
+      213: -4528487054459501928
+    second: Tileset_AncientRuins_32x32_133
+  - first:
+      213: 6865063211378055644
+    second: Tileset_AncientRuins_32x32_134
+  - first:
+      213: -8191164062162530277
+    second: Tileset_AncientRuins_32x32_135
+  - first:
+      213: 3196843227998258833
+    second: Tileset_AncientRuins_32x32_136
+  - first:
+      213: -3791145539053682779
+    second: Tileset_AncientRuins_32x32_137
+  - first:
+      213: -2072431002847062578
+    second: Tileset_AncientRuins_32x32_138
+  - first:
+      213: -6622719118068623715
+    second: Tileset_AncientRuins_32x32_139
+  - first:
+      213: 1580687751030261934
+    second: Tileset_AncientRuins_32x32_140
+  - first:
+      213: 1391746697034348670
+    second: Tileset_AncientRuins_32x32_141
+  - first:
+      213: 6346390538655808433
+    second: Tileset_AncientRuins_32x32_142
+  - first:
+      213: 8555754161606098047
+    second: Tileset_AncientRuins_32x32_143
+  - first:
+      213: 6056391470549585113
+    second: Tileset_AncientRuins_32x32_144
+  - first:
+      213: -4604439571536096575
+    second: Tileset_AncientRuins_32x32_145
+  - first:
+      213: 5480460269847836333
+    second: Tileset_AncientRuins_32x32_146
+  - first:
+      213: 7950520162772488989
+    second: Tileset_AncientRuins_32x32_147
+  - first:
+      213: -1647420626675857651
+    second: Tileset_AncientRuins_32x32_148
+  - first:
+      213: 5584095208834239715
+    second: Tileset_AncientRuins_32x32_149
+  - first:
+      213: -3602380460195568121
+    second: Tileset_AncientRuins_32x32_150
+  - first:
+      213: -6835619455516281714
+    second: Tileset_AncientRuins_32x32_151
+  - first:
+      213: 5505324869201960103
+    second: Tileset_AncientRuins_32x32_152
+  - first:
+      213: 4162384480121913709
+    second: Tileset_AncientRuins_32x32_153
+  - first:
+      213: 5244860682110311618
+    second: Tileset_AncientRuins_32x32_154
+  - first:
+      213: -1101775595259784647
+    second: Tileset_AncientRuins_32x32_155
+  - first:
+      213: -128048672680501384
+    second: Tileset_AncientRuins_32x32_156
+  - first:
+      213: 7419666127187849984
+    second: Tileset_AncientRuins_32x32_157
+  - first:
+      213: -7988133617813289480
+    second: Tileset_AncientRuins_32x32_158
+  - first:
+      213: -5428215740795888501
+    second: Tileset_AncientRuins_32x32_159
+  - first:
+      213: -5648786658334698991
+    second: Tileset_AncientRuins_32x32_160
+  - first:
+      213: 5402030529443614754
+    second: Tileset_AncientRuins_32x32_161
+  - first:
+      213: -195647836515609938
+    second: Tileset_AncientRuins_32x32_162
+  - first:
+      213: 161158727550028778
+    second: Tileset_AncientRuins_32x32_163
+  - first:
+      213: 3922036482730030842
+    second: Tileset_AncientRuins_32x32_164
+  - first:
+      213: -1400634642879333477
+    second: Tileset_AncientRuins_32x32_165
+  - first:
+      213: 8791968044271788552
+    second: Tileset_AncientRuins_32x32_166
+  - first:
+      213: -9151699019091019425
+    second: Tileset_AncientRuins_32x32_167
+  - first:
+      213: -7425603371361841584
+    second: Tileset_AncientRuins_32x32_168
+  - first:
+      213: 4139109900071014165
+    second: Tileset_AncientRuins_32x32_169
+  - first:
+      213: -688232502482786008
+    second: Tileset_AncientRuins_32x32_170
+  - first:
+      213: -8517241630931195783
+    second: Tileset_AncientRuins_32x32_171
+  - first:
+      213: -1488318879869270696
+    second: Tileset_AncientRuins_32x32_172
+  - first:
+      213: 2260331409172575304
+    second: Tileset_AncientRuins_32x32_173
+  - first:
+      213: -1194258049127635566
+    second: Tileset_AncientRuins_32x32_174
+  - first:
+      213: -5271682135651055134
+    second: Tileset_AncientRuins_32x32_175
+  - first:
+      213: 1216816296087174592
+    second: Tileset_AncientRuins_32x32_176
+  - first:
+      213: -1498513911509673644
+    second: Tileset_AncientRuins_32x32_177
+  - first:
+      213: 4872179181852356216
+    second: Tileset_AncientRuins_32x32_178
+  - first:
+      213: 8494641071554374387
+    second: Tileset_AncientRuins_32x32_179
+  - first:
+      213: -3291215071854197863
+    second: Tileset_AncientRuins_32x32_180
+  - first:
+      213: 7009535031614663207
+    second: Tileset_AncientRuins_32x32_181
+  - first:
+      213: 217990980663203344
+    second: Tileset_AncientRuins_32x32_182
+  - first:
+      213: -2012280201667267174
+    second: Tileset_AncientRuins_32x32_183
+  - first:
+      213: -5209029396106893265
+    second: Tileset_AncientRuins_32x32_184
+  - first:
+      213: 6898165485822005304
+    second: Tileset_AncientRuins_32x32_185
+  - first:
+      213: 6986699895547933815
+    second: Tileset_AncientRuins_32x32_186
+  - first:
+      213: 1331003557597281926
+    second: Tileset_AncientRuins_32x32_187
+  - first:
+      213: 959378645189751699
+    second: Tileset_AncientRuins_32x32_188
+  - first:
+      213: 9118255722812253242
+    second: Tileset_AncientRuins_32x32_189
+  - first:
+      213: -4160277848139429348
+    second: Tileset_AncientRuins_32x32_190
+  - first:
+      213: -1538844754952782431
+    second: Tileset_AncientRuins_32x32_191
+  - first:
+      213: 8608836864156498948
+    second: Tileset_AncientRuins_32x32_192
+  - first:
+      213: 7430158655673414503
+    second: Tileset_AncientRuins_32x32_193
+  - first:
+      213: 5746945942023560998
+    second: Tileset_AncientRuins_32x32_194
+  - first:
+      213: -6011811294871439180
+    second: Tileset_AncientRuins_32x32_195
+  - first:
+      213: -5853601724741946462
+    second: Tileset_AncientRuins_32x32_196
+  - first:
+      213: -4066434799244151547
+    second: Tileset_AncientRuins_32x32_197
+  - first:
+      213: -5352450396345515155
+    second: Tileset_AncientRuins_32x32_198
+  - first:
+      213: 655387854445838928
+    second: Tileset_AncientRuins_32x32_199
+  - first:
+      213: 7147307598527351526
+    second: Tileset_AncientRuins_32x32_200
+  - first:
+      213: -8633303030744014205
+    second: Tileset_AncientRuins_32x32_201
+  - first:
+      213: 5753193939711208284
+    second: Tileset_AncientRuins_32x32_202
+  - first:
+      213: 8836996725036421648
+    second: Tileset_AncientRuins_32x32_203
+  - first:
+      213: -3244052539828454212
+    second: Tileset_AncientRuins_32x32_204
+  - first:
+      213: -1995829438737123751
+    second: Tileset_AncientRuins_32x32_205
+  - first:
+      213: -1191411659463259307
+    second: Tileset_AncientRuins_32x32_206
+  - first:
+      213: -6931676536316612335
+    second: Tileset_AncientRuins_32x32_207
+  - first:
+      213: -71010863007956650
+    second: Tileset_AncientRuins_32x32_208
+  - first:
+      213: -8874716407705557417
+    second: Tileset_AncientRuins_32x32_209
+  - first:
+      213: 3643769779292114336
+    second: Tileset_AncientRuins_32x32_210
+  - first:
+      213: 8333608183928265067
+    second: Tileset_AncientRuins_32x32_211
+  - first:
+      213: -7416845579743514742
+    second: Tileset_AncientRuins_32x32_212
+  - first:
+      213: -2084670531013588696
+    second: Tileset_AncientRuins_32x32_213
+  - first:
+      213: 7948276629625597178
+    second: Tileset_AncientRuins_32x32_214
+  - first:
+      213: -3332006914666202141
+    second: Tileset_AncientRuins_32x32_215
+  - first:
+      213: 3163784951711915341
+    second: Tileset_AncientRuins_32x32_216
+  - first:
+      213: 6325008201747164791
+    second: Tileset_AncientRuins_32x32_217
+  - first:
+      213: -5968454761423705510
+    second: Tileset_AncientRuins_32x32_218
+  - first:
+      213: -3774720214624977914
+    second: Tileset_AncientRuins_32x32_219
+  - first:
+      213: 9192267670798445406
+    second: Tileset_AncientRuins_32x32_220
+  - first:
+      213: -2534695228480768667
+    second: Tileset_AncientRuins_32x32_221
+  - first:
+      213: 1930362453589400206
+    second: Tileset_AncientRuins_32x32_222
+  - first:
+      213: -667776197411014800
+    second: Tileset_AncientRuins_32x32_223
+  - first:
+      213: 2405205626611810142
+    second: Tileset_AncientRuins_32x32_224
+  - first:
+      213: 3264585844929419023
+    second: Tileset_AncientRuins_32x32_225
+  - first:
+      213: -6673559371358807699
+    second: Tileset_AncientRuins_32x32_226
+  - first:
+      213: 961606205824075974
+    second: Tileset_AncientRuins_32x32_227
+  - first:
+      213: -3628080015410297629
+    second: Tileset_AncientRuins_32x32_228
+  - first:
+      213: -1348764377664967749
+    second: Tileset_AncientRuins_32x32_229
+  - first:
+      213: 4464272283666642476
+    second: Tileset_AncientRuins_32x32_230
+  - first:
+      213: 5154105281699942803
+    second: Tileset_AncientRuins_32x32_231
+  - first:
+      213: -5394163166273561345
+    second: Tileset_AncientRuins_32x32_232
+  - first:
+      213: -728452142690151073
+    second: Tileset_AncientRuins_32x32_233
+  - first:
+      213: 4157572882171912403
+    second: Tileset_AncientRuins_32x32_234
+  - first:
+      213: -6113363941441806460
+    second: Tileset_AncientRuins_32x32_235
+  - first:
+      213: -2565830883494790710
+    second: Tileset_AncientRuins_32x32_236
+  - first:
+      213: -6805033382502159215
+    second: Tileset_AncientRuins_32x32_237
+  - first:
+      213: 5101628164075211082
+    second: Tileset_AncientRuins_32x32_238
+  - first:
+      213: -4216792360804649686
+    second: Tileset_AncientRuins_32x32_239
+  - first:
+      213: -4001599728153185207
+    second: Tileset_AncientRuins_32x32_240
+  - first:
+      213: -910242208403165084
+    second: Tileset_AncientRuins_32x32_241
+  - first:
+      213: -6052634528544530886
+    second: Tileset_AncientRuins_32x32_242
+  - first:
+      213: 3122705145485648906
+    second: Tileset_AncientRuins_32x32_243
+  - first:
+      213: -7863108040166680476
+    second: Tileset_AncientRuins_32x32_244
+  - first:
+      213: 8904063362612679529
+    second: Tileset_AncientRuins_32x32_245
+  - first:
+      213: -7610900229022461798
+    second: Tileset_AncientRuins_32x32_246
+  - first:
+      213: 5931445962218341770
+    second: Tileset_AncientRuins_32x32_247
+  - first:
+      213: 5917045565375549711
+    second: Tileset_AncientRuins_32x32_248
+  - first:
+      213: -1186378235746802384
+    second: Tileset_AncientRuins_32x32_249
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_0
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 416
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6674a2365ce9e2ad628049f66753c4
+      internalID: -2096042761840728339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_1
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 416
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7acd77d1b3077dc6625ed3db3f4c640
+      internalID: -2560524968503300889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_2
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 416
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a85db21a27d2f0e557b457021d6541
+      internalID: -1093768763882493818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_3
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 416
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8e9bd8a7a13990f98b3aee65a6698a
+      internalID: -8054228716309737971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_4
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 416
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7592c202b8a04aa07aeb65cc072212c4
+      internalID: -6896523167183760779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_5
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 416
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c592046ca0c8e772e6b3eb5e47fbe2f0
+      internalID: 8279807031276507845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_6
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 416
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b1ed2909c509c21201236fd46b20ef
+      internalID: -4464820912412315353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_7
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 416
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7148f4eb19f7e34ede5a54308b3b747
+      internalID: 3782636320913822967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_8
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 416
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962e53f4019f10ad7a48eaf4f3456384
+      internalID: -5976101874777772394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_9
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 416
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5685a5b6229d89c519127f711d7259
+      internalID: -8530623951313479937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_10
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2556ae785dc28e60ab1d2d6062644fcb
+      internalID: 6957712181046433317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_11
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5860d1fee966a596a7235609eb216d2
+      internalID: 6443128166374278837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_12
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b39980c8456b206d5c218ad030bc39
+      internalID: 2336037559175066567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_13
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ca3fe5512df113251a4cd8fe92777b
+      internalID: 1436979585869662834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_14
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f821426f94cf5031dbc462a4b2f3cb
+      internalID: 5823036048785143927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_15
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f20381149dc9ba0fb55138fea70cab
+      internalID: -4987282400946687260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_16
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584dbcf7c47481e54438ddba96f8a805
+      internalID: -1909116377709654696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_17
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c13d0bd7350fb30ae7a29a83725297c
+      internalID: 3529503191010906988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_18
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465a5696bc7b5c72ca819a80e0a28d35
+      internalID: 8240597468087474758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_19
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337ffeef7dc3d7dc603dd74f55ed1dfe
+      internalID: -2533341319707853005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_20
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088aacb165b819bd6e642a1b3d281740
+      internalID: -4820619179211322872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_21
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96e49dee5724d09b3afd06f569f428e
+      internalID: 670318251150503625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_22
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e957d52fd81e7b1ba10a3555a771f0
+      internalID: 8871766015920826757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_23
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ad63be040c10affeb8e8f85f02607d
+      internalID: -5832148302931186219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_24
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce9fc8cee6fabbb70539973beea65bf
+      internalID: -4923718697241220836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_25
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3935363d1a2049141367ae91bda2cbd
+      internalID: -7997088018104871981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_26
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ec90c39ec27aef729eb475ba16694f
+      internalID: -1190425164344398700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_27
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 384
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bbbbd85d148561e8edc33846c839ca1
+      internalID: 2186014733864123291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f49657b3262a1d38d22c3348b5a2da9
+      internalID: -3197166291498219105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a045fbee6cb9a9fe3c8e2e8a6652b7c
+      internalID: -6946015283368754102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_30
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b7dbc998d3bf28e151caebb38f61a0
+      internalID: 2936298135243962345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_31
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4affc99313631037269523897995a9d6
+      internalID: 3967780207448424266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_32
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750a7c7c7bf8dc7e5375058e5b692c6e
+      internalID: 9141454552908434037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_33
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d214e61c91919610901d6dc07c7cc6
+      internalID: -7597131543092079997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_34
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb524bd190b3debc2b7f92970eb3fc6
+      internalID: -1496027296041749027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_35
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50dd66b8538834321725c6447b9b78fa
+      internalID: 3617666293842763088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_36
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a95e1fd5cec0a1ae0476aec3b0d0b0
+      internalID: -6791200823325054490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_37
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7fd6154b12e44b45fbde1b2ace9b3e4
+      internalID: -5457185509306401353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_38
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb97ac2995d80da956a4f024b62689a
+      internalID: -2702056861448095458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_39
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5379d89981c4bfebfbc702881332bea
+      internalID: -122973123353167947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_40
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba52817b34e08c09120b42152c2f01b7
+      internalID: 688171359095837370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_41
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5165d43a10dcbe818a87c42401b20258
+      internalID: -9097592234977237679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_42
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3807d0cfa76d4cfc7953677daae42a88
+      internalID: -266717710408218824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_43
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56394ca1f2fca68840ecc7c6ddcec274
+      internalID: -8599908319398971050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_44
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795e519bdaf007918a6eb7d49f8281ce
+      internalID: -7996157791673688455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_45
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dfefe69cb6469d4bb8fdd17aa8d3bba
+      internalID: -3140868440294752643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_46
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489ce5d49c2196956570c189a1c827ab
+      internalID: -7667904358081258424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_47
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14cde1d3f20e04d079ef098309cde92
+      internalID: 5611520591159774369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_48
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590126a72d0efaf754d61fa269fc4fa8
+      internalID: -578134012923084455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_49
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 352
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a222ac127838c85899d40a225b39ec
+      internalID: -4019330645835472381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb83149d72077e7c277ad4adf57ee76
+      internalID: -1767908219701577522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_51
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386509efda7422c948445a29f8cc65e2
+      internalID: -3953469039215811272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_52
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1101790b2ca2db81fbb93e3944552bc0
+      internalID: -9089493112862473967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_53
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3fe14bb4693a611acf8c7f95c1330af
+      internalID: 1271865876774452931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_54
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7528a5d86e96840e4da3e55be43f73
+      internalID: -8892798537433582211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_55
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f4a2bb86094d4aa5dc38d383d91cfb
+      internalID: 5353946006291674136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_56
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244e6bd405bbc371f761751e5a2f41c6
+      internalID: 8197601380457467428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_57
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d688412b0ed02a67dd5b50b22be90a
+      internalID: 3084981323694659235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_58
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298030e148bf8868928653e170a37dfe
+      internalID: 7532480696513757225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_59
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03985542461b1a01e24c000746e16640
+      internalID: 79405932006971395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_60
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5226183abc6af7491becf6132bd925
+      internalID: -618475041110732273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_61
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac84743b796a9f77fd89f178c129f843
+      internalID: 8619725280731497644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_62
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9866939031ee23051ab89e9df120861e
+      internalID: 370401491020899992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_63
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cd6699aa43c470c11ef0f5b2edee48
+      internalID: 8125694027680370066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_64
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb88d9f8d787a0360ae357a91d1aea24
+      internalID: 3936295435984537803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_65
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3fedf5c261286785d4b8fb03c99683
+      internalID: 7433298674952519499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_66
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b73af744b6fd1e30c91388662543aba
+      internalID: -2030719587096497285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_67
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c11b11609ac49372a7e3518d0a13c1
+      internalID: -7798938917304286798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_68
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552f566033021110ad143ef65597eaa3
+      internalID: 1157708998893776725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_69
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c72c59d5e04303e3c6a9f98e6e21194
+      internalID: 4481086433654043292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_70
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e6eee7e2d270aa14f0a1e3b4a837fa
+      internalID: -6165196017874573737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_71
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b082a8662124cc02ad580da2a79890ce
+      internalID: 201575809199669936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_72
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947682961d36a9e60d5d6183c986b50e
+      internalID: -1825868673214941548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_73
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89510b0fc6f013303241d45e520fa66
+      internalID: 3675341901987354072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_74
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03818e0fac622a05a43f2973d57bb12a
+      internalID: 372218410346381571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_75
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cee4f730c8734379d8f1b001fffc313
+      internalID: 3977952858418966156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_76
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fbe9b9f0478d8d7c94e4629881680ae
+      internalID: -2893430799332557169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_77
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74687a1578b2f1774a39e0f9062e092d
+      internalID: 8642885388726855796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_78
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2afb145530ca0b0c5b356ca90b2c2aed
+      internalID: 868009662133631786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_79
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878078429ebef45d5c1c5196c9f8570a
+      internalID: 6770245726774001799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_80
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235a4461f383645e54b341c3e9dc05eb
+      internalID: 6801706418568452643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_81
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5930d9bae800cb25e7d9b1a76801b89
+      internalID: -5616973147823828011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_82
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4d4fc106b5b624c82c1c39990dc919
+      internalID: 2645500871744376175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_83
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf04ba8d30a0f5fc53ca748f4f95b579
+      internalID: -219092876460948273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_84
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a5b90cbc7161a6fe9a836d43450a6f
+      internalID: -6457755338191297162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_85
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641e3056e4cf88df14d7ed52977cdf2d
+      internalID: -2339391426813485468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_86
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed720f918b6c40d4c96357f5f986e716
+      internalID: -3152400392469384467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_87
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b069cba85317150f2b8d2020b14bfd0
+      internalID: 5796468645833737787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_88
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458668af5faa1b78f49a379eaa9b3092
+      internalID: 8654698436864017989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_89
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5e7d817c16aaa40178a3e756d7c601
+      internalID: -6581423181444325733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_90
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1707d522f3fd9a555e7a807de7cdc25d
+      internalID: 6168521860340582167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_91
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499789a442c521f6798da756ff5fe654
+      internalID: -711070376128833719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_92
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0043202e788439140ded9ee195de3dea
+      internalID: 1457341606135874304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_93
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646b61d1da7f65aabf7bd4f4ae84e44e
+      internalID: -6168383536821605532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_94
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942a09b721553a232adf8ba48582bfb1
+      internalID: 2538434943269808788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_95
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbb7628391ea5adc17c0c0cb8a2ae74
+      internalID: -5934303703149921525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_96
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151f6893201f33ed18831fa8a851faf5
+      internalID: -1354704838135898347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_97
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b03208c0952aa573622db85052fe184
+      internalID: 6316951628299633499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_98
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc0ab5ade944a39e41b8bb86a2f1a48
+      internalID: 4128275691163336895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_99
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33d8099408777fd0a363b6547990a01
+      internalID: -182528548362240573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_100
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29067e838183d815337c02180f492fe9
+      internalID: 1574152662046082601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_101
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8934c262799d6a7b9e8623fe994d8b
+      internalID: 7682430004435913178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_102
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea46800bfdab6dae868643766d45a0e
+      internalID: -2686719613799455666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_103
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877c95fa40395fdbe0b6dcf3f7ee70b5
+      internalID: -2639327905371030393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_104
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f24f1ff758f770bb788a651fe15031
+      internalID: 8140072669900960276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_105
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e7dbc27e6e868d2ed08eecf2df1110
+      internalID: -8248784176768358568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_106
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7f47be2143e272d71e75fdcb3c6b27
+      internalID: 8278252877265731581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_107
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e49768ac5671642e1e243f8bd37e74
+      internalID: 7237661374650246321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_108
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f7a335b32dba10aca076c0e64c3838
+      internalID: 1205326097997363048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_109
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb08cfb34023ecd556f03e787b26e67
+      internalID: -3657483420796407586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_110
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86fe2946e953053bc8de5703b4059ef
+      internalID: 5994455406206939112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_111
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f209d411d1d9b22ecbd3d27022d14f51
+      internalID: 3364991363569682930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_112
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84dc938981f5bb4720d88be1ccd217b1
+      internalID: 5168994934045531268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_113
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b9ba80f64cfff2613ff0ca7b02e309
+      internalID: -936945575864387291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_114
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789c9adb4362af07e6e458b617ef2f0a
+      internalID: 553769322776534136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_115
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679a9ac40b091298122632c987efda09
+      internalID: -7488913284215956889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_116
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130531fadbe811944700a54d26a98b76
+      internalID: -7777179049999137517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_117
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8c84645686bb079a83e2129ff057b8
+      internalID: 557186684522105866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_118
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83147cfabd47361b73a01766f1fdd065
+      internalID: 1960833569043256451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_119
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5def9d105a2a4ea7608eb0739b9c33
+      internalID: 5632413311395913004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_120
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6374d54318e37f30e25c83c2773bff6d
+      internalID: 3494761529219576931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_121
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e2662f6257be8198db876784bc34cc
+      internalID: -9097738118028140008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_122
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4501f295911df3d87dfa8f4fbb23187e
+      internalID: -2813872831053299387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_123
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4009797dd4fc9b719253ff674da1ef
+      internalID: -7206651668332986357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_124
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ca26b8be3ad3de5c1d2986cbb16dfd
+      internalID: -2390502386395854170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_125
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e17b56e761b61bff7fd7c2f5ad15bc
+      internalID: 1996891131001692657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_126
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546f8404a6233f4d953904cd43f28b42
+      internalID: 5566206860400553812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_127
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5c6db48e2d06c83f73cac2a238dd53
+      internalID: -4033486325328028433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_128
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fddd96c3acfeb2e78a901f73e96255f
+      internalID: 3381023795112959343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_129
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f81fcbed2c02eca30d3833a751cecf5
+      internalID: -3877950217739534001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_130
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240c6519c082b4b96cf567b069dd4566
+      internalID: -5065279919313581020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_131
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5c3c1f24d05903c8ec867166866109
+      internalID: 241452908602481886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_132
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87dde3227ac82dba0bb02a7cf4c6f82b
+      internalID: -5031144781806051961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_133
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9882fc54049527c1cbbf9c435be54a6a
+      internalID: -4528487054459501928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_134
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc99ca3a9e9a455f7948a72ac0fd5c46
+      internalID: 6865063211378055644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_135
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b50db21af23538efc1b15287024d9b1
+      internalID: -8191164062162530277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_136
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9106736ffa775d2c96892ce00ac75107
+      internalID: 3196843227998258833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_137
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ffe5f4372563cbb25b7498af843fcc
+      internalID: -3791145539053682779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_138
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce55cbadfb3e3de31a9f25ac90e7ff92
+      internalID: -2072431002847062578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_139
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd654000d6017a452c084502365a835
+      internalID: -6622719118068623715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_140
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae48f87c22bbef153dcfb74630cd5e64
+      internalID: 1580687751030261934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_141
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e380e463f7a5013d84cb908ea5b4bc7
+      internalID: 1391746697034348670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_142
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1bb7afe91e81258043027e324bfe044
+      internalID: 6346390538655808433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_143
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffc19641425bc767b054eec8796038a
+      internalID: 8555754161606098047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_144
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94cd04ef49f0c54a2016d1b8eca57c0
+      internalID: 6056391470549585113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_145
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d2d6e49abe19c04abf6252cb3996f5
+      internalID: -4604439571536096575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_146
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf6eb2594810e4c7008487819c4c195
+      internalID: 5480460269847836333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_147
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d93a2e1f6eb556e4ced26d5e9b20401
+      internalID: 7950520162772488989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_148
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d87551fab2f23e9727b1020e8dd858e
+      internalID: -1647420626675857651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_149
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38c86b201b17e4dd2be060a1fe76800
+      internalID: 5584095208834239715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_150
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07263cc40ec601cea129f529f346f015
+      internalID: -3602380460195568121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_151
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef43366520023a1540bf87eedf2a8dc
+      internalID: -6835619455516281714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_152
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71ce8d1ccd7664c3743a81421c76ec9
+      internalID: 5505324869201960103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_153
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0144a4a1c2c3396da906dc1a56cd39
+      internalID: 4162384480121913709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_154
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21c997d007dc948c43f02f037dbc483
+      internalID: 5244860682110311618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_155
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399258feeeb4b5f0f68649e9819b82b2
+      internalID: -1101775595259784647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_156
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781feb1e691439fef560552e4343ad95
+      internalID: -128048672680501384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_157
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b3071708f3f766ff8ebd0bc3ec491c
+      internalID: 7419666127187849984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_158
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f805e22bcc722491b05d80f949241e38
+      internalID: -7988133617813289480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_159
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5cad2d8b1aabb477fccb4efb42126f
+      internalID: -5428215740795888501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_160
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1192fe79767a9bb17776425604bfd38b
+      internalID: -5648786658334698991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_161
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22504d3525def74a2b4094e7cfa93a96
+      internalID: 5402030529443614754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_162
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed2694b54eb48fded466a60088088db
+      internalID: -195647836515609938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_163
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eacb1244028d3c02dff1f81d6093f3b7
+      internalID: 161158727550028778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_164
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf63eb566df6d3611747598eb07c44c
+      internalID: 3922036482730030842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_165
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3b129336f28fec1e80d0fb6ca3783f
+      internalID: -1400634642879333477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_166
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e267bb5a58037a826f56f3349ddbb7
+      internalID: 8791968044271788552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_167
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff9c9db3aa2fe80f382262bed049281
+      internalID: -9151699019091019425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_168
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ce088713f5f2985d1fbd6d5b03651e
+      internalID: -7425603371361841584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_169
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150f09308612713906b013d9f416422f
+      internalID: 4139109900071014165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_170
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a9a2762fe872f6fc1f8a44adf6e542
+      internalID: -688232502482786008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_171
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79682deadcadcc89cb39e61f0af380ee
+      internalID: -8517241630931195783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_172
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5885e23cdd6d58ebbf351f0dcd8add87
+      internalID: -1488318879869270696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_173
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b463de704f5e1f46c2f4323e620797
+      internalID: 2260331409172575304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_174
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a598bba1246def92fd628b6c1286d0
+      internalID: -1194258049127635566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_175
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e209bf370739d7b61cb1c0534a574f2c
+      internalID: -5271682135651055134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_176
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0bd2e6df9ffe2104ceab91e4fc3dc1e
+      internalID: 1216816296087174592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_177
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54197c75893534eb8985bd1865192a29
+      internalID: -1498513911509673644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_178
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ee5ce826759d43fb95da5893397a1d
+      internalID: 4872179181852356216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_179
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32a714c0c07e375ec6cba18b05b5574
+      internalID: 8494641071554374387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_180
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9903b86a544153d2da96d29a58d7d8d5
+      internalID: -3291215071854197863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_181
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276a0c20f9de4661fd58414fee57378d
+      internalID: 7009535031614663207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_182
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1056ab56a475060391b2a465ca04dc32
+      internalID: 217990980663203344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_183
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a35126fd1f112e44f5bde068459a31b
+      internalID: -2012280201667267174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_184
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f287be45ccfb5b7f88a49adc5aaf8e1
+      internalID: -5209029396106893265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_185
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d04718f634bb5f9a1b1141aaab28e4
+      internalID: 6898165485822005304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_186
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b464b289bef5605c54e8f1a6469a13
+      internalID: 6986699895547933815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_187
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86fe5d05afac78126879ac2fdc45628f
+      internalID: 1331003557597281926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_188
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9373a177cb65500dc2a0438db2fa2ffc
+      internalID: 959378645189751699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_189
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa465f1448d8a7ebb373343c80e6f64
+      internalID: 9118255722812253242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_190
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0ab9d656b943c63fccae6e797b9cd5
+      internalID: -4160277848139429348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_191
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1fd9038d9eca4ea1f37305b15692290
+      internalID: -1538844754952782431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_192
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04fc553184bb78775c026ebe8e06c8af
+      internalID: 8608836864156498948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_193
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67333540ee391d67380da92cd14aff7b
+      internalID: 7430158655673414503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_194
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26dfafb9e240c14ff47626dc4a2865c4
+      internalID: 5746945942023560998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_195
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b881b07ac191ac074af7c3b65b7d4b
+      internalID: -6011811294871439180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_196
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27324bc3ed4c3ae8c6a02a0e942d746
+      internalID: -5853601724741946462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_197
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f5c350181f91c7f3f135f3de980ab6
+      internalID: -4066434799244151547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_198
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d43ed17b946b8b5f26fdfe6e01ca32a
+      internalID: -5352450396345515155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_199
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508259fec76718092de889bc54065020
+      internalID: 655387854445838928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_200
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64aac8e64563063994bbce46c2028fd
+      internalID: 7147307598527351526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_201
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8322337ea258308863b1b00c9cad2f74
+      internalID: -8633303030744014205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_202
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cab6a0c6873d74f272871e50d17fa96
+      internalID: 5753193939711208284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_203
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10121675b351a37a5e160ee76e8fad9d
+      internalID: 8836996725036421648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_204
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3cd21a67cffad22033e3a5f7c3a8a2
+      internalID: -3244052539828454212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_205
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5976ce27b3634de45e3731d969b99b59
+      internalID: -1995829438737123751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_206
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550b6f78684177ef8cfc7c9acd2c241b
+      internalID: -1191411659463259307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_207
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1131f072eabccd9fb38b9bde8765f501
+      internalID: -6931676536316612335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_208
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5681370fffb703ff62296136768c3243
+      internalID: -71010863007956650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_209
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5726618c72acd684e37233fce306afbe
+      internalID: -8874716407705557417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_210
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08d020a4f4591321c710cfa29d5c36f
+      internalID: 3643769779292114336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_211
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b19556c7deca67313c75ced868fc991
+      internalID: 8333608183928265067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_212
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2f76c93d121299b505e6de55f45d34
+      internalID: -7416845579743514742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_213
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c9357532c311e308123d81dbad77d4
+      internalID: -2084670531013588696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_214
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6c5f9d7bf34d6e24913fe591997d2a
+      internalID: 7948276629625597178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_215
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fb2c665d55c2d18732d008f1c9bb08
+      internalID: -3332006914666202141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_216
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddd83b0a605e82b3fb1adc559705ded
+      internalID: 3163784951711915341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_217
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776e92ba72f1c657834faa1475ef323b
+      internalID: 6325008201747164791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_218
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aea594704ca2bad7d8d4c4499c222d1
+      internalID: -5968454761423705510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_219
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06bccad0f67f9dcb5b32bfffaca00d54
+      internalID: -3774720214624977914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_220
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eab3f6ebe7e917f730f781afa071229
+      internalID: 9192267670798445406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_221
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b5867c1ef4d2dcfa185fdc08942da5
+      internalID: -2534695228480768667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_222
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9af28d6c06ca1a1bd1b840f9aacb2f
+      internalID: 1930362453589400206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_223
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f7da231695bbf6d849b99854b787f4
+      internalID: -667776197411014800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_224
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ebff729c6016121aaef0dec72032dfe
+      internalID: 2405205626611810142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_225
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f57c98987234e2d38ed1a9ea5ba5b78
+      internalID: 3264585844929419023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_226
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd9ad1a1cc162a31b0323fd140080d2
+      internalID: -6673559371358807699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_227
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c688f4d7bf4f580deff4f1c3e9b18040
+      internalID: 961606205824075974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_228
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e384c6c87278a6cd678d163977adc4e6
+      internalID: -3628080015410297629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_229
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2b94cff13948ed7a91e5b9caea7e10
+      internalID: -1348764377664967749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_230
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c769240fd47f43dbcb8358deed78db9
+      internalID: 4464272283666642476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_231
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9391b032720f8747642a72224da1e1b2
+      internalID: 5154105281699942803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_232
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9cc4052e1524b51a522bbb929f3ab0
+      internalID: -5394163166273561345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_233
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd514bfa204e4f5ba87499c64596032
+      internalID: -728452142690151073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_234
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d360a73182aab2390949d364205bd57a
+      internalID: 4157572882171912403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_235
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84dfad9fe2f728ab5e98b90bd4245c14
+      internalID: -6113363941441806460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_236
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf990e3675664dc945d60bc2f8f2d9e
+      internalID: -2565830883494790710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_237
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ac487731aa8fa1a89ac93d8bc67832
+      internalID: -6805033382502159215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_238
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac9d41fc99fcc46ce4747494e83650b
+      internalID: 5101628164075211082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_239
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a75a87ab0f17ac51b8a5e568ad8a582
+      internalID: -4216792360804649686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_240
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493421a63f7677c86d51c3d88b6e28bc
+      internalID: -4001599728153185207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_241
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f08fbc882b5ef34f192d9138e4f6d9
+      internalID: -910242208403165084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_242
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aded6eaf6b800ac763d1725567320fa
+      internalID: -6052634528544530886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_243
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae4f4f6c813562b56e046e4ac87e660
+      internalID: 3122705145485648906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_244
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d858e3e5a0e0921ae5d1001659b72b
+      internalID: -7863108040166680476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_245
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695319da7396917b87ccf8d4dd299ef1
+      internalID: 8904063362612679529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_246
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a502de490a6609687fc35e17f20c5a9
+      internalID: -7610900229022461798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_247
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a05732eadba50524bf8fb55edd181e8
+      internalID: 5931445962218341770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_248
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f91028497911d5223b47b056c790f5d
+      internalID: 5917045565375549711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_AncientRuins_32x32_249
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a50ec1472389efbaa47a45e6fac802
+      internalID: -1186378235746802384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tileset_AncientRuins_32x32_0: -2096042761840728339
+      Tileset_AncientRuins_32x32_1: -2560524968503300889
+      Tileset_AncientRuins_32x32_2: -1093768763882493818
+      Tileset_AncientRuins_32x32_3: -8054228716309737971
+      Tileset_AncientRuins_32x32_4: -6896523167183760779
+      Tileset_AncientRuins_32x32_5: 8279807031276507845
+      Tileset_AncientRuins_32x32_6: -4464820912412315353
+      Tileset_AncientRuins_32x32_7: 3782636320913822967
+      Tileset_AncientRuins_32x32_8: -5976101874777772394
+      Tileset_AncientRuins_32x32_9: -8530623951313479937
+      Tileset_AncientRuins_32x32_10: 6957712181046433317
+      Tileset_AncientRuins_32x32_11: 6443128166374278837
+      Tileset_AncientRuins_32x32_12: 2336037559175066567
+      Tileset_AncientRuins_32x32_13: 1436979585869662834
+      Tileset_AncientRuins_32x32_14: 5823036048785143927
+      Tileset_AncientRuins_32x32_15: -4987282400946687260
+      Tileset_AncientRuins_32x32_16: -1909116377709654696
+      Tileset_AncientRuins_32x32_17: 3529503191010906988
+      Tileset_AncientRuins_32x32_18: 8240597468087474758
+      Tileset_AncientRuins_32x32_19: -2533341319707853005
+      Tileset_AncientRuins_32x32_20: -4820619179211322872
+      Tileset_AncientRuins_32x32_21: 670318251150503625
+      Tileset_AncientRuins_32x32_22: 8871766015920826757
+      Tileset_AncientRuins_32x32_23: -5832148302931186219
+      Tileset_AncientRuins_32x32_24: -4923718697241220836
+      Tileset_AncientRuins_32x32_25: -7997088018104871981
+      Tileset_AncientRuins_32x32_26: -1190425164344398700
+      Tileset_AncientRuins_32x32_27: 2186014733864123291
+      Tileset_AncientRuins_32x32_28: -3197166291498219105
+      Tileset_AncientRuins_32x32_29: -6946015283368754102
+      Tileset_AncientRuins_32x32_30: 2936298135243962345
+      Tileset_AncientRuins_32x32_31: 3967780207448424266
+      Tileset_AncientRuins_32x32_32: 9141454552908434037
+      Tileset_AncientRuins_32x32_33: -7597131543092079997
+      Tileset_AncientRuins_32x32_34: -1496027296041749027
+      Tileset_AncientRuins_32x32_35: 3617666293842763088
+      Tileset_AncientRuins_32x32_36: -6791200823325054490
+      Tileset_AncientRuins_32x32_37: -5457185509306401353
+      Tileset_AncientRuins_32x32_38: -2702056861448095458
+      Tileset_AncientRuins_32x32_39: -122973123353167947
+      Tileset_AncientRuins_32x32_40: 688171359095837370
+      Tileset_AncientRuins_32x32_41: -9097592234977237679
+      Tileset_AncientRuins_32x32_42: -266717710408218824
+      Tileset_AncientRuins_32x32_43: -8599908319398971050
+      Tileset_AncientRuins_32x32_44: -7996157791673688455
+      Tileset_AncientRuins_32x32_45: -3140868440294752643
+      Tileset_AncientRuins_32x32_46: -7667904358081258424
+      Tileset_AncientRuins_32x32_47: 5611520591159774369
+      Tileset_AncientRuins_32x32_48: -578134012923084455
+      Tileset_AncientRuins_32x32_49: -4019330645835472381
+      Tileset_AncientRuins_32x32_50: -1767908219701577522
+      Tileset_AncientRuins_32x32_51: -3953469039215811272
+      Tileset_AncientRuins_32x32_52: -9089493112862473967
+      Tileset_AncientRuins_32x32_53: 1271865876774452931
+      Tileset_AncientRuins_32x32_54: -8892798537433582211
+      Tileset_AncientRuins_32x32_55: 5353946006291674136
+      Tileset_AncientRuins_32x32_56: 8197601380457467428
+      Tileset_AncientRuins_32x32_57: 3084981323694659235
+      Tileset_AncientRuins_32x32_58: 7532480696513757225
+      Tileset_AncientRuins_32x32_59: 79405932006971395
+      Tileset_AncientRuins_32x32_60: -618475041110732273
+      Tileset_AncientRuins_32x32_61: 8619725280731497644
+      Tileset_AncientRuins_32x32_62: 370401491020899992
+      Tileset_AncientRuins_32x32_63: 8125694027680370066
+      Tileset_AncientRuins_32x32_64: 3936295435984537803
+      Tileset_AncientRuins_32x32_65: 7433298674952519499
+      Tileset_AncientRuins_32x32_66: -2030719587096497285
+      Tileset_AncientRuins_32x32_67: -7798938917304286798
+      Tileset_AncientRuins_32x32_68: 1157708998893776725
+      Tileset_AncientRuins_32x32_69: 4481086433654043292
+      Tileset_AncientRuins_32x32_70: -6165196017874573737
+      Tileset_AncientRuins_32x32_71: 201575809199669936
+      Tileset_AncientRuins_32x32_72: -1825868673214941548
+      Tileset_AncientRuins_32x32_73: 3675341901987354072
+      Tileset_AncientRuins_32x32_74: 372218410346381571
+      Tileset_AncientRuins_32x32_75: 3977952858418966156
+      Tileset_AncientRuins_32x32_76: -2893430799332557169
+      Tileset_AncientRuins_32x32_77: 8642885388726855796
+      Tileset_AncientRuins_32x32_78: 868009662133631786
+      Tileset_AncientRuins_32x32_79: 6770245726774001799
+      Tileset_AncientRuins_32x32_80: 6801706418568452643
+      Tileset_AncientRuins_32x32_81: -5616973147823828011
+      Tileset_AncientRuins_32x32_82: 2645500871744376175
+      Tileset_AncientRuins_32x32_83: -219092876460948273
+      Tileset_AncientRuins_32x32_84: -6457755338191297162
+      Tileset_AncientRuins_32x32_85: -2339391426813485468
+      Tileset_AncientRuins_32x32_86: -3152400392469384467
+      Tileset_AncientRuins_32x32_87: 5796468645833737787
+      Tileset_AncientRuins_32x32_88: 8654698436864017989
+      Tileset_AncientRuins_32x32_89: -6581423181444325733
+      Tileset_AncientRuins_32x32_90: 6168521860340582167
+      Tileset_AncientRuins_32x32_91: -711070376128833719
+      Tileset_AncientRuins_32x32_92: 1457341606135874304
+      Tileset_AncientRuins_32x32_93: -6168383536821605532
+      Tileset_AncientRuins_32x32_94: 2538434943269808788
+      Tileset_AncientRuins_32x32_95: -5934303703149921525
+      Tileset_AncientRuins_32x32_96: -1354704838135898347
+      Tileset_AncientRuins_32x32_97: 6316951628299633499
+      Tileset_AncientRuins_32x32_98: 4128275691163336895
+      Tileset_AncientRuins_32x32_99: -182528548362240573
+      Tileset_AncientRuins_32x32_100: 1574152662046082601
+      Tileset_AncientRuins_32x32_101: 7682430004435913178
+      Tileset_AncientRuins_32x32_102: -2686719613799455666
+      Tileset_AncientRuins_32x32_103: -2639327905371030393
+      Tileset_AncientRuins_32x32_104: 8140072669900960276
+      Tileset_AncientRuins_32x32_105: -8248784176768358568
+      Tileset_AncientRuins_32x32_106: 8278252877265731581
+      Tileset_AncientRuins_32x32_107: 7237661374650246321
+      Tileset_AncientRuins_32x32_108: 1205326097997363048
+      Tileset_AncientRuins_32x32_109: -3657483420796407586
+      Tileset_AncientRuins_32x32_110: 5994455406206939112
+      Tileset_AncientRuins_32x32_111: 3364991363569682930
+      Tileset_AncientRuins_32x32_112: 5168994934045531268
+      Tileset_AncientRuins_32x32_113: -936945575864387291
+      Tileset_AncientRuins_32x32_114: 553769322776534136
+      Tileset_AncientRuins_32x32_115: -7488913284215956889
+      Tileset_AncientRuins_32x32_116: -7777179049999137517
+      Tileset_AncientRuins_32x32_117: 557186684522105866
+      Tileset_AncientRuins_32x32_118: 1960833569043256451
+      Tileset_AncientRuins_32x32_119: 5632413311395913004
+      Tileset_AncientRuins_32x32_120: 3494761529219576931
+      Tileset_AncientRuins_32x32_121: -9097738118028140008
+      Tileset_AncientRuins_32x32_122: -2813872831053299387
+      Tileset_AncientRuins_32x32_123: -7206651668332986357
+      Tileset_AncientRuins_32x32_124: -2390502386395854170
+      Tileset_AncientRuins_32x32_125: 1996891131001692657
+      Tileset_AncientRuins_32x32_126: 5566206860400553812
+      Tileset_AncientRuins_32x32_127: -4033486325328028433
+      Tileset_AncientRuins_32x32_128: 3381023795112959343
+      Tileset_AncientRuins_32x32_129: -3877950217739534001
+      Tileset_AncientRuins_32x32_130: -5065279919313581020
+      Tileset_AncientRuins_32x32_131: 241452908602481886
+      Tileset_AncientRuins_32x32_132: -5031144781806051961
+      Tileset_AncientRuins_32x32_133: -4528487054459501928
+      Tileset_AncientRuins_32x32_134: 6865063211378055644
+      Tileset_AncientRuins_32x32_135: -8191164062162530277
+      Tileset_AncientRuins_32x32_136: 3196843227998258833
+      Tileset_AncientRuins_32x32_137: -3791145539053682779
+      Tileset_AncientRuins_32x32_138: -2072431002847062578
+      Tileset_AncientRuins_32x32_139: -6622719118068623715
+      Tileset_AncientRuins_32x32_140: 1580687751030261934
+      Tileset_AncientRuins_32x32_141: 1391746697034348670
+      Tileset_AncientRuins_32x32_142: 6346390538655808433
+      Tileset_AncientRuins_32x32_143: 8555754161606098047
+      Tileset_AncientRuins_32x32_144: 6056391470549585113
+      Tileset_AncientRuins_32x32_145: -4604439571536096575
+      Tileset_AncientRuins_32x32_146: 5480460269847836333
+      Tileset_AncientRuins_32x32_147: 7950520162772488989
+      Tileset_AncientRuins_32x32_148: -1647420626675857651
+      Tileset_AncientRuins_32x32_149: 5584095208834239715
+      Tileset_AncientRuins_32x32_150: -3602380460195568121
+      Tileset_AncientRuins_32x32_151: -6835619455516281714
+      Tileset_AncientRuins_32x32_152: 5505324869201960103
+      Tileset_AncientRuins_32x32_153: 4162384480121913709
+      Tileset_AncientRuins_32x32_154: 5244860682110311618
+      Tileset_AncientRuins_32x32_155: -1101775595259784647
+      Tileset_AncientRuins_32x32_156: -128048672680501384
+      Tileset_AncientRuins_32x32_157: 7419666127187849984
+      Tileset_AncientRuins_32x32_158: -7988133617813289480
+      Tileset_AncientRuins_32x32_159: -5428215740795888501
+      Tileset_AncientRuins_32x32_160: -5648786658334698991
+      Tileset_AncientRuins_32x32_161: 5402030529443614754
+      Tileset_AncientRuins_32x32_162: -195647836515609938
+      Tileset_AncientRuins_32x32_163: 161158727550028778
+      Tileset_AncientRuins_32x32_164: 3922036482730030842
+      Tileset_AncientRuins_32x32_165: -1400634642879333477
+      Tileset_AncientRuins_32x32_166: 8791968044271788552
+      Tileset_AncientRuins_32x32_167: -9151699019091019425
+      Tileset_AncientRuins_32x32_168: -7425603371361841584
+      Tileset_AncientRuins_32x32_169: 4139109900071014165
+      Tileset_AncientRuins_32x32_170: -688232502482786008
+      Tileset_AncientRuins_32x32_171: -8517241630931195783
+      Tileset_AncientRuins_32x32_172: -1488318879869270696
+      Tileset_AncientRuins_32x32_173: 2260331409172575304
+      Tileset_AncientRuins_32x32_174: -1194258049127635566
+      Tileset_AncientRuins_32x32_175: -5271682135651055134
+      Tileset_AncientRuins_32x32_176: 1216816296087174592
+      Tileset_AncientRuins_32x32_177: -1498513911509673644
+      Tileset_AncientRuins_32x32_178: 4872179181852356216
+      Tileset_AncientRuins_32x32_179: 8494641071554374387
+      Tileset_AncientRuins_32x32_180: -3291215071854197863
+      Tileset_AncientRuins_32x32_181: 7009535031614663207
+      Tileset_AncientRuins_32x32_182: 217990980663203344
+      Tileset_AncientRuins_32x32_183: -2012280201667267174
+      Tileset_AncientRuins_32x32_184: -5209029396106893265
+      Tileset_AncientRuins_32x32_185: 6898165485822005304
+      Tileset_AncientRuins_32x32_186: 6986699895547933815
+      Tileset_AncientRuins_32x32_187: 1331003557597281926
+      Tileset_AncientRuins_32x32_188: 959378645189751699
+      Tileset_AncientRuins_32x32_189: 9118255722812253242
+      Tileset_AncientRuins_32x32_190: -4160277848139429348
+      Tileset_AncientRuins_32x32_191: -1538844754952782431
+      Tileset_AncientRuins_32x32_192: 8608836864156498948
+      Tileset_AncientRuins_32x32_193: 7430158655673414503
+      Tileset_AncientRuins_32x32_194: 5746945942023560998
+      Tileset_AncientRuins_32x32_195: -6011811294871439180
+      Tileset_AncientRuins_32x32_196: -5853601724741946462
+      Tileset_AncientRuins_32x32_197: -4066434799244151547
+      Tileset_AncientRuins_32x32_198: -5352450396345515155
+      Tileset_AncientRuins_32x32_199: 655387854445838928
+      Tileset_AncientRuins_32x32_200: 7147307598527351526
+      Tileset_AncientRuins_32x32_201: -8633303030744014205
+      Tileset_AncientRuins_32x32_202: 5753193939711208284
+      Tileset_AncientRuins_32x32_203: 8836996725036421648
+      Tileset_AncientRuins_32x32_204: -3244052539828454212
+      Tileset_AncientRuins_32x32_205: -1995829438737123751
+      Tileset_AncientRuins_32x32_206: -1191411659463259307
+      Tileset_AncientRuins_32x32_207: -6931676536316612335
+      Tileset_AncientRuins_32x32_208: -71010863007956650
+      Tileset_AncientRuins_32x32_209: -8874716407705557417
+      Tileset_AncientRuins_32x32_210: 3643769779292114336
+      Tileset_AncientRuins_32x32_211: 8333608183928265067
+      Tileset_AncientRuins_32x32_212: -7416845579743514742
+      Tileset_AncientRuins_32x32_213: -2084670531013588696
+      Tileset_AncientRuins_32x32_214: 7948276629625597178
+      Tileset_AncientRuins_32x32_215: -3332006914666202141
+      Tileset_AncientRuins_32x32_216: 3163784951711915341
+      Tileset_AncientRuins_32x32_217: 6325008201747164791
+      Tileset_AncientRuins_32x32_218: -5968454761423705510
+      Tileset_AncientRuins_32x32_219: -3774720214624977914
+      Tileset_AncientRuins_32x32_220: 9192267670798445406
+      Tileset_AncientRuins_32x32_221: -2534695228480768667
+      Tileset_AncientRuins_32x32_222: 1930362453589400206
+      Tileset_AncientRuins_32x32_223: -667776197411014800
+      Tileset_AncientRuins_32x32_224: 2405205626611810142
+      Tileset_AncientRuins_32x32_225: 3264585844929419023
+      Tileset_AncientRuins_32x32_226: -6673559371358807699
+      Tileset_AncientRuins_32x32_227: 961606205824075974
+      Tileset_AncientRuins_32x32_228: -3628080015410297629
+      Tileset_AncientRuins_32x32_229: -1348764377664967749
+      Tileset_AncientRuins_32x32_230: 4464272283666642476
+      Tileset_AncientRuins_32x32_231: 5154105281699942803
+      Tileset_AncientRuins_32x32_232: -5394163166273561345
+      Tileset_AncientRuins_32x32_233: -728452142690151073
+      Tileset_AncientRuins_32x32_234: 4157572882171912403
+      Tileset_AncientRuins_32x32_235: -6113363941441806460
+      Tileset_AncientRuins_32x32_236: -2565830883494790710
+      Tileset_AncientRuins_32x32_237: -6805033382502159215
+      Tileset_AncientRuins_32x32_238: 5101628164075211082
+      Tileset_AncientRuins_32x32_239: -4216792360804649686
+      Tileset_AncientRuins_32x32_240: -4001599728153185207
+      Tileset_AncientRuins_32x32_241: -910242208403165084
+      Tileset_AncientRuins_32x32_242: -6052634528544530886
+      Tileset_AncientRuins_32x32_243: 3122705145485648906
+      Tileset_AncientRuins_32x32_244: -7863108040166680476
+      Tileset_AncientRuins_32x32_245: 8904063362612679529
+      Tileset_AncientRuins_32x32_246: -7610900229022461798
+      Tileset_AncientRuins_32x32_247: 5931445962218341770
+      Tileset_AncientRuins_32x32_248: 5917045565375549711
+      Tileset_AncientRuins_32x32_249: -1186378235746802384
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
