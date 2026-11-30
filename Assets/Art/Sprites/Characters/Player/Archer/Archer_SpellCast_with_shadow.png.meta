@@ -1,0 +1,1172 @@
+fileFormatVersion: 2
+guid: b699f60d4806b5248ba6a8929c3d5dd1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7167897052157860677
+    second: Archer_SpellCast_with_shadow_Down_0
+  - first:
+      213: 6288667616856322992
+    second: Archer_SpellCast_with_shadow_Down_1
+  - first:
+      213: 3653881773372905218
+    second: Archer_SpellCast_with_shadow_Down_2
+  - first:
+      213: -8486048965222252799
+    second: Archer_SpellCast_with_shadow_Down_3
+  - first:
+      213: 335933205810867849
+    second: Archer_SpellCast_with_shadow_Down_4
+  - first:
+      213: -1846270164530720607
+    second: Archer_SpellCast_with_shadow_Down_5
+  - first:
+      213: 2860002360853821356
+    second: Archer_SpellCast_with_shadow_Down_6
+  - first:
+      213: 4077368755611087732
+    second: Archer_SpellCast_with_shadow_Down_7
+  - first:
+      213: 4852901969153136682
+    second: Archer_SpellCast_with_shadow_Down_8
+  - first:
+      213: -3632000888381263742
+    second: Archer_SpellCast_with_shadow_Down_9
+  - first:
+      213: 1495393266605399881
+    second: Archer_SpellCast_with_shadow_Left_0
+  - first:
+      213: -1777662308641638404
+    second: Archer_SpellCast_with_shadow_Left_1
+  - first:
+      213: 8299084454357609816
+    second: Archer_SpellCast_with_shadow_Left_2
+  - first:
+      213: 8883205315974836874
+    second: Archer_SpellCast_with_shadow_Left_3
+  - first:
+      213: -3247192553850899381
+    second: Archer_SpellCast_with_shadow_Left_4
+  - first:
+      213: -8128001264535759375
+    second: Archer_SpellCast_with_shadow_Left_5
+  - first:
+      213: 1845742721029250547
+    second: Archer_SpellCast_with_shadow_Left_6
+  - first:
+      213: -1778085353209472690
+    second: Archer_SpellCast_with_shadow_Left_7
+  - first:
+      213: -762309110546141588
+    second: Archer_SpellCast_with_shadow_Left_8
+  - first:
+      213: -158355600114154115
+    second: Archer_SpellCast_with_shadow_Left_9
+  - first:
+      213: -296877603943048590
+    second: Archer_SpellCast_with_shadow_Right_0
+  - first:
+      213: 8250244605670015430
+    second: Archer_SpellCast_with_shadow_Right_1
+  - first:
+      213: 2145683598577515013
+    second: Archer_SpellCast_with_shadow_Right_2
+  - first:
+      213: -4499347957969296400
+    second: Archer_SpellCast_with_shadow_Right_3
+  - first:
+      213: 2352224278531048785
+    second: Archer_SpellCast_with_shadow_Right_4
+  - first:
+      213: 4064401169614705414
+    second: Archer_SpellCast_with_shadow_Right_5
+  - first:
+      213: 5308019733600020680
+    second: Archer_SpellCast_with_shadow_Right_6
+  - first:
+      213: -7371139385385252434
+    second: Archer_SpellCast_with_shadow_Right_7
+  - first:
+      213: -4876025757932755572
+    second: Archer_SpellCast_with_shadow_Right_8
+  - first:
+      213: -6860599589105605161
+    second: Archer_SpellCast_with_shadow_Right_9
+  - first:
+      213: -1567247233308487484
+    second: Archer_SpellCast_with_shadow_Up_0
+  - first:
+      213: -7653941859025742909
+    second: Archer_SpellCast_with_shadow_Up_1
+  - first:
+      213: 4502562430407696062
+    second: Archer_SpellCast_with_shadow_Up_2
+  - first:
+      213: 4551124491668558633
+    second: Archer_SpellCast_with_shadow_Up_3
+  - first:
+      213: -5996421152334103060
+    second: Archer_SpellCast_with_shadow_Up_4
+  - first:
+      213: -4089955158040580284
+    second: Archer_SpellCast_with_shadow_Up_5
+  - first:
+      213: 5366307639039182477
+    second: Archer_SpellCast_with_shadow_Up_6
+  - first:
+      213: 2076674224898532917
+    second: Archer_SpellCast_with_shadow_Up_7
+  - first:
+      213: -8395642233768797858
+    second: Archer_SpellCast_with_shadow_Up_8
+  - first:
+      213: -3903447958940498220
+    second: Archer_SpellCast_with_shadow_Up_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.25}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba48fb39b83869c29eca5e8250160db
+      internalID: -7167897052157860677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Down_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03339f5e0d5455774b8cc98238ff411
+      internalID: 6288667616856322992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Down_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02972a211d32b5322dfa5499dbff8975
+      internalID: 3653881773372905218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Down_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013f5b596d7f3b8ae6c65725fdcec38f
+      internalID: -8486048965222252799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Down_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896e9d887879a904180df0eae47739f2
+      internalID: 335933205810867849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Down_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a190be3b11bb60e6a745b75e9d0888c7
+      internalID: -1846270164530720607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Down_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac777887fec4b027efa0b1af808655fa
+      internalID: 2860002360853821356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Down_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b379c847b99538dc74d0c740c08f44
+      internalID: 4077368755611087732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Down_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a982a11a1f858438535f2205d0bf6f0
+      internalID: 4852901969153136682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Down_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b021686f8a98cd1a8ee749c13e3ac5
+      internalID: -3632000888381263742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499f86c740b4c0143a89b7e6820de0cc
+      internalID: 1495393266605399881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Left_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc77d07a8c7954e76789fbbbcf43739f
+      internalID: -1777662308641638404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Left_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58adf33e57452c739daaaa89f3d4dec1
+      internalID: 8299084454357609816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Left_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab28a6d2b7c477b2808c2c6373b476d
+      internalID: 8883205315974836874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Left_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b746c9e93a7efd264cd5ca74400b745
+      internalID: -3247192553850899381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Left_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1956bf5e989338f8c176b39ee57f531
+      internalID: -8128001264535759375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Left_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31db6c139659d193156d4efaa490080
+      internalID: 1845742721029250547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Left_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed99fbdcaf852e774e8bcc64ac07b86
+      internalID: -1778085353209472690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Left_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6eda20e7bb6bf50ad7578cba14e3d7
+      internalID: -762309110546141588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Left_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8500b36b68cdfdefe046b884850b01
+      internalID: -158355600114154115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 729a34636447e1fb86571a7813497796
+      internalID: -296877603943048590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Right_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6410bd7c1c17e728541c6242d131f0e
+      internalID: 8250244605670015430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Right_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053a9855ddffc61ddc1b9c30ecad3265
+      internalID: 2145683598577515013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Right_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0635cecde1a8fc14d50abb56fdaefec
+      internalID: -4499347957969296400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Right_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5185e4c984c7a42087f67735f9c18c07
+      internalID: 2352224278531048785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Right_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0613916354a76738393eb9c9fdd67313
+      internalID: 4064401169614705414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Right_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c828fe19d3dfa9492bc5a5aa6ea7945e
+      internalID: 5308019733600020680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Right_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae893870c873b499572f8047c07694d5
+      internalID: -7371139385385252434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Right_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c65c34e68e054bc0585e725e74c238f
+      internalID: -4876025757932755572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Right_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7652bd10541caa076637bb65ecd1097
+      internalID: -6860599589105605161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4106fe7f10440ea013e1fa3479763c7
+      internalID: -1567247233308487484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Up_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31347796ebcc7959aff2ba865b114b9
+      internalID: -7653941859025742909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Up_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5e78c3ac507c3ed35dc06b686e915a
+      internalID: 4502562430407696062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Up_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29137cbe9cd7283f8619edad96bd6da2
+      internalID: 4551124491668558633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Up_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbd7c7bbb6ec8ac066dd7cccc622065
+      internalID: -5996421152334103060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Up_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44efb609748f3dc7d2cdd2b4f275445d
+      internalID: -4089955158040580284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Up_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4665a45df4784a959c901965ea7d71
+      internalID: 5366307639039182477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Up_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3566497134d4d11cc1897006b7768cab
+      internalID: 2076674224898532917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Up_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e99f1d2deaf7c8bce3435905aa08a11
+      internalID: -8395642233768797858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_SpellCast_with_shadow_Up_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c62040c32ad4c9d6d171c5bde30047
+      internalID: -3903447958940498220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Archer_SpellCast_with_shadow_Down_0: -7167897052157860677
+      Archer_SpellCast_with_shadow_Down_1: 6288667616856322992
+      Archer_SpellCast_with_shadow_Down_2: 3653881773372905218
+      Archer_SpellCast_with_shadow_Down_3: -8486048965222252799
+      Archer_SpellCast_with_shadow_Down_4: 335933205810867849
+      Archer_SpellCast_with_shadow_Down_5: -1846270164530720607
+      Archer_SpellCast_with_shadow_Down_6: 2860002360853821356
+      Archer_SpellCast_with_shadow_Down_7: 4077368755611087732
+      Archer_SpellCast_with_shadow_Down_8: 4852901969153136682
+      Archer_SpellCast_with_shadow_Down_9: -3632000888381263742
+      Archer_SpellCast_with_shadow_Left_0: 1495393266605399881
+      Archer_SpellCast_with_shadow_Left_1: -1777662308641638404
+      Archer_SpellCast_with_shadow_Left_2: 8299084454357609816
+      Archer_SpellCast_with_shadow_Left_3: 8883205315974836874
+      Archer_SpellCast_with_shadow_Left_4: -3247192553850899381
+      Archer_SpellCast_with_shadow_Left_5: -8128001264535759375
+      Archer_SpellCast_with_shadow_Left_6: 1845742721029250547
+      Archer_SpellCast_with_shadow_Left_7: -1778085353209472690
+      Archer_SpellCast_with_shadow_Left_8: -762309110546141588
+      Archer_SpellCast_with_shadow_Left_9: -158355600114154115
+      Archer_SpellCast_with_shadow_Right_0: -296877603943048590
+      Archer_SpellCast_with_shadow_Right_1: 8250244605670015430
+      Archer_SpellCast_with_shadow_Right_2: 2145683598577515013
+      Archer_SpellCast_with_shadow_Right_3: -4499347957969296400
+      Archer_SpellCast_with_shadow_Right_4: 2352224278531048785
+      Archer_SpellCast_with_shadow_Right_5: 4064401169614705414
+      Archer_SpellCast_with_shadow_Right_6: 5308019733600020680
+      Archer_SpellCast_with_shadow_Right_7: -7371139385385252434
+      Archer_SpellCast_with_shadow_Right_8: -4876025757932755572
+      Archer_SpellCast_with_shadow_Right_9: -6860599589105605161
+      Archer_SpellCast_with_shadow_Up_0: -1567247233308487484
+      Archer_SpellCast_with_shadow_Up_1: -7653941859025742909
+      Archer_SpellCast_with_shadow_Up_2: 4502562430407696062
+      Archer_SpellCast_with_shadow_Up_3: 4551124491668558633
+      Archer_SpellCast_with_shadow_Up_4: -5996421152334103060
+      Archer_SpellCast_with_shadow_Up_5: -4089955158040580284
+      Archer_SpellCast_with_shadow_Up_6: 5366307639039182477
+      Archer_SpellCast_with_shadow_Up_7: 2076674224898532917
+      Archer_SpellCast_with_shadow_Up_8: -8395642233768797858
+      Archer_SpellCast_with_shadow_Up_9: -3903447958940498220
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

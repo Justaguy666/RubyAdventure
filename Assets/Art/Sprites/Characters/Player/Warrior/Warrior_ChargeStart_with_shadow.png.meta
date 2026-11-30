@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 86aed7d6be2acef49b42f7f6594d1586
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4465772734406257490
+    second: Warrior_ChargeStart_with_shadow_Down_0
+  - first:
+      213: 4928027153339939738
+    second: Warrior_ChargeStart_with_shadow_Down_1
+  - first:
+      213: -3066588890715944585
+    second: Warrior_ChargeStart_with_shadow_Down_2
+  - first:
+      213: 5019551173225019851
+    second: Warrior_ChargeStart_with_shadow_Down_3
+  - first:
+      213: -6325245461519141752
+    second: Warrior_ChargeStart_with_shadow_Down_4
+  - first:
+      213: 7958995100908659801
+    second: Warrior_ChargeStart_with_shadow_Down_5
+  - first:
+      213: -5789291660153384510
+    second: Warrior_ChargeStart_with_shadow_Left_0
+  - first:
+      213: -7591020995075585459
+    second: Warrior_ChargeStart_with_shadow_Left_1
+  - first:
+      213: 2393396642981357157
+    second: Warrior_ChargeStart_with_shadow_Left_2
+  - first:
+      213: 8399374186558083803
+    second: Warrior_ChargeStart_with_shadow_Left_3
+  - first:
+      213: 2261623890128338759
+    second: Warrior_ChargeStart_with_shadow_Left_4
+  - first:
+      213: -7379666589339640894
+    second: Warrior_ChargeStart_with_shadow_Left_5
+  - first:
+      213: 3326346488218451391
+    second: Warrior_ChargeStart_with_shadow_Right_0
+  - first:
+      213: -3243221511341579802
+    second: Warrior_ChargeStart_with_shadow_Right_1
+  - first:
+      213: -4133355795202397807
+    second: Warrior_ChargeStart_with_shadow_Right_2
+  - first:
+      213: 8729556500631974892
+    second: Warrior_ChargeStart_with_shadow_Right_3
+  - first:
+      213: 7247519732715188585
+    second: Warrior_ChargeStart_with_shadow_Right_4
+  - first:
+      213: -8663473257636640906
+    second: Warrior_ChargeStart_with_shadow_Right_5
+  - first:
+      213: 5330194404749441279
+    second: Warrior_ChargeStart_with_shadow_Up_0
+  - first:
+      213: 3472520520159969657
+    second: Warrior_ChargeStart_with_shadow_Up_1
+  - first:
+      213: 4895425003156673495
+    second: Warrior_ChargeStart_with_shadow_Up_2
+  - first:
+      213: -4643745271031510212
+    second: Warrior_ChargeStart_with_shadow_Up_3
+  - first:
+      213: -5863945026656681716
+    second: Warrior_ChargeStart_with_shadow_Up_4
+  - first:
+      213: -1218948153238967750
+    second: Warrior_ChargeStart_with_shadow_Up_5
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.25}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ebe829a49cf93d202aeffb59029f53
+      internalID: 4465772734406257490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Down_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7b4e0e96de6344218ee104944950f8
+      internalID: 4928027153339939738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Down_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7789b7c0a64971d526a169bc5f763f0a
+      internalID: -3066588890715944585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Down_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf9f8833207a945b8bd1aabf80ece47
+      internalID: 5019551173225019851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Down_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f4ffecc33638a8a33eddf1953f9512
+      internalID: -6325245461519141752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Down_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5924bc2ee007746e23e80a090b1fd733
+      internalID: 7958995100908659801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2116d77e84da8afcd2a5d01048d8a02
+      internalID: -5789291660153384510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Left_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dcafcb99f46a796d3251baf2b42e9c9
+      internalID: -7591020995075585459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Left_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652684e7900d3721828704c66f215abf
+      internalID: 2393396642981357157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Left_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db52612552929074434ff8191daa096f
+      internalID: 8399374186558083803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Left_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ffa20af2e6621f6fadb9d56d14a81c
+      internalID: 2261623890128338759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Left_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29b970d562896990edb0fadf904536e
+      internalID: -7379666589339640894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffd20de818e292e59e6ff171500a146
+      internalID: 3326346488218451391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Right_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e661940038c3fdd2e388baad93d8f7e1
+      internalID: -3243221511341579802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Right_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a9a8c0cd5ea3c60e9f1439ace5ce97
+      internalID: -4133355795202397807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Right_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf3deda629d25799cfb218c2b2e01e8
+      internalID: 8729556500631974892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Right_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69711f43cc5c94641e62b39bb79127ed
+      internalID: 7247519732715188585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Right_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c77825f928c5878e86c3cb89e21940
+      internalID: -8663473257636640906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff78dd0e92a7f849c10a9abb71224714
+      internalID: 5330194404749441279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Up_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c163cf03df3030fb2b4c6038d3aa0b
+      internalID: 3472520520159969657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Up_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d713b8711a0bf04305c8f98e3b4b389a
+      internalID: 4895425003156673495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Up_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4bc494471a8ebf18b0df7c696c7222
+      internalID: -4643745271031510212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Up_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc1b51711159fae972060b51f103292
+      internalID: -5863945026656681716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_ChargeStart_with_shadow_Up_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aaa92e61c6d15ef2c757e000e2f664a
+      internalID: -1218948153238967750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Warrior_ChargeStart_with_shadow_Down_0: 4465772734406257490
+      Warrior_ChargeStart_with_shadow_Down_1: 4928027153339939738
+      Warrior_ChargeStart_with_shadow_Down_2: -3066588890715944585
+      Warrior_ChargeStart_with_shadow_Down_3: 5019551173225019851
+      Warrior_ChargeStart_with_shadow_Down_4: -6325245461519141752
+      Warrior_ChargeStart_with_shadow_Down_5: 7958995100908659801
+      Warrior_ChargeStart_with_shadow_Left_0: -5789291660153384510
+      Warrior_ChargeStart_with_shadow_Left_1: -7591020995075585459
+      Warrior_ChargeStart_with_shadow_Left_2: 2393396642981357157
+      Warrior_ChargeStart_with_shadow_Left_3: 8399374186558083803
+      Warrior_ChargeStart_with_shadow_Left_4: 2261623890128338759
+      Warrior_ChargeStart_with_shadow_Left_5: -7379666589339640894
+      Warrior_ChargeStart_with_shadow_Right_0: 3326346488218451391
+      Warrior_ChargeStart_with_shadow_Right_1: -3243221511341579802
+      Warrior_ChargeStart_with_shadow_Right_2: -4133355795202397807
+      Warrior_ChargeStart_with_shadow_Right_3: 8729556500631974892
+      Warrior_ChargeStart_with_shadow_Right_4: 7247519732715188585
+      Warrior_ChargeStart_with_shadow_Right_5: -8663473257636640906
+      Warrior_ChargeStart_with_shadow_Up_0: 5330194404749441279
+      Warrior_ChargeStart_with_shadow_Up_1: 3472520520159969657
+      Warrior_ChargeStart_with_shadow_Up_2: 4895425003156673495
+      Warrior_ChargeStart_with_shadow_Up_3: -4643745271031510212
+      Warrior_ChargeStart_with_shadow_Up_4: -5863945026656681716
+      Warrior_ChargeStart_with_shadow_Up_5: -1218948153238967750
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

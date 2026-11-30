@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: 7befaada392eb6a4297d8f328b0542df
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3465882563549918162
+    second: Mage_ChargeRelease_with_shadow_Down_0
+  - first:
+      213: 8307806736744156249
+    second: Mage_ChargeRelease_with_shadow_Down_1
+  - first:
+      213: 1672226317933282214
+    second: Mage_ChargeRelease_with_shadow_Down_2
+  - first:
+      213: -4644712422801985650
+    second: Mage_ChargeRelease_with_shadow_Down_3
+  - first:
+      213: -6257266660736526280
+    second: Mage_ChargeRelease_with_shadow_Down_4
+  - first:
+      213: -3462795073342532753
+    second: Mage_ChargeRelease_with_shadow_Down_5
+  - first:
+      213: -4622883705976272889
+    second: Mage_ChargeRelease_with_shadow_Down_6
+  - first:
+      213: -1379070651968595752
+    second: Mage_ChargeRelease_with_shadow_Down_7
+  - first:
+      213: -5988512692578832063
+    second: Mage_ChargeRelease_with_shadow_Left_0
+  - first:
+      213: 1134670857521535231
+    second: Mage_ChargeRelease_with_shadow_Left_1
+  - first:
+      213: 6800106262250027837
+    second: Mage_ChargeRelease_with_shadow_Left_2
+  - first:
+      213: 9020625695166158851
+    second: Mage_ChargeRelease_with_shadow_Left_3
+  - first:
+      213: 2392411376978685562
+    second: Mage_ChargeRelease_with_shadow_Left_4
+  - first:
+      213: -3437542923632092830
+    second: Mage_ChargeRelease_with_shadow_Left_5
+  - first:
+      213: 5151483921532087243
+    second: Mage_ChargeRelease_with_shadow_Left_6
+  - first:
+      213: 4238125256496721840
+    second: Mage_ChargeRelease_with_shadow_Left_7
+  - first:
+      213: -1980269153076555129
+    second: Mage_ChargeRelease_with_shadow_Right_0
+  - first:
+      213: -32281624622488979
+    second: Mage_ChargeRelease_with_shadow_Right_1
+  - first:
+      213: 8406621709917150218
+    second: Mage_ChargeRelease_with_shadow_Right_2
+  - first:
+      213: 8231677903481554517
+    second: Mage_ChargeRelease_with_shadow_Right_3
+  - first:
+      213: 1186776865693745566
+    second: Mage_ChargeRelease_with_shadow_Right_4
+  - first:
+      213: 1265471016103595435
+    second: Mage_ChargeRelease_with_shadow_Right_5
+  - first:
+      213: -3400255967624566669
+    second: Mage_ChargeRelease_with_shadow_Right_6
+  - first:
+      213: -5198035151519604591
+    second: Mage_ChargeRelease_with_shadow_Right_7
+  - first:
+      213: -1687014983536678982
+    second: Mage_ChargeRelease_with_shadow_Up_0
+  - first:
+      213: -6462690754694335708
+    second: Mage_ChargeRelease_with_shadow_Up_1
+  - first:
+      213: -2219293256001479752
+    second: Mage_ChargeRelease_with_shadow_Up_2
+  - first:
+      213: -3695594881516353047
+    second: Mage_ChargeRelease_with_shadow_Up_3
+  - first:
+      213: 1119568065178638902
+    second: Mage_ChargeRelease_with_shadow_Up_4
+  - first:
+      213: 8697659328677673916
+    second: Mage_ChargeRelease_with_shadow_Up_5
+  - first:
+      213: 4753777282136948689
+    second: Mage_ChargeRelease_with_shadow_Up_6
+  - first:
+      213: -2909161329656055267
+    second: Mage_ChargeRelease_with_shadow_Up_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.25}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0c63e62bb6e6cfd0ee3319075c1842
+      internalID: -3465882563549918162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Down_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598c3bde35424b730db882936a8df467
+      internalID: 8307806736744156249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Down_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60379f0f9f03417022d78e8922d468f
+      internalID: 1672226317933282214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Down_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2f0b03a9aa8abfb5f507f5ac0d049d
+      internalID: -4644712422801985650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Down_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3898e7dd1fb929a9c49a675e7f45a6c3
+      internalID: -6257266660736526280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Down_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f13723b3aaef1cf5535b188c935bbbb
+      internalID: -3462795073342532753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Down_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c85733c337d8bf6ddbabb8b2aac5a9
+      internalID: -4622883705976272889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Down_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d83e758c8edcec3ab26cf1e14c7385
+      internalID: -1379070651968595752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b1eb416f87e4acf0e914b569fb1a7b
+      internalID: -5988512692578832063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Left_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff188f172229bf0f07e7496de03b374d
+      internalID: 1134670857521535231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Left_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7b52f49dd45e5eb32130467ae1fb57
+      internalID: 6800106262250027837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Left_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d823c446b32f7dbea84adb3bfc8b48
+      internalID: 9020625695166158851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Left_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aee6ac9788d3321cca813dc3f0611da
+      internalID: 2392411376978685562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Left_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6259c080ec644bd044d35b2f0c797d24
+      internalID: -3437542923632092830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Left_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6b0e3955bf7d4746c1f8c5acaaa0b5
+      internalID: 5151483921532087243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Left_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02f195b77d8d03ac4134dc42c504278
+      internalID: 4238125256496721840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8752357bb2ab84e4cad08eb23b3fed96
+      internalID: -1980269153076555129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Right_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da29a8f08508dff823f30bf04bafe5c
+      internalID: -32281624622488979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Right_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0adcb2ace751aa74dcadd2da73faa014
+      internalID: 8406621709917150218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Right_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5546739e70cb3c72ae8ec6d49456950f
+      internalID: 8231677903481554517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Right_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec15383454778105033367c9aa54d65
+      internalID: 1186776865693745566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Right_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4d68342fdb8f1149ddbfb21c7ed633
+      internalID: 1265471016103595435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Right_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e8557836ddcfd0c5705b9af7cf0dff
+      internalID: -3400255967624566669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Right_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9120aeef91dedcb79d1402004946a356
+      internalID: -5198035151519604591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae78887cf8496e8b4c963be4db17e97
+      internalID: -1687014983536678982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Up_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24333ed9ffe84fa676fc6c3c4c0032c6
+      internalID: -6462690754694335708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Up_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89b9cbf8a7c33e12bbf8001464adaa6
+      internalID: -2219293256001479752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Up_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e949770d099cb6cc1555c94b59bbeabd
+      internalID: -3695594881516353047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Up_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361ad83a3981890f91343e91e1b26627
+      internalID: 1119568065178638902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Up_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcfb31c7134bb4780a8e6261d5d4ec96
+      internalID: 8697659328677673916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Up_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13f186340cff841c9d2e062c8f6db89
+      internalID: 4753777282136948689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mage_ChargeRelease_with_shadow_Up_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3a8c1f2f95a0d7fa0b08455ed88642
+      internalID: -2909161329656055267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mage_ChargeRelease_with_shadow_Down_0: -3465882563549918162
+      Mage_ChargeRelease_with_shadow_Down_1: 8307806736744156249
+      Mage_ChargeRelease_with_shadow_Down_2: 1672226317933282214
+      Mage_ChargeRelease_with_shadow_Down_3: -4644712422801985650
+      Mage_ChargeRelease_with_shadow_Down_4: -6257266660736526280
+      Mage_ChargeRelease_with_shadow_Down_5: -3462795073342532753
+      Mage_ChargeRelease_with_shadow_Down_6: -4622883705976272889
+      Mage_ChargeRelease_with_shadow_Down_7: -1379070651968595752
+      Mage_ChargeRelease_with_shadow_Left_0: -5988512692578832063
+      Mage_ChargeRelease_with_shadow_Left_1: 1134670857521535231
+      Mage_ChargeRelease_with_shadow_Left_2: 6800106262250027837
+      Mage_ChargeRelease_with_shadow_Left_3: 9020625695166158851
+      Mage_ChargeRelease_with_shadow_Left_4: 2392411376978685562
+      Mage_ChargeRelease_with_shadow_Left_5: -3437542923632092830
+      Mage_ChargeRelease_with_shadow_Left_6: 5151483921532087243
+      Mage_ChargeRelease_with_shadow_Left_7: 4238125256496721840
+      Mage_ChargeRelease_with_shadow_Right_0: -1980269153076555129
+      Mage_ChargeRelease_with_shadow_Right_1: -32281624622488979
+      Mage_ChargeRelease_with_shadow_Right_2: 8406621709917150218
+      Mage_ChargeRelease_with_shadow_Right_3: 8231677903481554517
+      Mage_ChargeRelease_with_shadow_Right_4: 1186776865693745566
+      Mage_ChargeRelease_with_shadow_Right_5: 1265471016103595435
+      Mage_ChargeRelease_with_shadow_Right_6: -3400255967624566669
+      Mage_ChargeRelease_with_shadow_Right_7: -5198035151519604591
+      Mage_ChargeRelease_with_shadow_Up_0: -1687014983536678982
+      Mage_ChargeRelease_with_shadow_Up_1: -6462690754694335708
+      Mage_ChargeRelease_with_shadow_Up_2: -2219293256001479752
+      Mage_ChargeRelease_with_shadow_Up_3: -3695594881516353047
+      Mage_ChargeRelease_with_shadow_Up_4: 1119568065178638902
+      Mage_ChargeRelease_with_shadow_Up_5: 8697659328677673916
+      Mage_ChargeRelease_with_shadow_Up_6: 4753777282136948689
+      Mage_ChargeRelease_with_shadow_Up_7: -2909161329656055267
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1172 @@
+fileFormatVersion: 2
+guid: ce6aa94913d2c2a43ab220c6562d9fd7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3210379970077715940
+    second: Warrior_SpellCast_with_shadow_Down_0
+  - first:
+      213: -3501448729138649861
+    second: Warrior_SpellCast_with_shadow_Down_1
+  - first:
+      213: -1882483884938015868
+    second: Warrior_SpellCast_with_shadow_Down_2
+  - first:
+      213: -680835369308264961
+    second: Warrior_SpellCast_with_shadow_Down_3
+  - first:
+      213: -2635350103216501666
+    second: Warrior_SpellCast_with_shadow_Down_4
+  - first:
+      213: -5725025605412030199
+    second: Warrior_SpellCast_with_shadow_Down_5
+  - first:
+      213: -8303785400097864884
+    second: Warrior_SpellCast_with_shadow_Down_6
+  - first:
+      213: -6563135977706882216
+    second: Warrior_SpellCast_with_shadow_Down_7
+  - first:
+      213: -3783265618605699449
+    second: Warrior_SpellCast_with_shadow_Down_8
+  - first:
+      213: -3643326020308923130
+    second: Warrior_SpellCast_with_shadow_Down_9
+  - first:
+      213: 7098729753848531685
+    second: Warrior_SpellCast_with_shadow_Left_0
+  - first:
+      213: 5745068757257840145
+    second: Warrior_SpellCast_with_shadow_Left_1
+  - first:
+      213: 1890056324528423929
+    second: Warrior_SpellCast_with_shadow_Left_2
+  - first:
+      213: 8756721547165725635
+    second: Warrior_SpellCast_with_shadow_Left_3
+  - first:
+      213: -997260787070764132
+    second: Warrior_SpellCast_with_shadow_Left_4
+  - first:
+      213: 7890860706464193543
+    second: Warrior_SpellCast_with_shadow_Left_5
+  - first:
+      213: 4857729926061695062
+    second: Warrior_SpellCast_with_shadow_Left_6
+  - first:
+      213: 6058811416091487370
+    second: Warrior_SpellCast_with_shadow_Left_7
+  - first:
+      213: 1784400795681525835
+    second: Warrior_SpellCast_with_shadow_Left_8
+  - first:
+      213: 2107130886894939
+    second: Warrior_SpellCast_with_shadow_Left_9
+  - first:
+      213: 5881064909890934203
+    second: Warrior_SpellCast_with_shadow_Right_0
+  - first:
+      213: -4516374199617922636
+    second: Warrior_SpellCast_with_shadow_Right_1
+  - first:
+      213: -3534598091060694441
+    second: Warrior_SpellCast_with_shadow_Right_2
+  - first:
+      213: -2952797609945353851
+    second: Warrior_SpellCast_with_shadow_Right_3
+  - first:
+      213: 2911496343725909684
+    second: Warrior_SpellCast_with_shadow_Right_4
+  - first:
+      213: -4884681102830827064
+    second: Warrior_SpellCast_with_shadow_Right_5
+  - first:
+      213: -8719912423391694897
+    second: Warrior_SpellCast_with_shadow_Right_6
+  - first:
+      213: 6331054120971548287
+    second: Warrior_SpellCast_with_shadow_Right_7
+  - first:
+      213: 6259752830079146010
+    second: Warrior_SpellCast_with_shadow_Right_8
+  - first:
+      213: -5775541879282731460
+    second: Warrior_SpellCast_with_shadow_Right_9
+  - first:
+      213: 6466160968980830675
+    second: Warrior_SpellCast_with_shadow_Up_0
+  - first:
+      213: 7470651301404140981
+    second: Warrior_SpellCast_with_shadow_Up_1
+  - first:
+      213: -5882334724062948726
+    second: Warrior_SpellCast_with_shadow_Up_2
+  - first:
+      213: 6792050375443201687
+    second: Warrior_SpellCast_with_shadow_Up_3
+  - first:
+      213: 6358398525504036463
+    second: Warrior_SpellCast_with_shadow_Up_4
+  - first:
+      213: -2425285222354775449
+    second: Warrior_SpellCast_with_shadow_Up_5
+  - first:
+      213: 4732276349668681677
+    second: Warrior_SpellCast_with_shadow_Up_6
+  - first:
+      213: 7924322837596407259
+    second: Warrior_SpellCast_with_shadow_Up_7
+  - first:
+      213: 8930136223252340580
+    second: Warrior_SpellCast_with_shadow_Up_8
+  - first:
+      213: 3640882644704022085
+    second: Warrior_SpellCast_with_shadow_Up_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.25}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ed82ce928f8d2c491b0e3f7a78fe71
+      internalID: 3210379970077715940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Down_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba472acee5a68cf263d7a32b420e9bf
+      internalID: -3501448729138649861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Down_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844bdf66e112e0e5fd6b2ef4dc45c97a
+      internalID: -1882483884938015868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Down_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe5dbbdd62f8df6fbe57707c8846221
+      internalID: -680835369308264961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Down_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eccfd360b5b6ddb4351855b5c08c200
+      internalID: -2635350103216501666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Down_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0979665b8b9f8cb079edcc617dbba03c
+      internalID: -5725025605412030199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Down_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c8317882c07c38cddf69c8c5a6d1b88
+      internalID: -8303785400097864884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Down_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58fb31ec990eeba45c8eccd0f9770ba1
+      internalID: -6563135977706882216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Down_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870e0fe8f6237fcbc5f5c09399d7ca2b
+      internalID: -3783265618605699449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Down_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068d8ca6494e70cdda85bfb9e04a5809
+      internalID: -3643326020308923130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54aa3b619c18362a354657a8e91d4fd
+      internalID: 7098729753848531685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Left_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11668c969895ba4f1b679e87e451857d
+      internalID: 5745068757257840145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Left_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f943ff9436d43a1a424481b175de1660
+      internalID: 1890056324528423929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Left_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c373d21fda1f867902c0c35c2e89e07e
+      internalID: 8756721547165725635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Left_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7b380e990429f23c1bf9c5d209a226
+      internalID: -997260787070764132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Left_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07dce24401f8816dec3ff5c3e3cd9bb0
+      internalID: 7890860706464193543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Left_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5620b161a11f6a43673335df326ae4bc
+      internalID: 4857729926061695062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Left_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aec36c9e138155401eb38cbcde32432
+      internalID: 6058811416091487370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Left_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9085cb1177c318fba306dc4353babc
+      internalID: 1784400795681525835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Left_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3502a46c7c07009d870fc581a5011a
+      internalID: 2107130886894939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb55105760bd9d51eadba955790d57df
+      internalID: 5881064909890934203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Right_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d9081f989d52c1900d12d616861b43
+      internalID: -4516374199617922636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Right_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b28d66c395f2ce4e154e2008939414
+      internalID: -3534598091060694441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Right_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b195e5378e05d7878cdcbe5d70fc41
+      internalID: -2952797609945353851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Right_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a6a1b47fb6672898045f7b98fb4768
+      internalID: 2911496343725909684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Right_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c889b4c86a2036bc25cbbf148eb665db
+      internalID: -4884681102830827064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Right_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfef38dbd9a5fc861ea94169d77c6855
+      internalID: -8719912423391694897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Right_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3648fe2d6cdc57e9f39c77dabcd203
+      internalID: 6331054120971548287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Right_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a189d8a081cdf5697fbbff757a46e8b
+      internalID: 6259752830079146010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Right_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf6f5cb4227d9afec4f4cfff153eeeb
+      internalID: -5775541879282731460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3199960246bbc596eb24ead7d30112a
+      internalID: 6466160968980830675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Up_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e50005c715ad6751b20a39709ca12e
+      internalID: 7470651301404140981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Up_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a524802bcbf5daeba6a17fcfeae7597
+      internalID: -5882334724062948726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Up_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97bed9a4d435425e7f607ef088ef197b
+      internalID: 6792050375443201687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Up_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1e094dc5913d587b29380a94bda3aa
+      internalID: 6358398525504036463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Up_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67128aa2f0a757deb0e02da500ed6801
+      internalID: -2425285222354775449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Up_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde7fb70446cac41b9b3964d19a2af31
+      internalID: 4732276349668681677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Up_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0573cca2d9f86d19f42d463637664c
+      internalID: 7924322837596407259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Up_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64dfcdc69437ee7b83c4daec7b7c93f9
+      internalID: 8930136223252340580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_SpellCast_with_shadow_Up_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ce77a2790387328b661b85da44054b
+      internalID: 3640882644704022085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Warrior_SpellCast_with_shadow_Down_0: 3210379970077715940
+      Warrior_SpellCast_with_shadow_Down_1: -3501448729138649861
+      Warrior_SpellCast_with_shadow_Down_2: -1882483884938015868
+      Warrior_SpellCast_with_shadow_Down_3: -680835369308264961
+      Warrior_SpellCast_with_shadow_Down_4: -2635350103216501666
+      Warrior_SpellCast_with_shadow_Down_5: -5725025605412030199
+      Warrior_SpellCast_with_shadow_Down_6: -8303785400097864884
+      Warrior_SpellCast_with_shadow_Down_7: -6563135977706882216
+      Warrior_SpellCast_with_shadow_Down_8: -3783265618605699449
+      Warrior_SpellCast_with_shadow_Down_9: -3643326020308923130
+      Warrior_SpellCast_with_shadow_Left_0: 7098729753848531685
+      Warrior_SpellCast_with_shadow_Left_1: 5745068757257840145
+      Warrior_SpellCast_with_shadow_Left_2: 1890056324528423929
+      Warrior_SpellCast_with_shadow_Left_3: 8756721547165725635
+      Warrior_SpellCast_with_shadow_Left_4: -997260787070764132
+      Warrior_SpellCast_with_shadow_Left_5: 7890860706464193543
+      Warrior_SpellCast_with_shadow_Left_6: 4857729926061695062
+      Warrior_SpellCast_with_shadow_Left_7: 6058811416091487370
+      Warrior_SpellCast_with_shadow_Left_8: 1784400795681525835
+      Warrior_SpellCast_with_shadow_Left_9: 2107130886894939
+      Warrior_SpellCast_with_shadow_Right_0: 5881064909890934203
+      Warrior_SpellCast_with_shadow_Right_1: -4516374199617922636
+      Warrior_SpellCast_with_shadow_Right_2: -3534598091060694441
+      Warrior_SpellCast_with_shadow_Right_3: -2952797609945353851
+      Warrior_SpellCast_with_shadow_Right_4: 2911496343725909684
+      Warrior_SpellCast_with_shadow_Right_5: -4884681102830827064
+      Warrior_SpellCast_with_shadow_Right_6: -8719912423391694897
+      Warrior_SpellCast_with_shadow_Right_7: 6331054120971548287
+      Warrior_SpellCast_with_shadow_Right_8: 6259752830079146010
+      Warrior_SpellCast_with_shadow_Right_9: -5775541879282731460
+      Warrior_SpellCast_with_shadow_Up_0: 6466160968980830675
+      Warrior_SpellCast_with_shadow_Up_1: 7470651301404140981
+      Warrior_SpellCast_with_shadow_Up_2: -5882334724062948726
+      Warrior_SpellCast_with_shadow_Up_3: 6792050375443201687
+      Warrior_SpellCast_with_shadow_Up_4: 6358398525504036463
+      Warrior_SpellCast_with_shadow_Up_5: -2425285222354775449
+      Warrior_SpellCast_with_shadow_Up_6: 4732276349668681677
+      Warrior_SpellCast_with_shadow_Up_7: 7924322837596407259
+      Warrior_SpellCast_with_shadow_Up_8: 8930136223252340580
+      Warrior_SpellCast_with_shadow_Up_9: 3640882644704022085
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

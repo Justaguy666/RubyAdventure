@@ -1,0 +1,964 @@
+fileFormatVersion: 2
+guid: e263b9b23af410042a348193a54f630d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5130603929335840133
+    second: Archer_ChargeRelease_with_shadow_Down_0
+  - first:
+      213: -5580301880153328323
+    second: Archer_ChargeRelease_with_shadow_Down_1
+  - first:
+      213: 6493403825720576949
+    second: Archer_ChargeRelease_with_shadow_Down_2
+  - first:
+      213: 2033781880897599367
+    second: Archer_ChargeRelease_with_shadow_Down_3
+  - first:
+      213: -3300721855408992753
+    second: Archer_ChargeRelease_with_shadow_Down_4
+  - first:
+      213: -3688911123453685536
+    second: Archer_ChargeRelease_with_shadow_Down_5
+  - first:
+      213: -6228027966790728560
+    second: Archer_ChargeRelease_with_shadow_Down_6
+  - first:
+      213: 4603741440848887612
+    second: Archer_ChargeRelease_with_shadow_Down_7
+  - first:
+      213: 994759940545135203
+    second: Archer_ChargeRelease_with_shadow_Left_0
+  - first:
+      213: 4236888131206149850
+    second: Archer_ChargeRelease_with_shadow_Left_1
+  - first:
+      213: 1188640144820889786
+    second: Archer_ChargeRelease_with_shadow_Left_2
+  - first:
+      213: 3287110041481446529
+    second: Archer_ChargeRelease_with_shadow_Left_3
+  - first:
+      213: 2371133126342920547
+    second: Archer_ChargeRelease_with_shadow_Left_4
+  - first:
+      213: -5905096349456872067
+    second: Archer_ChargeRelease_with_shadow_Left_5
+  - first:
+      213: -6250176017886364130
+    second: Archer_ChargeRelease_with_shadow_Left_6
+  - first:
+      213: 6462681901845220061
+    second: Archer_ChargeRelease_with_shadow_Left_7
+  - first:
+      213: -1518286548300690178
+    second: Archer_ChargeRelease_with_shadow_Right_0
+  - first:
+      213: -5094908127102195529
+    second: Archer_ChargeRelease_with_shadow_Right_1
+  - first:
+      213: 4394995452013272562
+    second: Archer_ChargeRelease_with_shadow_Right_2
+  - first:
+      213: 6645644693996434576
+    second: Archer_ChargeRelease_with_shadow_Right_3
+  - first:
+      213: 5127190181742187214
+    second: Archer_ChargeRelease_with_shadow_Right_4
+  - first:
+      213: -2012750856235758022
+    second: Archer_ChargeRelease_with_shadow_Right_5
+  - first:
+      213: 493835456897458436
+    second: Archer_ChargeRelease_with_shadow_Right_6
+  - first:
+      213: -4237676919384528325
+    second: Archer_ChargeRelease_with_shadow_Right_7
+  - first:
+      213: -6157062184791550540
+    second: Archer_ChargeRelease_with_shadow_Up_0
+  - first:
+      213: -6905883925754520388
+    second: Archer_ChargeRelease_with_shadow_Up_1
+  - first:
+      213: -6706373426703708214
+    second: Archer_ChargeRelease_with_shadow_Up_2
+  - first:
+      213: -2230107640771669850
+    second: Archer_ChargeRelease_with_shadow_Up_3
+  - first:
+      213: 6167582704467198273
+    second: Archer_ChargeRelease_with_shadow_Up_4
+  - first:
+      213: -7579406631366511961
+    second: Archer_ChargeRelease_with_shadow_Up_5
+  - first:
+      213: 1100114368002074453
+    second: Archer_ChargeRelease_with_shadow_Up_6
+  - first:
+      213: -568855249087029533
+    second: Archer_ChargeRelease_with_shadow_Up_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.25}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc2b6cce86eccb88880a7e201d7d43f
+      internalID: -5130603929335840133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Down_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d35047601c98eb20cdaf4c461c37aae
+      internalID: -5580301880153328323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Down_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5cb3c3f60341d5a929a0610966eeb57
+      internalID: 6493403825720576949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Down_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f78661d871391c6f80a058b66c582c
+      internalID: 2033781880897599367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Down_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8efae1f57a31d2ab34abb235f689a7
+      internalID: -3300721855408992753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Down_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0508ebee05acecc19bfc7728ba5dd32
+      internalID: -3688911123453685536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Down_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90843dcc8f9991a94534b79c127ac654
+      internalID: -6228027966790728560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Down_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cff8ae372c6e33fd1bf41f4c2632a8d
+      internalID: 4603741440848887612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6342fb3ce518ce0de1401d1e039d15b1
+      internalID: 994759940545135203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Left_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da769cad4e73cc3ac79dbfd64fd9b19c
+      internalID: 4236888131206149850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Left_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba68d1fde9e57e109abb8ae09d8935c9
+      internalID: 1188640144820889786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Left_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81041fb82a299e2daf46bff2c9e2d73e
+      internalID: 3287110041481446529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Left_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c9d4fe03f5e7207f2a90fa624dbd44
+      internalID: 2371133126342920547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Left_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcd2a1e28e20cae7b0847691ec86de8
+      internalID: -5905096349456872067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Left_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebe37ce06ea42a9ad9cc0972ad49e0e
+      internalID: -6250176017886364130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Left_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8ad4eff20eb059d1d9e4d4c493ef56
+      internalID: 6462681901845220061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8c48b56df6edea1744a682b36508ee
+      internalID: -1518286548300690178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Right_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a8d2680d404bb9b6fc2cde52547185
+      internalID: -5094908127102195529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Right_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25db5f21329fe3cb4f95443993ab48a
+      internalID: 4394995452013272562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Right_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f41d99a3123a5ce2ddbbd888105bf8
+      internalID: 6645644693996434576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Right_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce129d264e70274762ff980ab94ef90a
+      internalID: 5127190181742187214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Right_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4eb4a0c24511e4c2d4ae9eb13c06e8
+      internalID: -2012750856235758022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Right_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a1dd49bb74da06b1a6018abc356977
+      internalID: 493835456897458436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Right_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3baa36434bbf30c5bd106d9c7d3e5296
+      internalID: -4237676919384528325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b455827f90b88daa61bc3e844f74345d
+      internalID: -6157062184791550540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Up_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5c5291285f29a0d159571631883d95
+      internalID: -6905883925754520388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Up_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cacf347ae62ceea2f687c498081b04f0
+      internalID: -6706373426703708214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Up_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a690eb94ea100de1258657942b4664ef
+      internalID: -2230107640771669850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Up_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41419cdecaa79755c81f7314f8a6ad02
+      internalID: 6167582704467198273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Up_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b22881d389d0966a5f6e457cd9e2e2
+      internalID: -7579406631366511961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Up_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552711653064440f32ef2e6a717bc0b6
+      internalID: 1100114368002074453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_ChargeRelease_with_shadow_Up_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31e8d352a051bf813bbed70cc6949bf
+      internalID: -568855249087029533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Archer_ChargeRelease_with_shadow_Down_0: -5130603929335840133
+      Archer_ChargeRelease_with_shadow_Down_1: -5580301880153328323
+      Archer_ChargeRelease_with_shadow_Down_2: 6493403825720576949
+      Archer_ChargeRelease_with_shadow_Down_3: 2033781880897599367
+      Archer_ChargeRelease_with_shadow_Down_4: -3300721855408992753
+      Archer_ChargeRelease_with_shadow_Down_5: -3688911123453685536
+      Archer_ChargeRelease_with_shadow_Down_6: -6228027966790728560
+      Archer_ChargeRelease_with_shadow_Down_7: 4603741440848887612
+      Archer_ChargeRelease_with_shadow_Left_0: 994759940545135203
+      Archer_ChargeRelease_with_shadow_Left_1: 4236888131206149850
+      Archer_ChargeRelease_with_shadow_Left_2: 1188640144820889786
+      Archer_ChargeRelease_with_shadow_Left_3: 3287110041481446529
+      Archer_ChargeRelease_with_shadow_Left_4: 2371133126342920547
+      Archer_ChargeRelease_with_shadow_Left_5: -5905096349456872067
+      Archer_ChargeRelease_with_shadow_Left_6: -6250176017886364130
+      Archer_ChargeRelease_with_shadow_Left_7: 6462681901845220061
+      Archer_ChargeRelease_with_shadow_Right_0: -1518286548300690178
+      Archer_ChargeRelease_with_shadow_Right_1: -5094908127102195529
+      Archer_ChargeRelease_with_shadow_Right_2: 4394995452013272562
+      Archer_ChargeRelease_with_shadow_Right_3: 6645644693996434576
+      Archer_ChargeRelease_with_shadow_Right_4: 5127190181742187214
+      Archer_ChargeRelease_with_shadow_Right_5: -2012750856235758022
+      Archer_ChargeRelease_with_shadow_Right_6: 493835456897458436
+      Archer_ChargeRelease_with_shadow_Right_7: -4237676919384528325
+      Archer_ChargeRelease_with_shadow_Up_0: -6157062184791550540
+      Archer_ChargeRelease_with_shadow_Up_1: -6905883925754520388
+      Archer_ChargeRelease_with_shadow_Up_2: -6706373426703708214
+      Archer_ChargeRelease_with_shadow_Up_3: -2230107640771669850
+      Archer_ChargeRelease_with_shadow_Up_4: 6167582704467198273
+      Archer_ChargeRelease_with_shadow_Up_5: -7579406631366511961
+      Archer_ChargeRelease_with_shadow_Up_6: 1100114368002074453
+      Archer_ChargeRelease_with_shadow_Up_7: -568855249087029533
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
