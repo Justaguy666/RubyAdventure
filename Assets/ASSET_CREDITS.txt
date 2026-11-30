@@ -1,0 +1,37 @@
+# Asset Credits & Attribution — Ruby's Adventure (Unified 32x32 Fantasy RPG Edition)
+
+Các tài nguyên hình ảnh, font chữ và âm thanh đã đồng bộ về cùng phong cách 32x32 Top-Down Fantasy RPG (để đưa vào mục Tài liệu tham khảo / Credits trong báo cáo bài tập):
+
+## 1. 2D Sprites, Characters & Environments
+- **EPIC RPG World - Ancient Ruins (FREE Demo)** — Author: Rafael Matos (Commercial OK Free)
+  - Used for: 32x32 Terrain Tileset, 8-frame Animated Water Tileset, Stone Ruins Walls, Props Atlas (Trees, Bushes, Pillars, Shrine), Fountain, Altar, Golden Chalice, Nature Particles, Animated NPC Merchant.
+- **CraftPix Top-Down Slime Mobs Pixel Art** — Author: CraftPix.net (Commercial OK Free)
+  - Used for: Enemy Slime Green & Slime Blue 4-direction animations (64x64).
+- **CraftPix Top-Down Orc Game Character Pixel Art** — Author: CraftPix.net (Commercial OK Free)
+  - Used for: Enemy Orc (`Orc1`, 64x64, 4 directions).
+- **Custom 16-bit Master Edition Vanguard Greatsword Knight** (`Assets/Art/Sprites/Characters/Player/Knight/`)
+  - Custom 96x96 (`PPU = 56`, Filter: Point, Compression: None) 16-bit fantasy pixel-art Knight locked to a curated **33-color canonical material palette** (28 colors on physical sheets, 32 colors on `SpellCast`; 0 magenta fringe; 0 edge clipping) matching `Portrait_Knight.png`: `Idle` 6f, `Walk` 6f, `Run` 7f, `Attack1` 9f, `Attack2` 8f, `Attack3` 10f, `ChargeStart` 5f, `ChargeSpin` 8f, `ChargeEnd` 7f, `SpellCast` 11f, `Hurt` 6f, `Death` 9f (4 directional rows: Down, Up, Left, Right).
+  - Unified VFX art direction: **Steel-White + Pale Metallic Gold + Earthy Dust** for all physical sword strikes/charges; **Restrained Icy-Blue + White + Gold** for `SpellCast`.
+- **PVFX Foundry v1.2 Pixel VFX Spritesheets** (Verified local vault source: `PVFX_Foundry_v1.2_Spritesheets/effects/`)
+  - Verified effects used and palette-mapped: `melee/greatsword-sweep`, `melee/sword-combo`, `melee/spin-slash`, `impacts/ground-slam`, `impacts/shockwave-ring`, `arcane/magic-circle`, `holy/holy-cast`.
+- **CraftPix Top-Down Predator Plant Mobs Pixel Art** — Author: CraftPix.net (Commercial OK Free)
+  - Used for: Enemy Predator Plant 4-direction animations (64x64).
+- **Raven Fantasy Icons Free (32x32)** — Author: Clockwork Raven Studios (Commercial OK Free)
+  - Used for: 32x32 Collectibles (Health Potion, Elixir, Heart, Strawberry, Gold Coin, Ruby/Sapphire Gems), Magic Projectiles (Fire Orb, Arcane Orb), Treasure Chest, Dialogue Bubble & HUD Heart icons.
+- **Dungeon Traps Sprite Pack** — License: CC0 / Public Domain
+  - Used for: 32x32 Damage Zones (Spike Trap, Pit Spikes, Fire Trap, Bear Trap).
+- **Free Pixel Effects Pack (100x100)** — Authors: CodeManu & Davit Masia (CC0 / Public Domain)
+  - Used for: Heal, Hit, Fire, Magic VFX spritesheets.
+
+## 2. UI, Portraits & Fonts
+- **Custom 16-bit Pixel-Art Portrait** (`Portrait_Knight.png`)
+  - Custom 104x104 crisp pixel-art bust portrait (snapped 1:1 to a native 100x100 retro GBA grid, zero anti-aliasing/halo) featuring the Vanguard Knight in dark-steel Gothic Armet armor, crimson plume/cloak, icy eye glints, and Greatsword hilt strapped across his back, facing 3/4 left-to-right for HUD & Dialogue UI.
+- **Medieval Wooden Pixel UI Sheet (Free)** — Medieval wooden HUD frame, health bar & buttons.
+- **Peaberry Pixel Font Family v2.0** — Author: emhuo (OFL / CC0).
+
+## 3. Audio (Music & SFX)
+- **Abstraction Free Music Loop Bundle** — Author: Abstraction / Tallbeard Studios (Ben Burnes) (CC0 / Public Domain)
+  - Tracks: `The Verdant Grove`, `Interior Birdecorator Explore`, `The Vile Grove`.
+- **Fantasy UI SFX Pack** — Author: Atelier Magicae (Commercial OK Free)
+- **8-Bit & 16-Bit Retro Sound Effects Pack** — Gameplay & UI SFX.
+- **Footsteps SFX Pack - 8 Surfaces** — Dirt & Wood footstep clips.
