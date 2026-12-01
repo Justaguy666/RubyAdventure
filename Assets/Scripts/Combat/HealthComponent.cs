@@ -17,6 +17,7 @@ namespace Combat
         public event Action OnDied;
 
         private float lastHitTime = -999f;
+        private float blockedUntil = -999f;
 
         private void Awake()
         {
@@ -26,6 +27,8 @@ namespace Combat
         public void TakeDamage(int amount, Vector2 hitDirection)
         {
             if (IsDead || amount <= 0) return;
+
+            if (Time.time < blockedUntil) return; // Protected by a shield
 
             if (Time.time - lastHitTime < invincibleDuration) return;
 
@@ -37,6 +40,9 @@ namespace Combat
 
             if (CurrentHealth == 0) Die();
         }
+
+        // Ignores all damage for a short time
+        public void BlockDamage(float time) => blockedUntil = Mathf.Max(blockedUntil, Time.time + time);
 
         public void Heal(int amount)
         {
