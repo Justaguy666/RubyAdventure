@@ -1,4 +1,5 @@
 ﻿using Combat;
+using Player.Party;
 using UnityEngine;
 
 namespace Enemies.AI
@@ -51,26 +52,27 @@ namespace Enemies.AI
         private void OnEnable()
         {
             health.OnDamaged += CancelAttack;
+            health.OnDamaged += ChaseWhenHit;
         }
 
         private void OnDisable()
         {
             health.OnDamaged -= CancelAttack;
+            health.OnDamaged -= ChaseWhenHit;
         }
 
         private void Start()
         {
-            GameObject player = GameObject.FindGameObjectWithTag("Player");
-            if (player != null)
-            {
-                target = player.transform;
-                targetHealth = player.GetComponent<HealthComponent>();
-            }
+            target = PartyManager.ActiveHero;
+            if (target == null) return;
+            targetHealth = target.GetComponent<HealthComponent>();
         }
 
         void Update()
         {
             if (health.IsDead) return;
+
+            UpdateTarget();
 
             if (target == null || (targetHealth != null && targetHealth.IsDead))
             {
@@ -116,6 +118,15 @@ namespace Enemies.AI
             rb.linearVelocity = Vector2.zero;
         }
 
+        private void UpdateTarget()
+        {
+            Transform hero = PartyManager.ActiveHero;
+            if (hero == target) return;
+
+            target = hero;
+            targetHealth = target != null ? target.GetComponent<HealthComponent>() : null;
+        }
+
         private void StartAttack()
         {
             state = State.Attack;
@@ -129,6 +140,13 @@ namespace Enemies.AI
             if (state != State.Attack) return;
             anim.ResetTrigger(AttackHash);
             state = State.Chase;
+        }
+
+        // A hit from outside detectRange still wakes the enemy up.
+        // loseRange must be longer than the longest shot, or the enemy gives up right away.
+        private void ChaseWhenHit(Vector2 _)
+        {
+            if (state == State.Idle) state = State.Chase;
         }
 
         private void SetFacing(Vector2 dir)

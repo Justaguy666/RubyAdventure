@@ -1,0 +1,1123 @@
+fileFormatVersion: 2
+guid: 516475bfe4c55964f8ec833d743312bc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5861249638037544959
+    second: Prop_ChaliceSpawner_64x64_0
+  - first:
+      213: -748541584832400329
+    second: Prop_ChaliceSpawner_64x64_1
+  - first:
+      213: 5368388557516029497
+    second: Prop_ChaliceSpawner_64x64_2
+  - first:
+      213: -5706649825048610263
+    second: Prop_ChaliceSpawner_64x64_3
+  - first:
+      213: 6065870895108528656
+    second: Prop_ChaliceSpawner_64x64_4
+  - first:
+      213: -5645021635736943735
+    second: Prop_ChaliceSpawner_64x64_5
+  - first:
+      213: -5996678736077839848
+    second: Prop_ChaliceSpawner_64x64_6
+  - first:
+      213: 5215694569117529448
+    second: Prop_ChaliceSpawner_64x64_7
+  - first:
+      213: -9104732442682236081
+    second: Prop_ChaliceSpawner_64x64_8
+  - first:
+      213: -2912991491556454249
+    second: Prop_ChaliceSpawner_64x64_9
+  - first:
+      213: -1046552436373125065
+    second: Prop_ChaliceSpawner_64x64_10
+  - first:
+      213: -3088977358831705132
+    second: Prop_ChaliceSpawner_64x64_11
+  - first:
+      213: 5488122800677155519
+    second: Prop_ChaliceSpawner_64x64_12
+  - first:
+      213: -1656116689586786572
+    second: Prop_ChaliceSpawner_64x64_13
+  - first:
+      213: -4626909957828912132
+    second: Prop_ChaliceSpawner_64x64_14
+  - first:
+      213: 3420369804308922838
+    second: Prop_ChaliceSpawner_64x64_15
+  - first:
+      213: 2911952336379638524
+    second: Prop_ChaliceSpawner_64x64_16
+  - first:
+      213: -5459862083771922189
+    second: Prop_ChaliceSpawner_64x64_17
+  - first:
+      213: 5457129720465669157
+    second: Prop_ChaliceSpawner_64x64_18
+  - first:
+      213: 5336616516224903388
+    second: Prop_ChaliceSpawner_64x64_19
+  - first:
+      213: -113494371952096337
+    second: Prop_ChaliceSpawner_64x64_20
+  - first:
+      213: 3290857802134800305
+    second: Prop_ChaliceSpawner_64x64_21
+  - first:
+      213: -1878446370878086675
+    second: Prop_ChaliceSpawner_64x64_22
+  - first:
+      213: -960117924517865959
+    second: Prop_ChaliceSpawner_64x64_23
+  - first:
+      213: 5598065835159022357
+    second: Prop_ChaliceSpawner_64x64_24
+  - first:
+      213: -3380723744359159722
+    second: Prop_ChaliceSpawner_64x64_25
+  - first:
+      213: -1769397005687525324
+    second: Prop_ChaliceSpawner_64x64_26
+  - first:
+      213: 770248505313369670
+    second: Prop_ChaliceSpawner_64x64_27
+  - first:
+      213: -2833817602015954796
+    second: Prop_ChaliceSpawner_64x64_28
+  - first:
+      213: -2028394502740550481
+    second: Prop_ChaliceSpawner_64x64_29
+  - first:
+      213: 5795644393541535211
+    second: Prop_ChaliceSpawner_64x64_30
+  - first:
+      213: -2465362893130972218
+    second: Prop_ChaliceSpawner_64x64_31
+  - first:
+      213: 7098143667983442832
+    second: Prop_ChaliceSpawner_64x64_32
+  - first:
+      213: -2105812279231976485
+    second: Prop_ChaliceSpawner_64x64_33
+  - first:
+      213: 6068456647823692922
+    second: Prop_ChaliceSpawner_64x64_34
+  - first:
+      213: -8679483673317897179
+    second: Prop_ChaliceSpawner_64x64_35
+  - first:
+      213: -7385814032438890807
+    second: Prop_ChaliceSpawner_64x64_36
+  - first:
+      213: -5006032761618387715
+    second: Prop_ChaliceSpawner_64x64_37
+  - first:
+      213: 5733382930503483672
+    second: Prop_ChaliceSpawner_64x64_38
+  - first:
+      213: -3821805910812296860
+    second: Prop_ChaliceSpawner_64x64_39
+  - first:
+      213: -1207830522470375799
+    second: Prop_ChaliceSpawner_64x64_40
+  - first:
+      213: 8177828661272424111
+    second: Prop_ChaliceSpawner_64x64_41
+  - first:
+      213: -1893815036010033108
+    second: Prop_ChaliceSpawner_64x64_42
+  - first:
+      213: -3498886435992288683
+    second: Prop_ChaliceSpawner_64x64_43
+  - first:
+      213: 7269967524505198269
+    second: Prop_ChaliceSpawner_64x64_44
+  - first:
+      213: 2836471604650358311
+    second: Prop_ChaliceSpawner_64x64_45
+  - first:
+      213: 1038034804488977834
+    second: Prop_ChaliceSpawner_64x64_46
+  - first:
+      213: -8891683551720331974
+    second: Prop_ChaliceSpawner_64x64_47
+  - first:
+      213: 7493200465203306518
+    second: Prop_ChaliceSpawner_64x64_48
+  - first:
+      213: -1663159203453091706
+    second: Prop_ChaliceSpawner_64x64_49
+  - first:
+      213: -7341836429707486486
+    second: Prop_ChaliceSpawner_64x64_50
+  - first:
+      213: 4051308733926443193
+    second: Prop_ChaliceSpawner_64x64_51
+  - first:
+      213: -4664872855696571633
+    second: Prop_ChaliceSpawner_64x64_52
+  - first:
+      213: -3739439241919434881
+    second: Prop_ChaliceSpawner_64x64_53
+  - first:
+      213: -4973760255414261257
+    second: Prop_ChaliceSpawner_64x64_54
+  - first:
+      213: -7373029449837031663
+    second: Prop_ChaliceSpawner_64x64_55
+  - first:
+      213: -1415591211173146401
+    second: Prop_ChaliceSpawner_64x64_56
+  - first:
+      213: -8572207935735423249
+    second: Prop_ChaliceSpawner_64x64_57
+  - first:
+      213: -5491903677786080158
+    second: Prop_ChaliceSpawner_64x64_58
+  - first:
+      213: -4614695932222968716
+    second: Prop_ChaliceSpawner_64x64_59
+  - first:
+      213: 1200290070417049977
+    second: Prop_ChaliceSpawner_64x64_60
+  - first:
+      213: 7241161908080327533
+    second: Prop_ChaliceSpawner_64x64_61
+  - first:
+      213: -690104998379842952
+    second: Prop_ChaliceSpawner_64x64_62
+  - first:
+      213: -1192355717128167020
+    second: Prop_ChaliceSpawner_64x64_63
+  - first:
+      213: 4131971178650608831
+    second: Prop_ChaliceSpawner_64x64_64
+  - first:
+      213: -1361156561926174156
+    second: Prop_ChaliceSpawner_64x64_65
+  - first:
+      213: 1716038816136330939
+    second: Prop_ChaliceSpawner_64x64_66
+  - first:
+      213: -5471419595990657486
+    second: Prop_ChaliceSpawner_64x64_67
+  - first:
+      213: -4378106500576929965
+    second: Prop_ChaliceSpawner_64x64_68
+  - first:
+      213: -227809186738853429
+    second: Prop_ChaliceSpawner_64x64_69
+  - first:
+      213: -6745245238325539257
+    second: Prop_ChaliceSpawner_64x64_70
+  - first:
+      213: 3131669701772058647
+    second: Prop_ChaliceSpawner_64x64_71
+  - first:
+      213: -1033007595898031560
+    second: Prop_ChaliceSpawner_64x64_72
+  - first:
+      213: -4814980128022097857
+    second: Prop_ChaliceSpawner_64x64_73
+  - first:
+      213: 273619491535616231
+    second: Prop_ChaliceSpawner_64x64_74
+  - first:
+      213: -8822440642750694864
+    second: Prop_ChaliceSpawner_64x64_75
+  - first:
+      213: -6485526736936539455
+    second: Prop_ChaliceSpawner_64x64_76
+  - first:
+      213: 2140239415307070296
+    second: Prop_ChaliceSpawner_64x64_77
+  - first:
+      213: 2658973952323553719
+    second: Prop_ChaliceSpawner_64x64_78
+  - first:
+      213: 5133379396592896733
+    second: Prop_ChaliceSpawner_64x64_79
+  - first:
+      213: -8777655094891456791
+    second: Prop_ChaliceSpawner_64x64_80
+  - first:
+      213: 1643519000649221855
+    second: Prop_ChaliceSpawner_64x64_81
+  - first:
+      213: -7907766025877230751
+    second: Prop_ChaliceSpawner_64x64_82
+  - first:
+      213: -942781836762038366
+    second: Prop_ChaliceSpawner_64x64_83
+  - first:
+      213: -1537563227722907240
+    second: Prop_ChaliceSpawner_64x64_84
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ChaliceSpawner_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 981a7af4ccb012349b4ebb03c1b7cb18
+      internalID: 1701640624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d121514af9845504e9f48ea369c31f10
+      internalID: 1106019174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37159bad02941634f94ffdfb05ad404b
+      internalID: -458050732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0850c09515708ab4aa116952b140eee9
+      internalID: -774739760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79a179752d6e1b44b9f57d7bd01f89c5
+      internalID: 546964651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Idle_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1d55d96c010d654392e01987c2371ca
+      internalID: -662288362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Idle_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e48b6e67c58c6c4eb79020098124809
+      internalID: -1598440334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Idle_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 720ca1f42758f0744b7d12311cc6aa53
+      internalID: -1561761524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Active_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 140470ad849de0e48afb2edf08e2ccc5
+      internalID: -377843755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Active_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53ab4bb9df079e149856e0c4f76eec14
+      internalID: 1189276974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Active_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16f4c776a53a29742babe1305c851cb8
+      internalID: -509148192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Active_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ef743f140effa5489898003128c2c8e
+      internalID: -105912377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Active_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f603cb2afa0dc4f4da5480ed0156294b
+      internalID: 329295725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Active_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c303facde07277f42a4426f31877277a
+      internalID: 821214681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Active_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13f19c95a316f7e49bef0568cea7a0e7
+      internalID: 808485718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Active_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b26c630fabf5aed479320c66fa65beaf
+      internalID: 1456087009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aa467f0906303040a17a29c174f3d01
+      internalID: 1939180218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80f348e7c5aaa8143b0f2fd88edcadb9
+      internalID: 1446858051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb12d0f8656e9644bb2066a00f0ff729
+      internalID: 1023923618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca9efbb5f2a203f45a75417409445575
+      internalID: -618569030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Destroy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f676ceae7db21747abf80c15f142814
+      internalID: -1906580476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Destroy_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97207ae3fc53e5448a88acd82499372b
+      internalID: 23841792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Destroy_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71500d81762a1c04691cf90fdacd9313
+      internalID: -328231697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Destroy_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4837ee47c050a5f478f25d1b37e95521
+      internalID: -1380797536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Destroy_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 672073ec93bbb5647886aa283e1e2e96
+      internalID: -482567281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Destroy_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d9cd7bab2311cc4e896f9a1dbfd719b
+      internalID: -2047853115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Destroy_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93cd1a6ff4de73145bce5ca57a126d55
+      internalID: -1640514164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Destroy_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a387b738da5f5c4c8031b531c3d1bdb
+      internalID: -1893725237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Destroy_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb83880c5e38871449f852c9934ce3a4
+      internalID: 145428475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Destroy_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46949e0a98e327c4a9677ce13f8fae3f
+      internalID: 713665524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Destroy_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fa100a1d95ce24498d571a249529cda
+      internalID: -622617975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChaliceSpawner_Destroy_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.4765625, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3bd392c20700594abf77502aa41ec32
+      internalID: 393686573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e4bc55546da67e84b97c414c41a994df
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ChaliceSpawner_Active_0: -377843755
+      ChaliceSpawner_Active_1: 1189276974
+      ChaliceSpawner_Active_2: -509148192
+      ChaliceSpawner_Active_3: -105912377
+      ChaliceSpawner_Active_4: 329295725
+      ChaliceSpawner_Active_5: 821214681
+      ChaliceSpawner_Active_6: 808485718
+      ChaliceSpawner_Active_7: 1456087009
+      ChaliceSpawner_Destroy_0: -1906580476
+      ChaliceSpawner_Destroy_1: 23841792
+      ChaliceSpawner_Destroy_10: -622617975
+      ChaliceSpawner_Destroy_11: 393686573
+      ChaliceSpawner_Destroy_2: -328231697
+      ChaliceSpawner_Destroy_3: -1380797536
+      ChaliceSpawner_Destroy_4: -482567281
+      ChaliceSpawner_Destroy_5: -2047853115
+      ChaliceSpawner_Destroy_6: -1640514164
+      ChaliceSpawner_Destroy_7: -1893725237
+      ChaliceSpawner_Destroy_8: 145428475
+      ChaliceSpawner_Destroy_9: 713665524
+      ChaliceSpawner_Hurt_0: 1939180218
+      ChaliceSpawner_Hurt_1: 1446858051
+      ChaliceSpawner_Hurt_2: 1023923618
+      ChaliceSpawner_Hurt_3: -618569030
+      ChaliceSpawner_Idle_0: 1701640624
+      ChaliceSpawner_Idle_1: 1106019174
+      ChaliceSpawner_Idle_2: -458050732
+      ChaliceSpawner_Idle_3: -774739760
+      ChaliceSpawner_Idle_4: 546964651
+      ChaliceSpawner_Idle_5: -662288362
+      ChaliceSpawner_Idle_6: -1598440334
+      ChaliceSpawner_Idle_7: -1561761524
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
