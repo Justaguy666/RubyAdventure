@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d63185db6c7b4554a8f1c6ac26d0fdf7, type: 3}
+  m_Name: CombatData_Mage
+  m_EditorClassIdentifier: Assembly-CSharp::Data.HeroCombatData
+  comboSteps:
+  - damage: 1
+    range: 0.4
+    radius: 0.35
+    projectileOverride: {fileID: 0}
+  - damage: 1
+    range: 0.4
+    radius: 0.35
+    projectileOverride: {fileID: 0}
+  - damage: 2
+    range: 0.45
+    radius: 0.45
+    projectileOverride: {fileID: 0}
+  charge:
+    effectPrefab: {fileID: 3691552274453680624, guid: e25efc83aa83f314f83f9b94c3d42b9e, type: 3}
+    castSound: {fileID: 8300000, guid: dfcc8caf4cef6fc43a56fc3374294569, type: 3}
+    cooldown: 5
+    castOnSelf: 1
+    castRange: 0
+    requiresTarget: 0
+    castProtection: 0
+    noTargetDistance: 2.5
+  skill:
+    effectPrefab: {fileID: 411644050365362316, guid: 6104a6c3bae5b114bb019c89faaa7800, type: 3}
+    castSound: {fileID: 8300000, guid: dfcc8caf4cef6fc43a56fc3374294569, type: 3}
+    cooldown: 8
+    castOnSelf: 0
+    castRange: 5
+    requiresTarget: 0
+    castProtection: 0
+    noTargetDistance: 2.5
+  ultimate:
+    effectPrefab: {fileID: 8594647846133574770, guid: a646d4df3d623c34a945da1c1766f556, type: 3}
+    castSound: {fileID: 8300000, guid: fad385c3a62505b4da7e172d98caecba, type: 3}
+    cooldown: 30
+    castOnSelf: 1
+    castRange: 8
+    requiresTarget: 1
+    castProtection: 0.9
+    noTargetDistance: 2.5
+  icons:
+    basic: {fileID: 21300000, guid: 0a0622a2f73fb40479d361330fec09d8, type: 3}
+    charge: {fileID: 21300000, guid: 2cf643fbb24467940abaf9b36c0785f1, type: 3}
+    skill: {fileID: 21300000, guid: bbec1c16d9972cf4ba011f34fb48de3b, type: 3}
+    ultimate: {fileID: 21300000, guid: 3768c45dbb92db5419acfe35edc307c8, type: 3}
+  texts:
+    heroName: "Ph\xE1p S\u01B0"
+    basic:
+      title: "Phi Ti\xEAu Ph\xE9p"
+      description: "Combo 3 \u0111\xF2n b\u1EAFn xa. \u0110\xF2n cu\u1ED1i g\xE2y 2 s\xE1t th\u01B0\u01A1ng."
+    charge:
+      title: "Tia B\xED Thu\u1EADt"
+      description: "Gi\u1EEF r\u1ED3i th\u1EA3 chu\u1ED9t \u0111\u1EC3 b\u1EAFn tia xuy\xEAn qu\xE1i, tr\xFAng 3 l\u1EA7n, m\u1ED7i l\u1EA7n 2 s\xE1t th\u01B0\u01A1ng."
+    skill:
+      title: "Thi\xEAn Th\u1EA1ch"
+      description: "Th\u1EA3 thi\xEAn th\u1EA1ch xu\u1ED1ng qu\xE1i g\u1EA7n nh\u1EA5t, g\xE2y 4 s\xE1t th\u01B0\u01A1ng trong m\u1ED9t v\xF9ng."
+    ultimate:
+      title: "C\u1ED9t S\xE9t"
+      description: "S\xE9t \u0111\xE1nh t\u1ED1i \u0111a 6 qu\xE1i g\u1EA7n nh\u1EA5t, m\u1ED7i con 5 s\xE1t th\u01B0\u01A1ng."

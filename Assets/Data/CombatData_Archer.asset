@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d63185db6c7b4554a8f1c6ac26d0fdf7, type: 3}
+  m_Name: CombatData_Archer
+  m_EditorClassIdentifier: Assembly-CSharp::Data.HeroCombatData
+  comboSteps:
+  - damage: 1
+    range: 0.4
+    radius: 0.35
+    projectileOverride: {fileID: 0}
+  - damage: 1
+    range: 0.4
+    radius: 0.35
+    projectileOverride: {fileID: 0}
+  - damage: 2
+    range: 0.45
+    radius: 0.4
+    projectileOverride: {fileID: 3097410996923865468, guid: 0c4570daee6a29c4b87d97f42c4ce513, type: 3}
+  charge:
+    effectPrefab: {fileID: 8637839176871247609, guid: 0eae247afc077fb4cb1b2eeabcbef5c8, type: 3}
+    castSound: {fileID: 8300000, guid: c746e73a9aefab146bb4fe7d5a32a2b3, type: 3}
+    cooldown: 5
+    castOnSelf: 1
+    castRange: 0
+    requiresTarget: 0
+    castProtection: 0
+    noTargetDistance: 2.5
+  skill:
+    effectPrefab: {fileID: 922696197729134047, guid: 8a952792d0610434ca996312b0f51eb2, type: 3}
+    castSound: {fileID: 8300000, guid: 893e87fcdac55c646b6be8d63f8664af, type: 3}
+    cooldown: 8
+    castOnSelf: 0
+    castRange: 6
+    requiresTarget: 0
+    castProtection: 0
+    noTargetDistance: 2.5
+  ultimate:
+    effectPrefab: {fileID: 6264358633345258348, guid: 3e28bf4a1499fe44ba6418cbecfdf645, type: 3}
+    castSound: {fileID: 8300000, guid: 8858c9c4c390e404aa6b67e232fb17c1, type: 3}
+    cooldown: 30
+    castOnSelf: 1
+    castRange: 9
+    requiresTarget: 1
+    castProtection: 0.9
+    noTargetDistance: 2.5
+  icons:
+    basic: {fileID: 21300000, guid: 5a6c89ae71be23844a5e8401546cdcc8, type: 3}
+    charge: {fileID: 21300000, guid: fd1fa35a1dac397468834416c6613145, type: 3}
+    skill: {fileID: 21300000, guid: ceed53ec7ea88d3468998f52ee027b1a, type: 3}
+    ultimate: {fileID: 21300000, guid: 8c9fdb190588627449b086e09fbc407f, type: 3}
+  texts:
+    heroName: "Cung Th\u1EE7"
+    basic:
+      title: "T\xEAn Ng\u1ECDc"
+      description: "Combo 3 \u0111\xF2n b\u1EAFn xa. \u0110\xF2n cu\u1ED1i g\xE2y 2 s\xE1t th\u01B0\u01A1ng."
+    charge:
+      title: "T\xEAn Xuy\xEAn B\xF3ng"
+      description: "Gi\u1EEF r\u1ED3i th\u1EA3 chu\u1ED9t \u0111\u1EC3 b\u1EAFn t\xEAn xuy\xEAn m\u1ECDi qu\xE1i tr\xEAn \u0111\u01B0\u1EDDng, g\xE2y 6 s\xE1t th\u01B0\u01A1ng."
+    skill:
+      title: "M\u01B0a T\xEAn"
+      description: "M\u01B0a t\xEAn xu\u1ED1ng qu\xE1i g\u1EA7n nh\u1EA5t: 4 \u0111\u1EE3t, m\u1ED7i \u0111\u1EE3t 1 s\xE1t th\u01B0\u01A1ng."
+    ultimate:
+      title: "T\u1EED \u0110i\u1EC3m"
+      description: "Ng\u1EAFm t\u1ED1i \u0111a 3 qu\xE1i g\u1EA7n nh\u1EA5t, m\u1ED7i con nh\u1EADn 8 s\xE1t th\u01B0\u01A1ng."

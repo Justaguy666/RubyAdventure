@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d63185db6c7b4554a8f1c6ac26d0fdf7, type: 3}
+  m_Name: CombatData_Warrior
+  m_EditorClassIdentifier: Assembly-CSharp::Data.HeroCombatData
+  comboSteps:
+  - damage: 1
+    range: 0.4
+    radius: 0.35
+    projectileOverride: {fileID: 0}
+  - damage: 2
+    range: 0.4
+    radius: 0.5
+    projectileOverride: {fileID: 0}
+  charge:
+    effectPrefab: {fileID: 1902772977065159306, guid: 6acac5355179bb64bbc5527afd8a8d7b, type: 3}
+    castSound: {fileID: 8300000, guid: e202623f2b04ad34a86797a1f3b5b546, type: 3}
+    cooldown: 5
+    castOnSelf: 1
+    castRange: 0
+    requiresTarget: 0
+    castProtection: 0
+    noTargetDistance: 2.5
+  skill:
+    effectPrefab: {fileID: 578688478629045407, guid: 9d2da894d4b56814c8fabff583ee3f8e, type: 3}
+    castSound: {fileID: 8300000, guid: 09b88c7c07266694580c8d4275b77294, type: 3}
+    cooldown: 12
+    castOnSelf: 1
+    castRange: 0
+    requiresTarget: 0
+    castProtection: 0
+    noTargetDistance: 2.5
+  ultimate:
+    effectPrefab: {fileID: 2220280917243356062, guid: 2fcafa4e9bd06d444bae855feca2d6ef, type: 3}
+    castSound: {fileID: 8300000, guid: c16f0bf77696c6442b13714616041c70, type: 3}
+    cooldown: 30
+    castOnSelf: 1
+    castRange: 0
+    requiresTarget: 0
+    castProtection: 0.9
+    noTargetDistance: 2.5
+  icons:
+    basic: {fileID: 21300000, guid: a5392ae1d20715e46ab2ddcc5c55ea46, type: 3}
+    charge: {fileID: 21300000, guid: 7c271b9072535004eb50d020ed86a5e8, type: 3}
+    skill: {fileID: 21300000, guid: 4652e65a73ce38f42af6b099c593aa23, type: 3}
+    ultimate: {fileID: 21300000, guid: ba56b4207ed54224d9803ad30895b1cb, type: 3}
+  texts:
+    heroName: "Chi\u1EBFn Binh"
+    basic:
+      title: "R\xECu Chi\u1EBFn"
+      description: "Combo 2 \u0111\xF2n. \u0110\xF2n cu\u1ED1i g\xE2y 2 s\xE1t th\u01B0\u01A1ng."
+    charge:
+      title: "L\u1ED1c Xo\xE1y R\xECu"
+      description: "Gi\u1EEF r\u1ED3i th\u1EA3 chu\u1ED9t \u0111\u1EC3 xoay r\xECu 3 v\xF2ng, m\u1ED7i v\xF2ng g\xE2y 2 s\xE1t th\u01B0\u01A1ng."
+    skill:
+      title: "Ti\u1EBFng G\u1EA7m Dung Nham"
+      description: "Nh\xE2n \u0111\xF4i s\xE1t th\u01B0\u01A1ng \u0111\xF2n \u0111\xE1nh th\u01B0\u1EDDng trong 6 gi\xE2y."
+    ultimate:
+      title: "H\u1ED1 Dung Nham"
+      description: "M\u1EB7t \u0111\u1EA5t n\u1ED5 3 \u0111\u1EE3t, m\u1ED7i \u0111\u1EE3t g\xE2y 3 s\xE1t th\u01B0\u01A1ng quanh m\xECnh."

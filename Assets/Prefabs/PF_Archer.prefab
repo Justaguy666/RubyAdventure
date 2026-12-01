@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &632235640450184122
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1711516941221905006, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: m_Name
+      value: PF_Archer
+      objectReference: {fileID: 0}
+    - target: {fileID: 3369342243422649830, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -17.87713
+      objectReference: {fileID: 0}
+    - target: {fileID: 3369342243422649830, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.07059
+      objectReference: {fileID: 0}
+    - target: {fileID: 3369342243422649830, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3369342243422649830, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3369342243422649830, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3369342243422649830, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3369342243422649830, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3369342243422649830, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3369342243422649830, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3369342243422649830, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4673306047711901703, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 22100000, guid: d1c4678e72da02249b5fbda576932d5e, type: 2}
+    - target: {fileID: 6715499558388481019, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: portrait
+      value: 
+      objectReference: {fileID: 21300000, guid: c3a417a55df96424a8e4b425ba4d0a15, type: 3}
+    - target: {fileID: 7088135480505770562, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -7300427064225090172, guid: 63cf4323af1e128408980e73dea48a4a, type: 3}
+    - target: {fileID: 7643413944193525096, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: hitVfx
+      value: 
+      objectReference: {fileID: 5921882181429750176, guid: 89c14d5507e316447ba0368d1760c67a, type: 3}
+    - target: {fileID: 7643413944193525096, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: combatData
+      value: 
+      objectReference: {fileID: 11400000, guid: cdc2a750836ab66409ba46acfd12405c, type: 2}
+    - target: {fileID: 7643413944193525096, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: muzzleOffset.y
+      value: 0.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 7643413944193525096, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: projectilePrefab
+      value: 
+      objectReference: {fileID: 5296827735987768837, guid: dc80a0a14b913704c88255af85215c6e, type: 3}
+    - target: {fileID: 7643413944193525096, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: 'attackSounds.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 893e87fcdac55c646b6be8d63f8664af, type: 3}
+    - target: {fileID: 7643413944193525096, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: 'attackSounds.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: c746e73a9aefab146bb4fe7d5a32a2b3, type: 3}
+    - target: {fileID: 7643413944193525096, guid: e648fef818300874381608539ad9535d, type: 3}
+      propertyPath: 'attackSounds.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 82673f4bef642da4ab4b0b905b5bc0dc, type: 3}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e648fef818300874381608539ad9535d, type: 3}

@@ -17,8 +17,12 @@ GameObject:
   - component: {fileID: 4636690749818565093}
   - component: {fileID: 5823609552552120887}
   - component: {fileID: 7643413944193525096}
+  - component: {fileID: 6715499558388481019}
+  - component: {fileID: 5671049251378415300}
+  - component: {fileID: 8773733306160604368}
+  - component: {fileID: 4209100713310789733}
   m_Layer: 7
-  m_Name: PF_Player
+  m_Name: PF_Knight
   m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -88,15 +92,15 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -7036812582156966775, guid: 9d9fc253da08033449c735b1d839ad82, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 2, y: 2}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 1
   m_BlendShapeWeights: []
 --- !u!50 &3705738121073281053
@@ -247,10 +251,79 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player.Combat.PlayerAttack
   attackAction: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-  damage: 1
-  attackRange: 0.4
-  attackRadius: 0.35
+  combatData: {fileID: 11400000, guid: fb5833d3129ddb848a1bad07060501ed, type: 2}
+  comboWindow: 0.35
   centerOffset: {x: 0, y: 0.3}
   hitLayers:
     serializedVersion: 2
     m_Bits: 64
+  projectilePrefab: {fileID: 0}
+  muzzleOffset: {x: 0, y: 0.3}
+  muzzleDistance: 0.2
+  hitVfx: {fileID: 3067677260329751461, guid: b113f562c09de9245b8b3c5b106b1f47, type: 3}
+  hitVfxOffset: {x: 0, y: 0.3}
+  attackSounds:
+  - {fileID: 8300000, guid: eaebc0665c4e0094da4ba3fe406c8711, type: 3}
+  - {fileID: 8300000, guid: 1b6f661f8f29d2e449ce303473976147, type: 3}
+  - {fileID: 8300000, guid: 3d86dfe8f0923064c841819554badf7c, type: 3}
+  attackVolume: 0.6
+--- !u!114 &6715499558388481019
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1711516941221905006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb7553a3302e4cb4ea0b65c57bebbe81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player.Party.HeroInfo
+  portrait: {fileID: 21300000, guid: 2a7f2db577d7cae478c6feb652bc70f1, type: 3}
+--- !u!114 &5671049251378415300
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1711516941221905006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a001ad392c6cc842ab12ca3134bbe19, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Combat.HitFeedback
+  hitSound: {fileID: 8300000, guid: 9e03f8534fdb21248a27a96f67c85710, type: 3}
+  hitVolume: 1
+  hitStopDuration: 0.05
+  shakeForce: 0.15
+--- !u!114 &8773733306160604368
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1711516941221905006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a995058e4a0edf49a47b2b2995a1ac4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player.Skills.PlayerSkill
+  skillAction: {fileID: 1781555164194001046, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  ultimateAction: {fileID: 2411907206095950430, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  enemyLayers:
+    serializedVersion: 2
+    m_Bits: 64
+--- !u!114 &4209100713310789733
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1711516941221905006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d4154530eb873e4db586634e6c2bb16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player.Skills.PlayerCharge
+  attackAction: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  chargeTime: 0.5

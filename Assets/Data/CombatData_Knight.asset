@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d63185db6c7b4554a8f1c6ac26d0fdf7, type: 3}
+  m_Name: CombatData_Knight
+  m_EditorClassIdentifier: Assembly-CSharp::Data.HeroCombatData
+  comboSteps:
+  - damage: 1
+    range: 0.4
+    radius: 0.35
+    projectileOverride: {fileID: 0}
+  - damage: 1
+    range: 0.5
+    radius: 0.35
+    projectileOverride: {fileID: 0}
+  - damage: 1
+    range: 0.4
+    radius: 0.4
+    projectileOverride: {fileID: 0}
+  - damage: 2
+    range: 0.45
+    radius: 0.45
+    projectileOverride: {fileID: 0}
+  charge:
+    effectPrefab: {fileID: 2845648981467198734, guid: 7f293f0c627d8c4458595e0e72338a40, type: 3}
+    castSound: {fileID: 8300000, guid: 1b6f661f8f29d2e449ce303473976147, type: 3}
+    cooldown: 4
+    castOnSelf: 1
+    castRange: 0
+    requiresTarget: 0
+    castProtection: 0
+    noTargetDistance: 2.5
+  skill:
+    effectPrefab: {fileID: 5919876518429979680, guid: 01868bee03db29749aed307382acf6f5, type: 3}
+    castSound: {fileID: 8300000, guid: ed97287e85a287244affc4ce4b0d11a7, type: 3}
+    cooldown: 12
+    castOnSelf: 1
+    castRange: 0
+    requiresTarget: 0
+    castProtection: 0
+    noTargetDistance: 2.5
+  ultimate:
+    effectPrefab: {fileID: 3381975499693458689, guid: 6e4d10bff24572541afb97e67280cadf, type: 3}
+    castSound: {fileID: 8300000, guid: a90d13d9e05fff74f8831dcb741c93df, type: 3}
+    cooldown: 30
+    castOnSelf: 1
+    castRange: 0
+    requiresTarget: 0
+    castProtection: 0.9
+    noTargetDistance: 2.5
+  icons:
+    basic: {fileID: 21300000, guid: 9da6d6a3422cc45409e4a20a029a95f8, type: 3}
+    charge: {fileID: 21300000, guid: 6f1385ec3a647a0459dd8057a83da322, type: 3}
+    skill: {fileID: 21300000, guid: 8eea7dd1065d2e4499494c6d4189cba6, type: 3}
+    ultimate: {fileID: 21300000, guid: 7df9e537b9557184ca373900e8d38248, type: 3}
+  texts:
+    heroName: "Hi\u1EC7p S\u0129"
+    basic:
+      title: "Ki\u1EBFm K\xEDch"
+      description: "Combo 4 \u0111\xF2n. \u0110\xF2n cu\u1ED1i g\xE2y 2 s\xE1t th\u01B0\u01A1ng."
+    charge:
+      title: "Xung K\xEDch Khi\xEAn"
+      description: "Gi\u1EEF r\u1ED3i th\u1EA3 chu\u1ED9t \u0111\u1EC3 l\u01B0\u1EDBt t\u1EDBi, g\xE2y 3 s\xE1t th\u01B0\u01A1ng. Kh\xF4ng m\u1EA5t m\xE1u khi l\u01B0\u1EDBt."
+    skill:
+      title: "V\xF2m Th\xE1nh \u0110\u1ECBa"
+      description: "D\u1EF1ng v\xF2m trong 4 gi\xE2y. Hero \u0111\u1EE9ng trong v\xF2m kh\xF4ng m\u1EA5t m\xE1u."
+    ultimate:
+      title: "Th\u1EADp T\u1EF1 Quang"
+      description: "G\xE2y 6 s\xE1t th\u01B0\u01A1ng quanh m\xECnh v\xE0 h\u1ED3i 3 m\xE1u."
