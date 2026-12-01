@@ -3952,7 +3952,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4721962049337828726, guid: d045aa63be5b6bf49a762fce27418614, type: 3}
       propertyPath: m_Name
-      value: NPC_Merchant
+      value: NPC
       objectReference: {fileID: 0}
     - target: {fileID: 6828761377945302663, guid: d045aa63be5b6bf49a762fce27418614, type: 3}
       propertyPath: m_LocalPosition.x
