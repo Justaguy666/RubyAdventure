@@ -1,4 +1,5 @@
 using Combat;
+using Core;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -25,6 +26,8 @@ namespace Player.Movement
         private HealthComponent health;
         private Vector2 moveInput;
         private bool isRunning;
+        private Vector2 dashVelocity;
+        private float dashEndTime;
 
         // Cache the hash for the animator parameters to improve performance
         private static readonly int MoveXHash = Animator.StringToHash("MoveX");
@@ -53,10 +56,13 @@ namespace Player.Movement
             moveAction.action.Disable();
             runAction.action.Disable();
             health.OnDied -= Died;
+            dashEndTime = 0f;
         }
 
         private void Update()
         {
+            if (GamePause.IsPaused) return;
+
             bool canControl = CanMove && !health.IsDead && !hitReaction.IsStunned;
             moveInput = canControl ? moveAction.action.ReadValue<Vector2>() : Vector2.zero;
             isRunning = runAction.action.IsPressed();
@@ -67,6 +73,12 @@ namespace Player.Movement
         {
             if (health.IsDead || hitReaction.IsStunned) return;
 
+            if (Time.time < dashEndTime)
+            {
+                rb.linearVelocity = dashVelocity;
+                return;
+            }
+
             if (!CanMove)
             {
                 rb.linearVelocity = Vector2.zero;
@@ -75,6 +87,13 @@ namespace Player.Movement
 
             float speed = walkSpeed * (isRunning ? runMultiplier : 1f);
             rb.linearVelocity = moveInput.normalized * speed;
+        }
+
+        // Moves at a fixed velocity for a short time, even while CanMove is false
+        public void Dash(Vector2 velocity, float time)
+        {
+            dashVelocity = velocity;
+            dashEndTime = Time.time + time;
         }
 
         private void Died() => CanMove = false;
