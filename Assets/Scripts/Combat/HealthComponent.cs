@@ -1,12 +1,12 @@
 using System;
 using UnityEngine;
 
-namespace Player.Combat
+namespace Combat
 {
     public class HealthComponent : MonoBehaviour, IDamageable
     {
         [SerializeField] private int maxHealth = 10;
-        [SerializeField] private float invincibleDuration = 0.2f; // Avoid taking multiple hits in a single frame
+        [SerializeField] private float invincibleDuration = 0.05f; // Avoid taking multiple hits in a single frame
 
         public int MaxHealth => maxHealth;
         public int CurrentHealth { get; private set; }

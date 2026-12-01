@@ -1,12 +1,12 @@
-﻿using Player.Movement;
-using System;
-using Unity.VisualScripting;
+﻿using Combat;
+using Player.Movement;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 namespace Player.Combat
 {
     [RequireComponent(typeof(PlayerMovement), typeof(Animator))]
+    [RequireComponent(typeof(HealthComponent), typeof(HitReaction))]
     public class PlayerAttack : MonoBehaviour
     {
         [Header("Input")]
@@ -21,6 +21,8 @@ namespace Player.Combat
 
         private Animator anim;
         private PlayerMovement movement;
+        private HealthComponent health;
+        private HitReaction hitReaction;
         private bool isAttacking;
 
         private static readonly int AttackHash = Animator.StringToHash("Attack");
@@ -31,20 +33,27 @@ namespace Player.Combat
         {
             anim = GetComponent<Animator>();
             movement = GetComponent<PlayerMovement>();
+            health = GetComponent<HealthComponent>();
+            hitReaction = GetComponent<HitReaction>();
         }
 
         private void OnEnable()
         {
             attackAction.action.Enable();
+            health.OnDamaged += CancelAttack;
         }
 
         private void OnDisable()
         {
             attackAction.action.Disable();
+            health.OnDamaged -= CancelAttack;
+            CancelAttack(Vector2.zero);
         }
 
         private void Update()
         {
+            if (health.IsDead || hitReaction.IsStunned) return;
+
             if (!isAttacking && attackAction.action.WasPressedThisFrame())
                 StartAttack();
         }
@@ -54,6 +63,13 @@ namespace Player.Combat
             isAttacking = true;
             movement.CanMove = false;
             anim.SetTrigger(AttackHash);
+        }
+
+        private void CancelAttack(Vector2 _)
+        {
+            if (!isAttacking) return;
+            anim.ResetTrigger(AttackHash);
+            EndAttack();
         }
 
         private Vector2 Facing()
@@ -86,13 +102,6 @@ namespace Player.Combat
         {
             isAttacking = false;
             movement.CanMove = true;
-        }
-
-        private void OnDrawGizmosSelected()
-        {
-            if (anim == null) anim = GetComponent<Animator>();
-            Gizmos.color = Color.red;
-            Gizmos.DrawWireSphere(HitCenter(), attackRadius);
         }
     }
 }

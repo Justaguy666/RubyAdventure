@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Player.Combat
+namespace Combat
 {
     public interface IDamageable
     {

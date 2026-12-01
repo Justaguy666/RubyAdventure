@@ -1,10 +1,11 @@
-using System;
+using Combat;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 namespace Player.Movement
 {
     [RequireComponent(typeof(Rigidbody2D), typeof(Animator))]
+    [RequireComponent(typeof(HealthComponent), typeof(HitReaction))]
     public class PlayerMovement : MonoBehaviour
     {
         [Header("Input")]
@@ -20,6 +21,8 @@ namespace Player.Movement
 
         private Rigidbody2D rb;
         private Animator anim;
+        private HitReaction hitReaction;
+        private HealthComponent health;
         private Vector2 moveInput;
         private bool isRunning;
 
@@ -34,29 +37,36 @@ namespace Player.Movement
         {
             rb = GetComponent<Rigidbody2D>();
             anim = GetComponent<Animator>();
+            health = GetComponent<HealthComponent>();
+            hitReaction = GetComponent<HitReaction>();
         }
 
         private void OnEnable()
         {
             moveAction.action.Enable();
             runAction.action.Enable();
+            health.OnDied += Died;
         }
 
         private void OnDisable()
         {
             moveAction.action.Disable();
             runAction.action.Disable();
+            health.OnDied -= Died;
         }
 
         private void Update()
         {
-            moveInput = CanMove ? moveAction.action.ReadValue<Vector2>() : Vector2.zero;
+            bool canControl = CanMove && !health.IsDead && !hitReaction.IsStunned;
+            moveInput = canControl ? moveAction.action.ReadValue<Vector2>() : Vector2.zero;
             isRunning = runAction.action.IsPressed();
             UpdateAnimator();
         }
 
         private void FixedUpdate()
         {
+            if (health.IsDead || hitReaction.IsStunned) return;
+
             if (!CanMove)
             {
                 rb.linearVelocity = Vector2.zero;
@@ -66,6 +76,8 @@ namespace Player.Movement
             float speed = walkSpeed * (isRunning ? runMultiplier : 1f);
             rb.linearVelocity = moveInput.normalized * speed;
         }
+
+        private void Died() => CanMove = false;
 
         private void UpdateAnimator()
         {

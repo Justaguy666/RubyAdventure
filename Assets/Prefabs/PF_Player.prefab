@@ -14,9 +14,12 @@ GameObject:
   - component: {fileID: 6775056324993800859}
   - component: {fileID: 4673306047711901703}
   - component: {fileID: 2165325795783607282}
-  m_Layer: 0
+  - component: {fileID: 4636690749818565093}
+  - component: {fileID: 5823609552552120887}
+  - component: {fileID: 7643413944193525096}
+  m_Layer: 7
   m_Name: PF_Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -194,7 +197,60 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ea1c0063fc379c42bf51087be298e00, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  moveAction: {fileID: 0}
-  runAction: {fileID: 0}
+  moveAction: {fileID: -1680190386980627800, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  runAction: {fileID: -6868152515921968455, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   walkSpeed: 3
   runMultiplier: 1.6
+--- !u!114 &4636690749818565093
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1711516941221905006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbab8838e24f6b54097cf4b8ead43127, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player.Combat.HealthComponent
+  maxHealth: 10
+  invincibleDuration: 0.8
+--- !u!114 &5823609552552120887
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1711516941221905006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e2be1885b0e5d546934ea912004d9c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player.Combat.HitReaction
+  knockbackForce: 3
+  knockbackDuration: 0.15
+  stunDuration: 0.42
+  flashColor: {r: 1, g: 0.4, b: 0.4, a: 1}
+  flashDuration: 0.1
+  deathDuration: 1
+  destroyOnDeath: 0
+--- !u!114 &7643413944193525096
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1711516941221905006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83f079f850a2f644eb9694cf1ccc0f15, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player.Combat.PlayerAttack
+  attackAction: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  damage: 1
+  attackRange: 0.4
+  attackRadius: 0.35
+  centerOffset: {x: 0, y: 0.3}
+  hitLayers:
+    serializedVersion: 2
+    m_Bits: 64
