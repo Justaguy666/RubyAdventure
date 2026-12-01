@@ -57,8 +57,14 @@ namespace Player.Movement
 
         private void FixedUpdate()
         {
+            if (!CanMove)
+            {
+                rb.linearVelocity = Vector2.zero;
+                return;
+            }
+
             float speed = walkSpeed * (isRunning ? runMultiplier : 1f);
-            rb.linearVelocity = moveInput.normalized * speed; // Use normalized input to ensure consistent speed in all directions
+            rb.linearVelocity = moveInput.normalized * speed;
         }
 
         private void UpdateAnimator()
